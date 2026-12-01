@@ -1,5 +1,9 @@
 # HS Report Daily
 
+<a href="https://helena3773.github.io/hs-report/"><img src="docs/preview.png" alt="HS Report Daily 표지와 오늘의 요약 페이지 예시" width="100%"></a>
+
+<p align="center"><a href="https://helena3773.github.io/hs-report/"><b>📖 리포트 보러 가기 →</b></a></p>
+
 국내외 경제 일정·뉴스·시장 지표·DART 공시를 모아 매 평일 장 마감 후 오후 4시대(KST)에 만드는 일간 시장 리포트입니다.
 Claude가 예약 작업으로 자료를 조사해 데이터를 만들고, 이 저장소의 생성기가 HS Report 양식(A4 세로, 남색 테마, Pretendard)으로 렌더링합니다.
 
