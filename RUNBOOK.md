@@ -1,0 +1,49 @@
+# HS Report Daily 작성 절차 (예약 실행용)
+
+매 평일 16:30 KST에 Claude가 이 문서를 그대로 따라 리포트를 만들고 `main`에 push합니다.
+사람이 수동으로 돌릴 때도 같은 절차를 씁니다.
+
+## 0. 기본 원칙
+
+- **정보 마감은 당일 16:30 KST.** 그 이후에 나온 기사·공시·지표는 넣지 않습니다.
+- **숫자는 찾은 출처에 있는 그대로.** 계산한 값(예: bp 변화)은 원값이 출처에 있을 때만 씁니다. 확인하지 못한 값은 지어내지 말고 항목을 빼거나 "원문 확인 필요"로 적습니다.
+- 출처끼리 값이 다르면 공식·1차 출처(거래소, 재무부, 서울외환시장 종가, DART)를 우선하고 `source` 문구에 기준을 적습니다.
+- 디자인은 템플릿(`templates/hs_template.pptx`)이 정합니다. 기본 테마 색은 **남색(#002060)**, 폰트는 **Pretendard**입니다. 색·폰트를 데이터나 코드에서 따로 지정하지 않습니다.
+- 휴장일(한국 거래소 휴장)에는 리포트를 만들지 않고 종료합니다.
+
+## 1. 수집 (웹 검색·웹 페이지 읽기)
+
+| 항목 | 찾을 것 | 우선 출처 |
+|---|---|---|
+| 전날 미국장 | S&P500·나스닥·다우·필라델피아 반도체 종가·등락률, 주도 종목 | AP "How major US stock indexes fared", Reuters, Investing.com |
+| 금리·달러·원자재 | 美 10년물(재무부 par yield), 달러인덱스, WTI·브렌트, 금 | 美 재무부, Kitco, 은행 환율 리포트 |
+| 국내 증시 | 코스피·코스닥 종가·등락률, 장중 고점, 업종 등락 | 한국거래소 인용 마감 시황 기사 |
+| 수급 | 코스피·코스닥 개인·외국인·기관 순매수(억원, KRX 기준) | 마감 시황 기사 |
+| 원/달러 | 서울외환시장 15:30 주간 종가 | 연합·뉴스1 환율 마감 기사 |
+| 뉴스 | 당일 시장에 영향을 준 기사 4~7건 | 국내 경제지, Reuters |
+| DART | `https://dart.fss.or.kr/dsac001/mainAll.do?selectDate=YYYY.MM.DD` 목록(여러 페이지, `&currentPage=N`)에서 공급계약·주요사항·자사주·유상증자·합병·조회공시 등 3~10건 | DART 목록 + 공시 원문을 인용한 기사로 금액 확인 (DART 본문 뷰어는 직접 읽을 수 없음) |
+| 일정 | 향후 1~2주 美·韓 주요 발표(KST) | BLS·연준·통계청 일정, 정리 기사 |
+
+## 2. 데이터 작성
+
+`data/YYYY-MM-DD.json`을 만듭니다. 형식은 `data/2026-12-01.json`과 똑같이 맞춥니다.
+`**강조**` 표기는 본문에서 굵게+밑줄로 표시됩니다. 한 문단에 1개 이하로 씁니다.
+
+## 3. 생성·검사
+
+```bash
+pip install -r requirements.txt
+python -m hsreport.build data/YYYY-MM-DD.json
+```
+
+- 데이터 검사(`hsreport/schema.py`)에 걸리면 파일을 만들지 않고 이유를 출력합니다. 지적된 항목을 줄이거나 채운 뒤 다시 실행합니다.
+- 결과: `reports/YYYY/MM/YYYY-MM-DD_HS_Daily.pptx`와 같은 이름의 `.md`(GitHub에서 바로 읽는 요약 + 원문 링크).
+
+## 4. README 갱신과 push
+
+```bash
+python -m hsreport.index          # README의 '최근 리포트' 목록 갱신
+git add data reports README.md
+git commit -m "Daily report YYYY-MM-DD"
+git push origin main
+```
