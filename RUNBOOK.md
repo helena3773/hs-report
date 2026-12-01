@@ -40,11 +40,14 @@ python -m hsreport.build data/YYYY-MM-DD.json
 - 결과: `reports/YYYY/MM/YYYY-MM-DD_HS_Daily.html`(기본 결과물), 같은 이름의 `.pptx`, `.md`(GitHub에서 바로 읽는 요약 + 원문 링크).
 - HTML은 headless Chrome 등으로 열어 각 `.page` 안의 내용이 하단 `HS Report` 구분선 위에서 끝나는지 확인합니다. 넘치면 데이터 문구를 줄여 다시 생성합니다.
 
-## 4. README 갱신과 push
+## 4. 목록·미리보기 갱신과 push
 
 ```bash
-python -m hsreport.index          # README '최근 리포트'와 index.html 갱신
-git add data reports README.md index.html
+python -m hsreport.index          # README '최근 리포트', index.html, latest.html 갱신
+python -m hsreport.preview        # 최신호 표지·요약을 캡처해 docs/preview.png 갱신 (README·프로필 미리보기)
+git add data reports README.md index.html latest.html docs/preview.png
 git commit -m "Daily report YYYY-MM-DD"
 git push origin main
 ```
+
+`hsreport.preview`는 Playwright로 HTML을 열어 캡처합니다. Chrome이 없으면 `python -m playwright install chromium`을 먼저 실행합니다. Pretendard가 없으면 npm으로 자동 설치하고, 그래도 폰트가 적용되지 않으면 기존 이미지를 그대로 두고 오류로 끝납니다. 이때는 리포트만 push하고 미리보기 실패를 알립니다.

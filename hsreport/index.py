@@ -1,4 +1,4 @@
-"""reports/ 아래 리포트로 README '최근 리포트' 표와 GitHub Pages 첫 화면(index.html)을 다시 씁니다."""
+"""reports/ 아래 리포트로 README '최근 리포트' 표, Pages 첫 화면(index.html), 최신호 바로가기(latest.html)를 다시 씁니다."""
 from __future__ import annotations
 
 import html
@@ -73,10 +73,22 @@ footer{{font-size:12px;color:var(--muted);border-top:1px solid var(--rule);paddi
     (ROOT / "index.html").write_text(page, encoding="utf-8")
 
 
+def write_latest(items):
+    """https://helena3773.github.io/hs-report/latest.html → 가장 최근 리포트로 이동."""
+    if not items:
+        return
+    target = html.escape(items[0]["html"])
+    (ROOT / "latest.html").write_text(
+        f'<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><title>HS Report Daily 최신호</title>'
+        f'<meta http-equiv="refresh" content="0; url={target}"><link rel="canonical" href="{target}"></head>'
+        f'<body><a href="{target}">최신 리포트로 이동</a></body></html>\n', encoding="utf-8")
+
+
 def main() -> None:
     items = collect()
     write_readme(items)
     write_index(items)
+    write_latest(items)
     print(f"README and index.html updated with {len(items)} reports")
 
 
