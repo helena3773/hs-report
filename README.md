@@ -1,19 +1,22 @@
 # HS Report Daily
 
 국내외 경제 일정·뉴스·시장 지표·DART 공시를 모아 매 평일 장 마감 후 오후 4시대(KST)에 만드는 일간 시장 리포트입니다.
-Claude가 예약 작업으로 자료를 조사해 데이터를 만들고, 이 저장소의 생성기가 HS Report 양식(A4 세로, 남색 테마, Pretendard)의 PPTX 7쪽으로 렌더링합니다.
+Claude가 예약 작업으로 자료를 조사해 데이터를 만들고, 이 저장소의 생성기가 HS Report 양식(A4 세로, 남색 테마, Pretendard)으로 렌더링합니다.
+
+- **HTML (기본):** 브라우저에서 바로 열리는 8쪽 리포트. 기사·공시 원문 링크 포함, 인쇄하면 A4 그대로 나옵니다. → [리포트 목록](https://helena3773.github.io/hs-report/)
+- **PPTX:** 같은 디자인의 7쪽 PowerPoint 파일(편집·배포용).
 
 ## 최근 리포트
 
 <!-- reports:start -->
 
-| 날짜 | 파일 | 한 줄 요약 |
+| 날짜 | 리포트 | 한 줄 요약 |
 |---|---|---|
-| 2026-12-01 | [요약](reports/2026/12/2026-12-01_HS_Daily.md) · [PPTX](reports/2026/12/2026-12-01_HS_Daily.pptx) | 12월 첫 거래일 코스피는 11월 반도체 수출이 629.8억달러로 사상 최대를 기록하고 간밤 美 AI·반도체주가 반등하자 4거래일 연속 올라 5,284.58로 … |
+| 2026-12-01 | [HTML 보기](https://helena3773.github.io/hs-report/reports/2026/12/2026-12-01_HS_Daily.html) · [PPTX](reports/2026/12/2026-12-01_HS_Daily.pptx) | 12월 첫 거래일 코스피는 11월 반도체 수출이 629.8억달러로 사상 최대를 기록하고 간밤 美 AI·반도체주가 반등하자 4거래일 연속 올라 5,284.58로 … |
 
 <!-- reports:end -->
 
-## 구성 (7쪽)
+## 구성
 
 1. 표지: 한 줄 요약, 3대 메시지, 전달 경로, 자산별 등락
 2. 오늘의 요약: 핵심 지표 6개, 3대 메시지, 키워드 표
@@ -22,17 +25,20 @@ Claude가 예약 작업으로 자료를 조사해 데이터를 만들고, 이 �
 5. 주요 뉴스: 뉴스 표와 시장 함의
 6. DART 공시: 주요 공시 표와 해석
 7. 일정·전망: 타임라인, 경제 일정 표, 체크포인트, Bottom Line
+8. 출처 (HTML만): 사용한 기사·공시 원문 링크 전체
 
 ## 구조
 
 ```
 data/YYYY-MM-DD.json          그날의 조사 결과 (리포트의 원본)
-hsreport/build.py             JSON → PPTX + Markdown 요약
+hsreport/build.py             JSON → HTML + PPTX + Markdown 요약
+hsreport/html.py              HTML 렌더러 (인라인 SVG 차트, 파일 하나로 열림)
 hsreport/components.py        HS Report 디자인 요소 (모든 색은 테마 accent1=남색 참조)
 hsreport/schema.py            항목 수·글자 수 검사 (레이아웃 넘침 방지)
-hsreport/index.py             README '최근 리포트' 갱신
+hsreport/index.py             README '최근 리포트'와 Pages 첫 화면(index.html) 갱신
+index.html                    GitHub Pages 첫 화면 (리포트 목록)
 templates/hs_template.pptx    테마·레이아웃 (남색 #002060, Pretendard)
-reports/YYYY/MM/              생성된 PPTX와 Markdown 요약
+reports/YYYY/MM/              생성된 HTML·PPTX·Markdown
 RUNBOOK.md                    매일 실행 절차와 데이터 원칙
 ```
 

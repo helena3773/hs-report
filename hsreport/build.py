@@ -1,4 +1,4 @@
-"""data/YYYY-MM-DD.json → reports/YYYY/MM/YYYY-MM-DD_HS_Daily.pptx (+ 같은 이름의 .md 요약).
+"""data/YYYY-MM-DD.json → reports/YYYY/MM/YYYY-MM-DD_HS_Daily.html (+ 같은 이름의 .pptx, .md 요약).
 
 사용법: python -m hsreport.build data/2026-12-01.json
 """
@@ -14,6 +14,7 @@ from pptx import Presentation
 from pptx.enum.text import MSO_ANCHOR, PP_ALIGN
 
 from hsreport import components as ui
+from hsreport import html as html_report
 from hsreport.schema import validate
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -233,7 +234,7 @@ def markdown(d) -> str:
     return "\n".join(lines) + "\n"
 
 
-def build(data_path: Path, out_dir: Path | None = None) -> tuple[Path, Path]:
+def build(data_path: Path, out_dir: Path | None = None) -> tuple[Path, Path, Path]:
     d = json.loads(data_path.read_text(encoding="utf-8"))
     problems = validate(d)
     if problems:
@@ -250,7 +251,9 @@ def build(data_path: Path, out_dir: Path | None = None) -> tuple[Path, Path]:
     prs.save(str(pptx_path))
     md_path = out_dir / f"{d['date']}_HS_Daily.md"
     md_path.write_text(markdown(d), encoding="utf-8")
-    return pptx_path, md_path
+    html_path = out_dir / f"{d['date']}_HS_Daily.html"
+    html_path.write_text(html_report.render(d), encoding="utf-8")
+    return html_path, pptx_path, md_path
 
 
 def main() -> None:

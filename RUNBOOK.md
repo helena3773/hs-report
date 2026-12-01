@@ -37,13 +37,14 @@ python -m hsreport.build data/YYYY-MM-DD.json
 ```
 
 - 데이터 검사(`hsreport/schema.py`)에 걸리면 파일을 만들지 않고 이유를 출력합니다. 지적된 항목을 줄이거나 채운 뒤 다시 실행합니다.
-- 결과: `reports/YYYY/MM/YYYY-MM-DD_HS_Daily.pptx`와 같은 이름의 `.md`(GitHub에서 바로 읽는 요약 + 원문 링크).
+- 결과: `reports/YYYY/MM/YYYY-MM-DD_HS_Daily.html`(기본 결과물), 같은 이름의 `.pptx`, `.md`(GitHub에서 바로 읽는 요약 + 원문 링크).
+- HTML은 headless Chrome 등으로 열어 각 `.page` 안의 내용이 하단 `HS Report` 구분선 위에서 끝나는지 확인합니다. 넘치면 데이터 문구를 줄여 다시 생성합니다.
 
 ## 4. README 갱신과 push
 
 ```bash
-python -m hsreport.index          # README의 '최근 리포트' 목록 갱신
-git add data reports README.md
+python -m hsreport.index          # README '최근 리포트'와 index.html 갱신
+git add data reports README.md index.html
 git commit -m "Daily report YYYY-MM-DD"
 git push origin main
 ```
