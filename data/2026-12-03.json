@@ -1,0 +1,256 @@
+{
+  "date": "2026-12-03",
+  "cutoff_kst": "2026-12-03 16:17",
+  "generated_at_kst": "2026-12-03 16:35",
+  "cover": {
+    "keyword": "GRID RALLY",
+    "sub": "GRID × CHIPS × FLOWS",
+    "tagline": "전력기기 20% 급등, 기관 가세에\n코스피 5,500선 탈환",
+    "lead": "코스피는 美 전력망 인허가 개혁법(BAAJA) 하원 통과 이틀째 전력기기주가 급등하고 기관이 외국인 매수에 가세하면서 3.17% 오른 5,518.27로 마감해 21거래일 만에 5,500선을 되찾았다. 간밤 젠슨 황의 '칩 中 우회 반출' 인정으로 SOX가 2.59% 내렸지만 삼성전자·SK하이닉스도 2~3%대 올랐다.",
+    "messages": [
+      {"tag": "Grid", "title": "전력기기 이틀째 급등, 20% 뛴 종목도",
+       "body": "BAAJA가 상원에 이어 하원을 통과해 대통령 서명만 남자 송전망 발주 기대가 커졌다. **HD현대일렉트릭 +20.08%, 대한전선 +17.28%**로 마감했고, 업종별로는 기계·장비가 7.02%로 상승률 1위였다."},
+      {"tag": "Flows", "title": "기관 가세, 외국인과 쌍끌이",
+       "body": "코스피에서 외국인 7,471억원, 기관 7,313억원을 순매수했고 개인은 2조4,040억원을 팔았다. 지수는 6거래일 연속 올라 11/25 종가 4,697.51 대비 **17.47% 반등**했다(EBN)."},
+      {"tag": "Chips", "title": "젠슨 황 악재에도 반도체 선방",
+       "body": "젠슨 황이 하원 비공개 증언에서 칩의 中 우회 반출을 처음 인정해 엔비디아 -3.00%, SOX -2.59%. 그래도 **SK하이닉스 +3.56%, 삼성전자 +2.81%**로 '130만닉스·20만전자'를 지켰다."}
+    ],
+    "chain": [
+      {"head": "BAAJA 하원 통과", "text": "송전망 인허가 단축\n대통령 서명만 남아"},
+      {"head": "전력기기 급등", "text": "현대일렉 +20.08%\n대한전선 +17.28%"},
+      {"head": "기관·외국인 매수", "text": "코스피 +3.17%\n5,518.27 마감"}
+    ],
+    "asset_moves": [
+      {"name": "코스피", "change_pct": 3.17},
+      {"name": "코스닥", "change_pct": 3.27},
+      {"name": "S&P500", "change_pct": -0.04},
+      {"name": "나스닥", "change_pct": -0.45},
+      {"name": "美 반도체(SOX)", "change_pct": -2.59},
+      {"name": "WTI", "change_pct": 0.7},
+      {"name": "금 현물", "change_pct": 1.50}
+    ],
+    "korea_snapshot": [
+      {"name": "코스피", "value": "5,518.27"},
+      {"name": "코스닥", "value": "756.13"},
+      {"name": "원/달러", "value": "1,321.3원"},
+      {"name": "외국인(코스피)", "value": "+7,471억"}
+    ],
+    "global_snapshot": [
+      {"name": "S&P500 (12/2)", "value": "-0.04%"},
+      {"name": "나스닥 (12/2)", "value": "-0.45%"},
+      {"name": "美 10년물", "value": "5.08%"},
+      {"name": "브렌트", "value": "$95.33"}
+    ]
+  },
+  "kpis": [
+    {"label": "코스피", "value": "5,518.27", "note": "+3.17%, 21거래일 만에 5,500선"},
+    {"label": "코스닥", "value": "756.13", "note": "+3.27%, 상승 1,407·하락 275"},
+    {"label": "원/달러 (15:30)", "value": "1,321.3원", "note": "전일 대비 -4.9원"},
+    {"label": "외국인 순매수 (코스피)", "value": "+7,471억", "note": "기관 +7,313억 · 개인 -2.4조"},
+    {"label": "美 반도체 SOX (12/2)", "value": "-2.59%", "note": "9,626.80, 엔비디아 -3.00%"},
+    {"label": "美 10년물 (12/2)", "value": "5.08%", "note": "+2bp, 이틀째 5%대"}
+  ],
+  "summary": {
+    "headline": "전력기기 급등·기관 가세로 6일 연속 상승, 5,500선 되찾았다",
+    "keywords": [
+      {"keyword": "BAAJA 법안", "fact": "상원 이어 하원 통과, 주정부 1년 내 미결정 시 FERC가 허가", "implication": "송전망 발주 기대"},
+      {"keyword": "전력기기 급등", "fact": "HD현대일렉트릭 +20.08%, 대한전선 +17.28%", "implication": "AI 인프라로 매수 확산"},
+      {"keyword": "기관 순매수", "fact": "코스피 기관 +7,313억원, 외국인 +7,471억원", "implication": "수급 주체 확대"},
+      {"keyword": "젠슨 황 증언", "fact": "칩 中 우회 반출 첫 인정, 엔비디아 -3.00%", "implication": "수출통제 리스크"},
+      {"keyword": "삼성E&A 수주", "fact": "3조6,376억원 화공플랜트, 지난해 매출의 40.29%", "implication": "해외 플랜트 수주"},
+      {"keyword": "美 10년물 5%", "fact": "5.08%, 12월 FOMC 25bp 인상 확률 약 91.5%(Kitco)", "implication": "밸류에이션 부담"}
+    ]
+  },
+  "global": {
+    "headline": "젠슨 황 증언에 반도체 2.6% 하락, 다우는 7일 연속 올랐다",
+    "sub": "12/2 美 증시 · 반도체 · 금리 · 달러 · 원자재",
+    "analysis": [
+      {"label": "발생 사실", "body": "12/2 다우는 0.63% 오른 51,257.32로 7거래일 연속 상승했지만 S&P500은 0.04%, 나스닥은 0.45% 내렸다. 젠슨 황 CEO가 하원 비공개 증언에서 칩의 中 우회 반출을 처음 인정하자 엔비디아가 3.00% 내렸고, 필라델피아 반도체지수는 2.59% 내린 9,626.80으로 3일 연속 상승을 멈췄다."},
+      {"label": "시장 영향", "body": "**자금은 반도체에서 헬스케어로 옮겨갔다.** 암젠이 3.38% 오르는 등 헬스케어 ETF가 1.69% 올랐다. ADP 11월 민간고용은 7.6만명으로 예상(8만명)을 밑돌았고, 10년물은 5.08%로 이틀째 5%대를 지켰다. 금 현물은 1.50% 오른 $3,659.70."},
+      {"label": "시사점", "body": "장 마감 후 세일즈포스가 4분기 가이던스 부진으로 시간외 약 10% 내려 AI 수익화에 대한 의구심이 남았다. 오늘 밤 젠슨 황 상원 공개 청문회와 내일 고용보고서가 반도체 방향을 가를 변수다."}
+    ],
+    "index_date": "12/2",
+    "indices": [
+      {"name": "S&P500", "change_pct": -0.04},
+      {"name": "나스닥", "change_pct": -0.45},
+      {"name": "다우", "change_pct": 0.63},
+      {"name": "반도체(SOX)", "change_pct": -2.59}
+    ],
+    "rates_fx": [
+      {"name": "美 10년물", "value": "5.08%", "change": "+2bp"},
+      {"name": "달러인덱스", "value": "104.70", "change": "장중 기준"},
+      {"name": "원/달러(12/3)", "value": "1,321.3원", "change": "-4.9원"},
+      {"name": "WTI(1월물)", "value": "$86.99", "change": "+0.7%"},
+      {"name": "브렌트(2월물)", "value": "$95.33", "change": "+0.6%"},
+      {"name": "금 현물", "value": "$3,659.70", "change": "+1.50%"}
+    ],
+    "source": "자료: 파이낸셜뉴스·Company Chronicle(지수·SOX·종목), Yahoo Finance·investingLive(10년물, 뉴욕 15시 기준), Reuters 장중 스냅샷(달러인덱스), Rigzone(유가 정산가), Kitco(금), 서울외환시장 15:30.",
+    "watch": [
+      {"head": "엔비디아", "text": "-3.00%\n젠슨 황 '中 우회 반출' 인정"},
+      {"head": "마이크론", "text": "-1.65%\n반도체 차익실현"},
+      {"head": "세일즈포스", "text": "시간외 약 -10%\n4분기 가이던스 예상 하회"},
+      {"head": "암젠", "text": "+3.38%\n헬스케어로 자금 이동"}
+    ]
+  },
+  "korea": {
+    "headline": "기관·외국인 쌍끌이에 3% 급등, 21거래일 만에 5,500선 회복",
+    "sub": "12/3 코스피 · 코스닥 · 투자자별 수급 · 주요 종목",
+    "date": "12/3",
+    "indices": [
+      {"name": "코스피", "close": 5518.27, "change_pct": 3.17, "driver": "전력기기 급등·기관 가세, 장중 5,548.02(+3.72%)까지 상승"},
+      {"name": "코스닥", "close": 756.13, "change_pct": 3.27, "driver": "시총 상위 10종목 모두 상승, 상한가 16개 포함 1,407종목 상승"}
+    ],
+    "flows": {
+      "unit": "억원, KRX 기준",
+      "markets": [
+        {"market": "코스피", "individual": -24040, "foreign": 7471, "institution": 7313},
+        {"market": "코스닥", "individual": -3846, "foreign": 2135, "institution": 1566}
+      ]
+    },
+    "movers": [
+      {"name": "LG씨엔에스", "change_pct": 20.58, "reason": "AI 인프라주 강세"},
+      {"name": "HD현대일렉트릭", "change_pct": 20.08, "reason": "BAAJA 하원 통과, 송전망 투자 기대"},
+      {"name": "대한전선", "change_pct": 17.28, "reason": "전선주 이틀째 강세"},
+      {"name": "삼성전기", "change_pct": 6.53, "reason": "106만원 마감, 대형주 강세"},
+      {"name": "SK하이닉스", "change_pct": 3.56, "reason": "133.7만원, 美 반도체 약세 속 선방"},
+      {"name": "셀트리온", "change_pct": -1.57, "reason": "제약 업종 약세(-0.27%)"}
+    ],
+    "analysis": [
+      {"label": "해석", "body": "대신증권은 SOX 고점 대비 낙폭(-34%)보다 컸던 코스피(-40%)·삼성전자(-45%)·SK하이닉스(-54%)의 **낙폭 만회와 밸류에이션 정상화**로 해석했다. 외국인에 이어 연기금·금융투자가 매수에 가세했다."},
+      {"label": "체크", "body": "음식료·담배(-0.59%)와 제약(-0.27%)을 뺀 전 업종이 올랐고 기계·장비(+7.02%)·건설(+6.31%)이 강했다. 다만 10년물 5%대와 WTI 87달러 수준이 **연준 추가 긴축 경계**로 반등 탄력을 제한할 수 있다."}
+    ],
+    "source": "자료: 한국거래소 잠정 집계(아시아경제 16:07·위키트리·이투데이·EBN 보도 인용). 수급은 KRX 기준이며, 이투데이는 코스피 외국인 +1조1,501억원으로 집계 시점이 다름."
+  },
+  "news": {
+    "headline": "젠슨 황 증언·BAAJA·삼성E&A 수주가 장을 흔들었다",
+    "sub": "반도체 · 전력 인프라 · 수주 · 유가 · 美 고용 · 실적 · 환율",
+    "items": [
+      {"category": "반도체", "title": "젠슨 황, '엔비디아 칩 中 우회 반출' 첫 인정",
+       "summary": "하원 외교위·중국특위의 12시간 비공개 증언에서 기존 부인을 뒤집었다. 여야 의원 질타 속 엔비디아 -3.00%. 상원 은행위 공개 청문회가 이어진다.",
+       "source": "파이낸셜뉴스", "url": "https://www.fnnews.com/news/202612021826513118"},
+      {"category": "전력", "title": "美 인허가 개혁법 통과, 전력기기 비중 확대 의견",
+       "summary": "BAAJA가 상원(11/19)에 이어 하원(12/1)을 통과했다. 주정부가 1년 안에 결정하지 않으면 FERC가 직접 허가하고, 소송 제기 기한은 150일로 제한된다.",
+       "source": "파이낸셜뉴스", "url": "https://www.fnnews.com/news/202612030836190802"},
+      {"category": "수주", "title": "삼성E&A, 3.6조원 화공플랜트 수주·AA- 획득",
+       "summary": "지난해 매출의 40.29% 규모로 2월 받은 약 24억달러 LOA의 본계약이다. 발주처·공사명은 내년 5월 28일까지 비공개. 국내 신평사 2곳에서 AA-를 받았다.",
+       "source": "서울경제", "url": "https://m.sedaily.com/article/20122176"},
+      {"category": "유가", "title": "호르무즈 공격 확대에 브렌트 $95.33",
+       "summary": "유조선 공격과 후티의 사우디 겨냥으로 공급 우려가 커졌다. 美 전략비축유는 1982년 이후 최저 수준이다. WTI는 0.7% 오른 $86.99로 마감했다.",
+       "source": "Rigzone", "url": "https://www.rigzone.com/news/oil_climbs_as_supply_risks_intensify-02-dec-2026-185224-article"},
+      {"category": "美 고용", "title": "ADP 11월 민간고용 7.6만명, 예상 밑돌아",
+       "summary": "블룸버그 예상 8만명을 소폭 밑돌았고 10월은 8.6만명에서 6.7만명으로 하향됐다. 4일 발표될 비농업 고용 전망은 9만명, 실업률 4.1%.",
+       "source": "서울경제", "url": "https://m.sedaily.com/article/20122049"},
+      {"category": "실적", "title": "세일즈포스, 가이던스 부진에 시간외 10% 하락",
+       "summary": "3분기 매출 116.3억달러(+13%)로 예상을 넘었지만 4분기 매출 가이던스 121.4억~122.9억달러가 기대치(123.4억달러)를 밑돌았다.",
+       "source": "StockAnalysis", "url": "https://stockanalysis.com/news/crm-q3-fy2027-earnings-weak-forecast/"},
+      {"category": "환율", "title": "원·달러 4.9원 내린 1,321.3원",
+       "summary": "서울외환시장 오후 3시30분 기준 1,321.3원으로 전 거래일 주간종가보다 4.9원 내렸다. 같은 날 코스피는 외국인·기관 동반 순매수로 3.17% 올랐다.",
+       "source": "아시아경제", "url": "https://view.asiae.co.kr/article/2026120315395870796"}
+    ],
+    "analysis": [
+      {"label": "AI 인프라", "body": "엔비디아는 수출통제 리스크로 흔들렸지만 국내에선 전력기기와 AI 인프라(LG씨엔에스 +20.58%)로 매수가 번졌다. **칩에서 전력망으로** 순환매가 이어지는 모습이다."},
+      {"label": "금리·유가", "body": "ADP 부진에도 10년물은 5%대를 지켰고, 시장은 다음 주 FOMC 25bp 인상을 90% 넘게 반영하고 있다. 호르무즈발 유가 상승은 물가 경계를 키운다."},
+      {"label": "수주", "body": "삼성E&A의 3.6조원 수주는 해외 화공플랜트 본계약으로 이어진 사례다. 같은 날 태양광·연료전지·변압기·ESS 등 에너지 설비 수주 공시도 잇따랐다."}
+    ]
+  },
+  "dart": {
+    "headline": "삼성E&A 3.6조 플랜트, 전력·ESS 수주와 소각 공시가 이어졌다",
+    "sub": "12/3 접수 공시 중 투자 판단에 의미 있는 공시",
+    "date": "12/3",
+    "filings": [
+      {"time": "12/3", "company": "삼성E&A", "title": "단일판매ㆍ공급계약체결",
+       "point": "화공플랜트 3조6,376억원(매출 40.29%), 발주처·공사명 27.5.28까지 유보",
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800117"},
+      {"time": "12/3", "company": "한화시스템", "title": "단일판매ㆍ공급계약체결",
+       "point": "해남 신재생복합단지 태양광 EPC 1,500억원(매출 4.09%), ~2028.12",
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800125"},
+      {"time": "12/3", "company": "두산퓨얼셀", "title": "단일판매ㆍ공급계약체결",
+       "point": "안산그린솔루션 연료전지 310억원(매출 6.82%), 선급금 50%",
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800095"},
+      {"time": "12/3", "company": "산일전기", "title": "단일판매ㆍ공급계약체결",
+       "point": "美 BESS·신재생용 변압기 253.8억원(매출 5.06%), 상대방 유보",
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800226"},
+      {"time": "12/3", "company": "지투파워", "title": "단일판매ㆍ공급계약체결",
+       "point": "한국전력 계통안정화 ESS 기자재 207.2억원(매출 26.78%)",
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900194"},
+      {"time": "12/3", "company": "세경하이테크", "title": "주식소각결정",
+       "point": "자사주 155만5,597주(장부가 99.2억원), 12/18 소각 예정",
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900188"},
+      {"time": "12/3", "company": "대창", "title": "주요사항보고서(자기주식취득결정)",
+       "point": "30억원 장내매수(12/4~12/30), 취득 후 소각 예정",
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000165"},
+      {"time": "12/3", "company": "한익스프레스", "title": "무상증자결정",
+       "point": "보통주 1주당 0.3주, 배정기준일 12/18, 신주 상장 2027.1.14",
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000093"}
+    ],
+    "analysis": [
+      {"label": "수주", "body": "삼성E&A는 연매출의 40.29%에 해당하는 화공플랜트 본계약을 맺었다. 한화시스템(태양광)·두산퓨얼셀(연료전지)·산일전기(美 변압기)·지투파워(ESS)까지 **에너지·전력 설비 수주**가 하루에 몰렸다."},
+      {"label": "주주환원", "body": "세경하이테크는 장부가 99.2억원어치 자사주를 소각하고, 대창은 30억원어치 자사주를 사들여 소각하기로 했다. 한익스프레스는 1주당 0.3주 무상증자를 결정했다."}
+    ],
+    "source": "자료: DART 공시(dart.fss.or.kr). 목록·본문을 직접 열 수 없어 공시를 인용한 보도(스페셜타임스·딜사이트·서울경제·치킨스탁)로 금액·조건 확인. 접수 시각 미확인."
+  },
+  "outlook": {
+    "headline": "젠슨 황 공개 청문회·고용보고서·FOMC로 이어지는 금리 고비",
+    "sub": "향후 일정 · 체크포인트 · 결론",
+    "timeline": [
+      {"date": "12/04(금)", "event": "젠슨 황\n美 상원 청문회"},
+      {"date": "12/04(금)", "event": "美 11월\n고용보고서"},
+      {"date": "12/09(수)", "event": "한국 3분기\n국민소득 잠정"},
+      {"date": "12/10(목)", "event": "FOMC 결과\n04:00"},
+      {"date": "12/10(목)", "event": "선물·옵션 만기\n美 CPI 22:30"}
+    ],
+    "events": [
+      {"when": "12/04(금) 00:00", "country": "미국", "event": "젠슨 황 상원 은행위 공개 청문회(현지 12/3)", "note": "메가스피드·中 우회 반출이 쟁점"},
+      {"when": "12/04(금) 22:30", "country": "미국", "event": "11월 고용보고서", "note": "비농업 9만명·실업률 4.1% 예상(서울경제)"},
+      {"when": "12/08(화) 08:00", "country": "한국", "event": "10월 국제수지 잠정", "note": "한국은행 발표"},
+      {"when": "12/09(수) 08:00", "country": "한국", "event": "3분기 국민소득 잠정", "note": "한국은행 발표"},
+      {"when": "12/10(목) 04:00", "country": "미국", "event": "FOMC 결과·점도표(12/8~9)", "note": "25bp 인상 확률 약 91.5%(Kitco)"},
+      {"when": "12/10(목)", "country": "한국", "event": "선물·옵션 동시만기", "note": "12/11 코스피200 정기변경 적용"},
+      {"when": "12/10(목) 22:30", "country": "미국", "event": "11월 소비자물가(CPI)", "note": "FOMC 직후 물가 경로 확인"},
+      {"when": "12/16(수)", "country": "한국", "event": "11월 고용동향", "note": "국가데이터처 발표"}
+    ],
+    "checkpoints": [
+      {"head": "젠슨 황 청문회", "text": "공개 청문회 발언과\n반도체 대형주 반응"},
+      {"head": "BAAJA 서명", "text": "대통령 서명·발효 시점,\n전력기기 단기 과열 여부"},
+      {"head": "기관 수급", "text": "연기금·금융투자 매수 지속,\n개인 차익실현 규모"},
+      {"head": "美 금리·유가", "text": "10년물 5%대 유지 여부,\n호르무즈발 유가 흐름"}
+    ],
+    "bottom_line": "코스피는 美 반도체 약세에도 전력기기 급등과 기관의 매수 가세로 3.17% 올라 21거래일 만에 5,500선을 되찾았다. 6거래일간 17% 넘게 반등하며 낙폭을 상당 부분 만회했지만 개인은 2조4,040억원을 팔며 차익을 챙겼다. 美 10년물 5%대와 유가 상승, 다음 주 FOMC 인상 전망이 그대로인 만큼 **단기 급등 뒤 변동성**에 대비할 구간이다. 오늘 밤 젠슨 황 공개 청문회와 내일 고용보고서가 반도체 주도력 회복 여부를 가를 것이다.",
+    "source": "자료: 파이낸셜뉴스(청문회), 서울경제(고용 전망), 비건뉴스(12/1 게재 국내 통계 일정), Kitco(FOMC 확률), 전일 리포트 일정(CPI·만기). 시각은 KST."
+  },
+  "sources": [
+    {"title": "코스피, 기관‧외국인 쌍끌이 매수에 3%대 상승…5510선 마감 (아시아경제)", "url": "https://view.asiae.co.kr/article/2026120316074641276"},
+    {"title": "코스피 5518.27 마감…외국인·기관 쌍끌이에 3%대 급등 (위키트리)", "url": "https://www.wikitree.co.kr/articles/1180152"},
+    {"title": "코스피, 21거래일만에 5500선 탈환…개인 2.8조 '팔자'·외국인 1.1조 '사자' (이투데이)", "url": "https://www.etoday.co.kr/news/view/2656570"},
+    {"title": "코스피, 개인 2.4조 '팔자'에도 5500선 안착…6거래일 연속 상승 (EBN)", "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1733880"},
+    {"title": "'미국發 전력 훈풍' 반도체 가세…코스피 5500선 안착 (경제타임스)", "url": "https://www.ket.kr/news/article.html?no=42546"},
+    {"title": "美 송전망 투자 기대에 전력기기株 급등…대한전선 20%↑ (파이낸셜뉴스)", "url": "https://www.fnnews.com/news/202612031341267081"},
+    {"title": "美 인허가 개혁법안 통과…전력기기株 비중 늘릴 때 (파이낸셜뉴스)", "url": "https://www.fnnews.com/news/202612030836190802"},
+    {"title": "美 전력망 규제 완화 기대에…전선·전력기기株 이틀째 강세 (서울경제)", "url": "https://m.sedaily.com/article/20122174"},
+    {"title": "원·달러 환율, 4.9원 내린 1321.3원 (아시아경제)", "url": "https://view.asiae.co.kr/article/2026120315395870796"},
+    {"title": "How major US stock indexes fared Wednesday 12/2/2026 (AP via Yahoo Finance)", "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212554240.html"},
+    {"title": "Stock market today: Nasdaq breaks three-day rally as Nvidia shares sink (Yahoo Finance)", "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html"},
+    {"title": "[뉴욕증시] 반도체 차익실현에 다우지수만 상승…엔비디아, 3% 하락 (파이낸셜뉴스)", "url": "https://www.fnnews.com/news/202612030632185578"},
+    {"title": "Dow rises 0.6% while chip stocks sink 2.6% (The Company Chronicle)", "url": "https://thecompanychronicle.com/story/stocks-close-dow-up-0-6-percent-nasdaq-down-0-4-chips-sink-2-6-10-year-5-08-december-2-2026"},
+    {"title": "Forex Day Close Report, Dec 2, 2026 (The Library)", "url": "https://thelibraryestate.com/forex-day-close-report-dollar-tests-105-as-yen-retreats-from-intraday-extremes-dec-2-2026/"},
+    {"title": "Oil Climbs as Supply Risks Intensify (Rigzone)", "url": "https://www.rigzone.com/news/oil_climbs_as_supply_risks_intensify-02-dec-2026-185224-article"},
+    {"title": "Gold gains $54, silver jumps over 3% - Kitco PM Report", "url": "https://www.kitco.com/news/article/2026-12-02/gold-gains-54-silver-jumps-over-3-despite-rising-yields-hawkish-fed"},
+    {"title": "젠슨 황, 12시간 청문회 끝에…\"AI칩 中 밀반입\" 첫 인정 (파이낸셜뉴스)", "url": "https://www.fnnews.com/news/202612021826513118"},
+    {"title": "[뉴욕증시 마감] 엔비디아 칩 중국 유입 인정 파장 (블록미디어)", "url": "https://www.blockmedia.co.kr/archives/1173431"},
+    {"title": "미국 11월 민간 고용 7만 6000명 증가…예상치 소폭 밑돌아 (서울경제)", "url": "https://m.sedaily.com/article/20122049"},
+    {"title": "Salesforce's Q3 revenue grows 13% to $11.6B, but a weak Q4 forecast sends shares down 10% (StockAnalysis)", "url": "https://stockanalysis.com/news/crm-q3-fy2027-earnings-weak-forecast/"},
+    {"title": "3.6조 수주에 신용등급 AA- 획득…삼성E&A 8%↑ (서울경제)", "url": "https://m.sedaily.com/article/20122176"},
+    {"title": "[공시모음] 삼성E&A, 3.6조원 규모 공사계약 수주 外 (딜사이트)", "url": "https://dealsite.co.kr/articles/174022"},
+    {"title": "[공시] 삼성E&A 단일판매ㆍ공급계약체결 (스페셜타임스)", "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=493344"},
+    {"title": "[공시] 한화시스템 단일판매ㆍ공급계약체결 (스페셜타임스)", "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=493365"},
+    {"title": "[공시] 두산퓨얼셀 단일판매ㆍ공급계약체결 (스페셜타임스)", "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=493330"},
+    {"title": "[공시] 산일전기 단일판매ㆍ공급계약체결 (스페셜타임스)", "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=493464"},
+    {"title": "[공시] 지투파워 단일판매ㆍ공급계약체결 (스페셜타임스)", "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=493465"},
+    {"title": "세경하이테크 자기주식 소각 결정 (치킨스탁)", "url": "https://www.chickstockfi.com/news/wire/filing-kr-20261203900188"},
+    {"title": "대창, 자기주식 30억 원 장내 매수 취득 결정 (치킨스탁)", "url": "https://www.chickstockfi.com/news/wire/filing-kr-20261203000165"},
+    {"title": "한익스프레스 무상증자 결정 (치킨스탁)", "url": "https://www.chickstockfi.com/news/wire/filing-kr-20261203000093"},
+    {"title": "DART 오늘의 공시 2026.12.03", "url": "https://dart.fss.or.kr/dsac001/mainAll.do?selectDate=2026.12.03"},
+    {"title": "12월 경제지표 발표 잇따라…2일 물가·9일 국민소득 (비건뉴스)", "url": "https://www.vegannews.co.kr/news/article.html?no=414119"},
+    {"title": "12월 미국 주요 경제지표 발표 일정 (varianzz)", "url": "https://varianzz.com/insights/us-economic-calendar-2026-12"}
+  ]
+}
