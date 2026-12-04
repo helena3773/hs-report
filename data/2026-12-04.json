@@ -1,0 +1,256 @@
+{
+  "date": "2026-12-04",
+  "cutoff_kst": "2026-12-04 16:16",
+  "generated_at_kst": "2026-12-04 16:25",
+  "cover": {
+    "keyword": "AI SHOCK",
+    "sub": "OPENAI × FLOWS × FOMC",
+    "tagline": "오픈AI 매출 쇼크에 외국인 이탈\n코스피 5% 급락",
+    "lead": "코스피는 WSJ의 오픈AI 매출 정체 보도로 AI 투자 수익성 우려가 번지자 외국인이 6거래일 만에 매도로 돌아서며 5.01% 급락한 5,241.55로 마감했다. 장 초반 2.98% 올랐다가 뒤집혔고, 코스닥(-5.92%)과 함께 오후 매도 사이드카가 발동됐다. 삼성전자·SK하이닉스는 6%대 내렸다.",
+    "messages": [
+      {"tag": "OpenAI", "title": "오픈AI 매출 정체, AI 우려 재점화",
+       "body": "WSJ에 따르면 오픈AI의 11월 말 연환산 매출은 약 500억달러로 두 달 전과 비슷해 4분기 내부 목표를 약 20% 밑돌았다. 닛케이 -2.70%, **삼성전자 -6.07%, SK하이닉스 -6.28%**."},
+      {"tag": "Flows", "title": "외국인 6거래일 만에 매도 전환",
+       "body": "코스피에서 외국인이 9,579억원, 개인이 4,442억원을 팔고 기관만 4,633억원을 샀다(KRX). 프로그램 비차익은 **1조2,830억원 순매도**였다."},
+      {"tag": "Reversal", "title": "+2.98%에서 -5.01%로 급반전",
+       "body": "장 초반 5,682.55까지 올랐다가 11시 42분께 하락 전환해 고저차가 455.68p에 달했다. 코스닥 14:13, 코스피 14:43 **매도 사이드카**가 잇따라 발동됐다."}
+    ],
+    "chain": [
+      {"head": "WSJ 오픈AI 보도", "text": "연환산 매출 500억$\n내부 목표 20% 하회"},
+      {"head": "AI·반도체 매도", "text": "하이닉스 -6.28%\n삼성전기 -8.96%"},
+      {"head": "외국인 순매도", "text": "코스피 -5.01%\n양 시장 사이드카"}
+    ],
+    "asset_moves": [
+      {"name": "코스피", "change_pct": -5.01},
+      {"name": "코스닥", "change_pct": -5.92},
+      {"name": "S&P500", "change_pct": 0.06},
+      {"name": "나스닥", "change_pct": 0.34},
+      {"name": "美 반도체(SOX)", "change_pct": 3.90},
+      {"name": "WTI", "change_pct": -3.02},
+      {"name": "금 현물", "change_pct": 0.32}
+    ],
+    "korea_snapshot": [
+      {"name": "코스피", "value": "5,241.55"},
+      {"name": "코스닥", "value": "711.39"},
+      {"name": "원/달러", "value": "1,322.7원"},
+      {"name": "외국인(코스피)", "value": "-9,579억"}
+    ],
+    "global_snapshot": [
+      {"name": "S&P500 (12/3)", "value": "+0.06%"},
+      {"name": "나스닥 (12/3)", "value": "+0.34%"},
+      {"name": "美 10년물", "value": "5.06%"},
+      {"name": "브렌트", "value": "$92.94"}
+    ]
+  },
+  "kpis": [
+    {"label": "코스피", "value": "5,241.55", "note": "-5.01%, 7거래일 만에 하락"},
+    {"label": "코스닥", "value": "711.39", "note": "-5.92%, 14:13 매도 사이드카"},
+    {"label": "원/달러 (15:30)", "value": "1,322.7원", "note": "+1.4원, 장중 1,314.6원 저점"},
+    {"label": "외국인 순매수 (코스피)", "value": "-9,579억", "note": "기관 +4,633억 · 개인 -4,442억"},
+    {"label": "美 반도체 SOX (12/3)", "value": "+3.90%", "note": "AMD +7.15%, 엔비디아 -0.76%"},
+    {"label": "美 10년물 (12/3)", "value": "5.06%", "note": "-1.2bp, 고용지표 대기"}
+  ],
+  "summary": {
+    "headline": "오픈AI 매출 정체 보도에 외국인 이탈, 7거래일 만에 5% 급락",
+    "keywords": [
+      {"keyword": "오픈AI 매출", "fact": "11월 말 연환산 약 500억달러, 4분기 내부 목표 약 20% 하회(WSJ)", "implication": "AI 수익성 의구심"},
+      {"keyword": "매도 사이드카", "fact": "코스닥 14:13, 코스피 14:43 발동, 코스피 올해 34번째 매도", "implication": "투매 확산"},
+      {"keyword": "외국인 매도", "fact": "코스피 외국인 -9,579억원, 비차익 프로그램 -1조2,830억원", "implication": "6거래일 만의 매도 전환"},
+      {"keyword": "젠슨 황 청문회", "fact": "상원 은행위 3시간 증언, 엔비디아 -0.76%·SOX +3.90%", "implication": "수출통제 강화 가능성"},
+      {"keyword": "NSA 암호 경고", "fact": "AI발 암호 위협 경고에 비트코인 약 12% 급락, 보안주 급등", "implication": "보안·양자 테마 부각"},
+      {"keyword": "현대건설 수주", "fact": "압구정3구역 재건축 5조5,462억원, 매출의 17.85%", "implication": "대형 정비사업 수주"}
+    ]
+  },
+  "global": {
+    "headline": "젠슨 황 청문회 속 반도체 3.9% 반등, 다우는 7일 만에 하락",
+    "sub": "12/3 美 증시 · 반도체 · 금리 · 달러 · 원자재",
+    "analysis": [
+      {"label": "발생 사실", "body": "12/3 S&P500은 0.06% 오른 7,405.98, 나스닥은 0.34% 오른 24,773.02로 마감했고 다우는 0.20% 내려 7거래일 연속 상승을 멈췄다. 젠슨 황 CEO가 상원 은행위 공개 청문회에서 증언하는 동안 엔비디아는 0.76% 내렸지만 AMD(+7.15%)·마이크론(+5.78%)이 올라 필라델피아 반도체지수는 3.90% 뛰었다."},
+      {"label": "시장 영향", "body": "**NSA의 'AI발 암호 위협' 경고**에 비트코인이 약 12% 급락해 2년여 만의 최저로 내려갔고 팔로알토(+14.2%)·크라우드스트라이크(+13.53%) 등 보안주가 급등했다. 신규 실업수당 청구는 18.1만건으로 1969년 5월 이후 최저. 10년물은 5.06%(-1.2bp), WTI는 차익실현에 3.02% 내렸다."},
+      {"label": "시사점", "body": "美 장 마감 뒤 WSJ가 오픈AI 매출 정체를 보도하자 아시아 AI주가 일제히 흔들렸다(닛케이 -2.70%). 오늘 밤 11월 고용보고서(예상 9만명)와 다음 주 FOMC·브로드컴 실적이 AI 투자 심리의 분기점이다."}
+    ],
+    "index_date": "12/3",
+    "indices": [
+      {"name": "S&P500", "change_pct": 0.06},
+      {"name": "나스닥", "change_pct": 0.34},
+      {"name": "다우", "change_pct": -0.20},
+      {"name": "반도체(SOX)", "change_pct": 3.90}
+    ],
+    "rates_fx": [
+      {"name": "美 10년물", "value": "5.06%", "change": "-1.2bp"},
+      {"name": "달러인덱스", "value": "105.03", "change": "+0.26%"},
+      {"name": "원/달러(12/4)", "value": "1,322.7원", "change": "+1.4원"},
+      {"name": "WTI(1월물)", "value": "$84.36", "change": "-3.02%"},
+      {"name": "브렌트(2월물)", "value": "$92.94", "change": "-2.51%"},
+      {"name": "금 현물", "value": "$3,679.34", "change": "+0.32%"}
+    ],
+    "source": "자료: AP·MTN·한양경제(지수·SOX·종목), rallies.ai(10년물 5.064%), Reuters 뉴욕 오후 기준(달러인덱스), Rigzone·한양경제(유가 정산가), USAGold(금), 서울외환시장 15:30.",
+    "watch": [
+      {"head": "엔비디아", "text": "-0.76%\n젠슨 황 상원 청문회"},
+      {"head": "AMD", "text": "+7.15%\n엔비디아 외 반도체 강세"},
+      {"head": "팔로알토", "text": "+14.2%\nNSA 암호 경고에 보안주 급등"},
+      {"head": "스트래티지", "text": "-15.49%\n비트코인 약 12% 급락"}
+    ]
+  },
+  "korea": {
+    "headline": "오픈AI 쇼크·외국인 매도에 5% 급락, 양 시장 매도 사이드카",
+    "sub": "12/4 코스피 · 코스닥 · 투자자별 수급 · 주요 종목",
+    "date": "12/4",
+    "indices": [
+      {"name": "코스피", "close": 5241.55, "change_pct": -5.01, "driver": "오픈AI 매출 둔화 보도에 외국인 매도, 장중 5,682.55(+2.98%)서 급반전"},
+      {"name": "코스닥", "close": 711.39, "change_pct": -5.92, "driver": "14:13 매도 사이드카, 레인보우로보틱스 -14.09% 등 시총 상위 일제히 하락"}
+    ],
+    "flows": {
+      "unit": "억원, KRX 기준",
+      "markets": [
+        {"market": "코스피", "individual": -4442, "foreign": -9579, "institution": 4633}
+      ]
+    },
+    "movers": [
+      {"name": "레인보우로보틱스", "change_pct": -14.09, "reason": "코스닥 시총 상위 중 낙폭 최대"},
+      {"name": "삼성전기", "change_pct": -8.96, "reason": "반도체·AI 관련주 일제 하락"},
+      {"name": "SK스퀘어", "change_pct": -6.82, "reason": "하이닉스 지주사 동반 약세"},
+      {"name": "SK하이닉스", "change_pct": -6.28, "reason": "125.3만원, 장중 142만원 넘었다 반납"},
+      {"name": "삼성전자", "change_pct": -6.07, "reason": "18.88만원, 장중 21만원 넘었다 반납"},
+      {"name": "삼성바이오로직스", "change_pct": 0.46, "reason": "코스피 시총 상위 중 유일한 상승"}
+    ],
+    "analysis": [
+      {"label": "해석", "body": "미래에셋증권은 오픈AI 성장 둔화가 **데이터센터 투자 위축**으로 이어지면 반도체 중장기 수요에 부담이 될 수 있다고 봤다. 6거래일 17.47% 급반등 뒤 차익실현이 겹쳤고, 대형주(-5.22%)가 중형(-3.16%)·소형주(-2.06%)보다 크게 빠졌다."},
+      {"label": "체크", "body": "음식료·담배(+0.63%)만 오르고 기계·장비(-7.96%)·전기·전자(-6.39%)가 크게 내렸다. 하락 759·상승 127종목. 원/달러는 장중 1,314.6원으로 2년2개월 만의 최저를 찍은 뒤 **막판 1,322.7원으로 반등**했다."}
+    ],
+    "source": "자료: 한국거래소(EBN 15:48·서울신문·파이낸셜뉴스 인용), 업종은 이투데이. 수급은 KRX 기준이며 한국경제·이투데이 등은 외국인 -1조3,378억원(집계 기준 상이). 코스닥 수급은 기준이 엇갈려 제외."
+  },
+  "news": {
+    "headline": "오픈AI 매출 정체·젠슨 황 청문회·NSA 경고가 AI주를 흔들었다",
+    "sub": "AI · 증시 · 아시아 · 반도체 · 보안 · 美 고용 · 환율",
+    "items": [
+      {"category": "AI", "title": "WSJ \"오픈AI 연환산 매출 500억달러에 정체\"",
+       "summary": "11월 말 연환산 매출이 두 달 전과 비슷해 4분기 내부 목표를 약 20% 밑돌았다. GPT-6.2 반응이 엇갈린 영향으로 분석됐고, ChatGPT 광고 연환산 매출은 30억달러.",
+       "source": "StockAnalysis", "url": "https://stockanalysis.com/news/openai-trails-q4-revenue-targets/"},
+      {"category": "증시", "title": "코스피 5% 급락, 양 시장 매도 사이드카",
+       "summary": "장중 +2.98%에서 -5.01%로 뒤집혀 고저차가 455.68p에 달했다. 코스닥 14:13, 코스피 14:43 매도 사이드카가 발동됐고 삼성전자·SK하이닉스가 6%대 내렸다.",
+       "source": "한국경제", "url": "https://www.hankyung.com/article/2026120401906"},
+      {"category": "아시아", "title": "닛케이 2.70% 급락, 6만선 아래로",
+       "summary": "오픈AI 실적 우려에 AI주가 매도되며 59,944.73엔으로 마감해 7거래일 연속 상승이 끝났다. 소프트뱅크그룹은 오후 한때 10% 넘게 빠졌다.",
+       "source": "뉴스핌", "url": "https://newspim.com/news/view/20261204001002"},
+      {"category": "반도체", "title": "젠슨 황 상원 청문회, 엔비디아 0.8% 하락",
+       "summary": "상원 은행위에서 3시간 넘게 질의를 받았고 엔비디아 분할론도 거론됐다. 다른 반도체주는 올라 SOX는 3.9% 상승. KB증권은 수출통제 강화 가능성을 짚었다.",
+       "source": "헤럴드경제", "url": "https://biz.heraldcorp.com/article/10959240"},
+      {"category": "보안", "title": "NSA 'AI발 암호 위협' 경고에 비트코인 급락",
+       "summary": "NSA가 AI 기업들의 발견이 일부 암호체계에 '중대한 위협'이라며 양자내성암호 전환을 서두르라고 했다. 비트코인은 약 12% 내려 2년여 만의 최저.",
+       "source": "Euronews", "url": "https://www.euronews.com/2026/12/03/bitcoin-plunges-to-two-year-low-after-nsa-warns-ai-discoveries-threaten-cryptography"},
+      {"category": "美 고용", "title": "실업수당 청구 18.1만건, 1969년 이후 최저",
+       "summary": "예상(19.5만건)을 밑돌았지만 추수감사절 계절조정 왜곡 가능성이 있다. 4일 발표될 비농업 고용 예상은 9만명, 실업률 4.1%(Reuters).",
+       "source": "StartupFortune", "url": "https://startupfortune.com/us-jobless-claims-fall-to-181000-a-57-year-low-a-week-before-the-feds-december-9-meeting/"},
+      {"category": "환율", "title": "원·달러 1,322.7원, 장중 2년여 만의 저점 뒤 반등",
+       "summary": "장중 1,314.6원까지 내려 2024년 9월 말 이후 최저였지만, 증시 급락에 막판 3분 새 5.1원 올라 전일보다 1.4원 오른 채 마감했다.",
+       "source": "서울경제", "url": "https://www.sedaily.com/article/20122932"}
+    ],
+    "analysis": [
+      {"label": "AI 수익화", "body": "젠슨 황 청문회보다 **오픈AI 매출 정체**가 더 큰 충격이었다. AI 개발사 수익성이 흔들리면 데이터센터·GPU·메모리 수요 전망도 함께 흔들린다는 우려가 아시아 AI주 전반으로 번졌다."},
+      {"label": "금리·달러", "body": "실업수당 청구가 57년 만의 최저로 고용이 견조해 다음 주 FOMC 25bp 인상 전망(CME 약 92%)이 유지됐다. 달러인덱스 105선과 엔화 약세도 원화에 부담이다."},
+      {"label": "보안·양자", "body": "NSA 경고에 암호화폐는 급락하고 보안·양자컴퓨팅주는 급등했다. AI 기술 진전이 업종별로 정반대 재료로 반영되는 국면이다."}
+    ]
+  },
+  "dart": {
+    "headline": "현대건설 5.5조 압구정 재건축, 정비사업·방산 수주와 소각 공시",
+    "sub": "12/4 접수 공시 중 투자 판단에 의미 있는 공시",
+    "date": "12/4",
+    "filings": [
+      {"time": "12/4", "company": "현대건설", "title": "단일판매ㆍ공급계약체결",
+       "point": "압구정3구역 재건축 5조5,462억원(매출 17.85%), 착공 후 67개월",
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800252"},
+      {"time": "12/4", "company": "DL이앤씨", "title": "단일판매ㆍ공급계약체결",
+       "point": "부산 광안A구역 재개발 9,884억원(매출 13.3%), 지분 80%·48개월",
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800323"},
+      {"time": "12/4", "company": "한화시스템", "title": "단일판매ㆍ공급계약체결",
+       "point": "국과연 SAR 군집위성 개발 3,350억원(매출 9.14%), ~2031.11",
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800096"},
+      {"time": "12/4", "company": "신한지주", "title": "주요사항보고서(상각형조건부자본증권발행결정)",
+       "point": "신종자본증권 권면총액 2,700억원(최대 4,000억원)",
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000500"},
+      {"time": "12/4", "company": "와이엠씨", "title": "주식소각결정",
+       "point": "자사주 65만1,138주 소각, 12/11 예정(밸류업 목표 초과)",
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900421"},
+      {"time": "12/4", "company": "한독크린텍", "title": "주식소각결정",
+       "point": "자사주 23만5,000주(장부가 20.8억원), 12/10 소각 예정",
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900292"},
+      {"time": "12/4", "company": "신흥", "title": "주식소각결정",
+       "point": "자사주 10만주, 12/9 소각 예정",
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800226"},
+      {"time": "12/4", "company": "핌스", "title": "주요사항보고서(자기주식취득결정)",
+       "point": "8만2,759주(약 3억원) 장내 취득, 12/7~2027.3.3",
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000264"}
+    ],
+    "analysis": [
+      {"label": "수주", "body": "현대건설은 연매출의 17.85%인 **압구정3구역 재건축(5.5조원)** 계약을 공시했고 DL이앤씨도 부산 광안A구역(9,884억원)을 따냈다. 한화시스템은 국방과학연구소와 3,350억원 규모 SAR 군집위성 개발 계약을 맺었다."},
+      {"label": "자본·환원", "body": "신한지주는 최대 4,000억원 신종자본증권 발행을 결의했다. 와이엠씨·한독크린텍·신흥은 자사주 소각을, 핌스는 약 3억원어치 자사주 취득을 결정했다."}
+    ],
+    "source": "자료: DART 공시(dart.fss.or.kr). 목록·본문을 직접 열 수 없어 공시를 인용한 보도(스페셜타임스·디지털투데이·뉴에라코리아·치킨스탁·글로벌이코노믹)로 금액 확인. 접수 시각 미확인."
+  },
+  "outlook": {
+    "headline": "오늘 밤 고용보고서, 다음 주 FOMC·브로드컴·CPI가 연속 시험대",
+    "sub": "향후 일정 · 체크포인트 · 결론",
+    "timeline": [
+      {"date": "12/04(금)", "event": "美 11월\n고용보고서 22:30"},
+      {"date": "12/09(수)", "event": "한국 3분기\n국민소득 잠정"},
+      {"date": "12/10(목)", "event": "FOMC 결과\n04:00"},
+      {"date": "12/10(목)", "event": "브로드컴 실적\n(美 12/9 장 마감 후)"},
+      {"date": "12/10(목)", "event": "선물·옵션 만기\n美 CPI 22:30"}
+    ],
+    "events": [
+      {"when": "12/04(금) 22:30", "country": "미국", "event": "11월 고용보고서", "note": "비농업 9만명·실업률 4.1% 예상(Reuters)"},
+      {"when": "12/08(화) 08:00", "country": "한국", "event": "10월 국제수지 잠정", "note": "한국은행 발표"},
+      {"when": "12/09(수) 08:00", "country": "한국", "event": "3분기 국민소득 잠정", "note": "한국은행 발표"},
+      {"when": "12/10(목) 04:00", "country": "미국", "event": "FOMC 결과·점도표(12/8~9)", "note": "25bp 인상 확률 약 92%(CME FedWatch)"},
+      {"when": "12/10(목) 07:00", "country": "미국", "event": "브로드컴 4분기 실적·컨퍼런스콜", "note": "美 12/9 장 마감 후 발표, 콜 17:00 ET"},
+      {"when": "12/10(목)", "country": "한국", "event": "선물·옵션 동시만기", "note": "12/11 코스피200 정기변경 적용"},
+      {"when": "12/10(목) 22:30", "country": "미국", "event": "11월 소비자물가(CPI)", "note": "FOMC 직후 물가 경로 확인(BLS)"},
+      {"when": "12/15(화) 22:30", "country": "미국", "event": "11월 생산자물가(PPI)", "note": "BLS 발표"}
+    ],
+    "checkpoints": [
+      {"head": "美 고용보고서", "text": "비농업 9만명 예상 대비 결과,\n10년물·달러 반응"},
+      {"head": "AI 수익성", "text": "오픈AI 후속 보도,\n브로드컴 AI 매출 가이던스"},
+      {"head": "외국인 수급", "text": "6거래일 매수 뒤 매도 전환,\n이탈 지속 여부"},
+      {"head": "FOMC", "text": "25bp 인상 여부와\n점도표상 추가 인상 신호"}
+    ],
+    "bottom_line": "코스피는 장 초반 5,682.55까지 오르며 5,700선을 넘보다 WSJ의 오픈AI 매출 정체 보도에 외국인이 매도로 돌아서며 5.01% 급락한 5,241.55로 마감했다. 6거래일 17% 넘는 급반등 뒤 AI 수익성 의구심이 다시 불거진 만큼 **변동성 확대**를 전제로 대응할 구간이다. 오늘 밤 고용보고서, 다음 주 FOMC(인상 확률 약 92%)와 브로드컴 실적·CPI가 AI 투자 심리와 금리 방향을 가를 것이다.",
+    "source": "자료: BLS 12월 일정(고용·CPI·PPI), Broadcom IR(실적일), StartupFortune(Reuters 전망), MTN(CME FedWatch), 비건뉴스(국내 통계 일정). 시각은 KST."
+  },
+  "sources": [
+    {"title": "코스피, 오픈AI 쇼크에 5% 급락…외국인마저 '팔자' 돌아섰다 (EBN)", "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1733986"},
+    {"title": "[마감시황]코스피 5,241.55로 5.01% 급락 마감…외국인·개인 동반 매도 (서울신문)", "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/04/20261204500201"},
+    {"title": "코스피 반등 '6일 천하'…동반 매도 사이드카 발동 [fn마감시황] (파이낸셜뉴스)", "url": "https://www.fnnews.com/news/202612041538460624"},
+    {"title": "외국인 1.3조 던졌다…코스피 5% 급락 검은 금요일 (한국경제)", "url": "https://www.hankyung.com/article/2026120401906"},
+    {"title": "코스피, 5700선 바라보다 5200선 추락…'오픈AI 쇼크'에 검은 금요일 (이투데이)", "url": "https://etoday.co.kr/news/view/2657112"},
+    {"title": "[마감시황] 오픈AI 매출 둔화 우려에 코스피 5% 급락…7거래일 만에 하락 전환 (아주경제)", "url": "https://www.ajunews.com/view/20261204155938040"},
+    {"title": "[마감시황] 외국인 1.3조 팔자에 코스피 5% 급락…코스닥도 6%↓ (뉴스핌)", "url": "https://www.newspim.com/news/view/20261204000949"},
+    {"title": "코스피 돌연 주르륵, 5400 깨졌다...'오픈AI 매출부진' 외인 순매도 (머니투데이)", "url": "https://www.mt.co.kr/stock/2026/12/04/2026120412461332088"},
+    {"title": "원·달러 환율, 1.4원 오른 1322.7원 (아시아경제)", "url": "https://view.asiae.co.kr/article/2026120415332048052"},
+    {"title": "코스피 5% 폭락에 원화도 출렁…환율 장 막판 급반등 (서울경제)", "url": "https://www.sedaily.com/article/20122932"},
+    {"title": "[일본 증시] 닛케이, 오픈AI 실적 우려에 급락...6만선 아래로 (뉴스핌)", "url": "https://newspim.com/news/view/20261204001002"},
+    {"title": "How major US stock indexes fared Thursday 12/3/2026 (AP via Yahoo Finance)", "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212014343.html"},
+    {"title": "엔비디아 하락에도 나스닥 0.34%↑다우는 약세 [뉴욕마감] (MTN)", "url": "https://news.mtn.co.kr/article/2026120406350363738"},
+    {"title": "[뉴욕 증시] AI發 보안 위협·엔비디아 약세 … 3대 지수 혼조 마감 (한양경제)", "url": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80096"},
+    {"title": "젠슨 황 청문회에도 삼전·닉스는 달렸다 (헤럴드경제)", "url": "https://biz.heraldcorp.com/article/10959240"},
+    {"title": "OpenAI trails its internal Q4 revenue targets as annualized revenue stalls at about $50B (StockAnalysis)", "url": "https://stockanalysis.com/news/openai-trails-q4-revenue-targets/"},
+    {"title": "Bitcoin plunges to two-year low after NSA warns AI discoveries threaten cryptography (Euronews)", "url": "https://www.euronews.com/2026/12/03/bitcoin-plunges-to-two-year-low-after-nsa-warns-ai-discoveries-threaten-cryptography"},
+    {"title": "US jobless claims fall to 181,000, a 57-year low (Startup Fortune)", "url": "https://startupfortune.com/us-jobless-claims-fall-to-181000-a-57-year-low-a-week-before-the-feds-december-9-meeting/"},
+    {"title": "US yields down slightly as investors await November jobs report (rallies.ai)", "url": "https://rallies.ai/news/us-yields-down-slightly-as-investors-await-november-jobs-report-357b4b917c7a4040"},
+    {"title": "Forex Day Close Report: Dollar Holds Above 105, Dec 3, 2026 (The Library)", "url": "https://thelibraryestate.com/forex-day-close-report-dollar-holds-above-105-as-risk-aversion-and-yen-warnings-shape-trading-dec-3-2026/"},
+    {"title": "Oil Falls as Traders Take Profits (Rigzone)", "url": "https://www.rigzone.com/news/wire/oil_falls_as_traders_take_profits-03-dec-2026-185235-article/"},
+    {"title": "Daily Precious Metals Market Report, December 3, 2026 (USAGold)", "url": "https://www.usagold.com/daily-precious-metals-market-report-december-3-2026/"},
+    {"title": "[공시] 현대건설 단일판매ㆍ공급계약체결 (스페셜타임스)", "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=494051"},
+    {"title": "DL이앤씨, 부산 광안A구역 재개발 9884억 수주…매출의 13.3% 규모 (뉴에라코리아)", "url": "https://newerakorea.com/news/2026/12/375500-20261204800323"},
+    {"title": "한화시스템, 국방과학연구소와 3349억7273만원 규모 SAR군집위성 개발 계약 (디지털투데이)", "url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=720574"},
+    {"title": "[개장 전 주요 공시] HD현대삼호·CJ대한통운·두산밥캣·파라다이스 등 (글로벌이코노믹)", "url": "https://www.g-enews.com/article/Securities/2026/12/202612040815513675923c501012_1"},
+    {"title": "와이엠씨 자기주식 651,138주 소각 결정 (치킨스탁)", "url": "https://www.chickstockfi.com/news/wire/filing-kr-20261204900421"},
+    {"title": "한독크린텍, 기취득 자기주식 235,000주 소각 결정 (치킨스탁)", "url": "https://www.chickstockfi.com/news/wire/filing-kr-20261204900292"},
+    {"title": "신흥, 기취득 자기주식 100,000주 12월 9일 소각 (치킨스탁)", "url": "https://www.chickstockfi.com/news/wire/filing-kr-20261204800226"},
+    {"title": "핌스 주요사항보고서(자기주식취득결정) (치킨스탁)", "url": "https://www.chickstockfi.com/disclosures/20261204000264"},
+    {"title": "DART 오늘의 공시 2026.12.04", "url": "https://dart.fss.or.kr/dsac001/mainAll.do?selectDate=2026.12.04"},
+    {"title": "BLS Release Calendar, December 2026", "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"},
+    {"title": "Broadcom Inc. to Announce Fourth Quarter and Fiscal Year 2026 Financial Results on December 9, 2026 (Finviz)", "url": "https://finviz.com/news/418980/broadcom-inc-to-announce-fourth-quarter-and-fiscal-year-2026-financial-results-on-wednesday-december-9-2026"},
+    {"title": "12월 경제지표 발표 잇따라…2일 물가·9일 국민소득 (비건뉴스)", "url": "https://www.vegannews.co.kr/news/article.html?no=414119"}
+  ]
+}

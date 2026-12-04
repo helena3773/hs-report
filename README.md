@@ -16,6 +16,7 @@ Claude가 예약 작업으로 자료를 조사해 데이터를 만들고, 이 �
 
 | 날짜 | 리포트 | 한 줄 요약 |
 |---|---|---|
+| 2026-12-04 | [HTML 보기](https://helena3773.github.io/hs-report/reports/2026/12/2026-12-04_HS_Daily.html) · [PPTX](reports/2026/12/2026-12-04_HS_Daily.pptx) | 코스피는 WSJ의 오픈AI 매출 정체 보도로 AI 투자 수익성 우려가 번지자 외국인이 6거래일 만에 매도로 돌아서며 5.01% 급락한 5,241.55로 마감했다… |
 | 2026-12-03 | [HTML 보기](https://helena3773.github.io/hs-report/reports/2026/12/2026-12-03_HS_Daily.html) · [PPTX](reports/2026/12/2026-12-03_HS_Daily.pptx) | 코스피는 美 전력망 인허가 개혁법(BAAJA) 하원 통과 이틀째 전력기기주가 급등하고 기관이 외국인 매수에 가세하면서 3.17% 오른 5,518.27로 마감해 … |
 | 2026-12-02 | [HTML 보기](https://helena3773.github.io/hs-report/reports/2026/12/2026-12-02_HS_Daily.html) · [PPTX](reports/2026/12/2026-12-02_HS_Daily.pptx) | 코스피는 간밤 필라델피아 반도체지수가 4.71% 급등하고 美 전력망 인허가 개혁법이 하원을 통과하자 5거래일 연속 올라 5,348.86으로 마감했다. 외국인이 … |
 | 2026-12-01 | [HTML 보기](https://helena3773.github.io/hs-report/reports/2026/12/2026-12-01_HS_Daily.html) · [PPTX](reports/2026/12/2026-12-01_HS_Daily.pptx) | 12월 첫 거래일 코스피는 11월 반도체 수출이 629.8억달러로 사상 최대를 기록하고 간밤 美 AI·반도체주가 반등하자 4거래일 연속 올라 5,284.58로 … |
