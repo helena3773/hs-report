@@ -1,0 +1,258 @@
+{
+  "date": "2026-12-07",
+  "cutoff_kst": "2026-12-07 16:16",
+  "generated_at_kst": "2026-12-07 16:40",
+  "cover": {
+    "keyword": "NVDA SHOCK",
+    "sub": "NVIDIA × JOBS × SECURITY",
+    "tagline": "엔비디아 공시 지연에 반도체 약세\n보안주는 상한가",
+    "lead": "코스피는 엔비디아의 분기보고서(10-Q) 제출 지연과 필라델피아 반도체지수 6.40% 급락 여파로 1.90% 상승 출발분을 반납하고 0.34% 내린 5,223.94로 마감했다. 외국인·기관이 동반 매도했고 삼성전자·SK하이닉스가 1%대 내렸다. LG에너지솔루션 해킹 소식에 보안주는 급등했다.",
+    "messages": [
+      {"tag": "Nvidia", "title": "엔비디아 10-Q 지연에 SOX 급락",
+       "body": "엔비디아가 내부통제의 중대한 취약점을 밝히며 3분기 10-Q 제출을 12/9로 미뤘고 주가는 7.81% 급락했다. 오픈AI 매출 정체 보도까지 겹쳐 SOX -6.40%, **삼성전자 -1.75%, SK하이닉스 -1.52%**."},
+      {"tag": "Flows", "title": "외국인·기관 매도에 반등 반납",
+       "body": "코스피는 5,341.38(+1.90%)로 출발했지만 장중 5,128.12(-2.16%)까지 밀렸다. 외국인 5,863억원, 기관 3,037억원 순매도(KRX 잠정). 다만 **상승 626·하락 243종목**으로 중소형주는 선방했다."},
+      {"tag": "Security", "title": "LG엔솔 해킹에 보안주 상한가",
+       "body": "LG에너지솔루션이 사이버 공격으로 전 세계 공장 가동을 멈추자 **지니언스·아톤 상한가**, 삼성에스디에스 +10.08%. 고려아연(+12.18%) 등 금속·지주사로 순환매가 이어졌고 LG엔솔은 2.74% 내렸다."}
+    ],
+    "chain": [
+      {"head": "엔비디아 10-Q 지연", "text": "내부통제 취약점\nNVDA -7.81%"},
+      {"head": "美 반도체 급락", "text": "SOX -6.40%\n나스닥 -2.37%"},
+      {"head": "외국인·기관 매도", "text": "코스피 -0.34%\n보안·금속 순환매"}
+    ],
+    "asset_moves": [
+      {"name": "코스피", "change_pct": -0.34},
+      {"name": "코스닥", "change_pct": -0.58},
+      {"name": "S&P500", "change_pct": -1.47},
+      {"name": "나스닥", "change_pct": -2.37},
+      {"name": "美 반도체(SOX)", "change_pct": -6.40},
+      {"name": "WTI", "change_pct": -1.43},
+      {"name": "금", "change_pct": 1.64}
+    ],
+    "korea_snapshot": [
+      {"name": "코스피", "value": "5,223.94"},
+      {"name": "코스닥", "value": "707.27"},
+      {"name": "원/달러", "value": "1,314.4원"},
+      {"name": "외국인(코스피)", "value": "-5,863억"}
+    ],
+    "global_snapshot": [
+      {"name": "S&P500 (12/4)", "value": "-1.47%"},
+      {"name": "나스닥 (12/4)", "value": "-2.37%"},
+      {"name": "美 10년물", "value": "5.01%"},
+      {"name": "WTI", "value": "$83.15"}
+    ]
+  },
+  "kpis": [
+    {"label": "코스피", "value": "5,223.94", "note": "-0.34%, 장중 저점 5,128.12"},
+    {"label": "코스닥", "value": "707.27", "note": "-0.58%, 장중 699.57"},
+    {"label": "원/달러 (15:30)", "value": "1,314.4원", "note": "-8.3원, 약 2년3개월 만 최저"},
+    {"label": "외국인 순매수 (코스피)", "value": "-5,863억", "note": "기관 -3,037억 · 개인 -17억"},
+    {"label": "美 반도체 SOX (12/4)", "value": "-6.40%", "note": "엔비디아 -7.81%, AMD -8.01%"},
+    {"label": "美 11월 비농업 고용", "value": "-6천명", "note": "예상 +8.6만명, 실업률 4.0%"}
+  ],
+  "summary": {
+    "headline": "엔비디아 쇼크에 반도체 약세, 코스피 상승 출발 뒤 0.34% 하락",
+    "keywords": [
+      {"keyword": "엔비디아 10-Q", "fact": "내부통제 중대 취약점, 12/9 제출 예정. 주가 -7.81%", "implication": "AI 대장주 신뢰 훼손"},
+      {"keyword": "SOX 급락", "fact": "1만선 돌파 하루 만에 -6.40%, AMD -8.01%·브로드컴 -7.82%", "implication": "반도체 투심 위축"},
+      {"keyword": "美 고용 감소", "fact": "11월 비농업 -6천명(예상 +8.6만), 실업률 4.0%", "implication": "금리·달러 하락"},
+      {"keyword": "LG엔솔 해킹", "fact": "6일 새벽 사이버 공격 감지, 전 세계 공장 생산 중단", "implication": "보안주 급등 재료"},
+      {"keyword": "보안주 상한가", "fact": "지니언스 +29.96%, 아톤 +29.89%, 안랩 +15.81%", "implication": "보안 투자 확대 기대"},
+      {"keyword": "원화 강세", "fact": "1,314.4원(-8.3원), 장중 1,313.0원 연저점 경신", "implication": "수출업체 달러 매도"}
+    ]
+  },
+  "global": {
+    "headline": "엔비디아 10-Q 지연·고용 감소에 SOX 6.4%, 나스닥 2.4% 하락",
+    "sub": "12/4 美 증시 · 반도체 · 고용 · 금리 · 달러 · 원자재",
+    "analysis": [
+      {"label": "발생 사실", "body": "12/4 S&P500은 1.47% 내린 7,297.07, 나스닥은 2.37% 내린 24,186.78, 다우는 0.77% 내린 50,760.79로 마감했다. 전날 1만선을 넘었던 필라델피아 반도체지수는 6.40% 급락한 9,362.48. 엔비디아(-7.81%)·AMD(-8.01%)·브로드컴(-7.82%)이 함께 밀렸고 S&P 기술 업종은 3.84% 내렸다."},
+      {"label": "시장 영향", "body": "엔비디아는 장 마감 뒤 내부통제 **중대한 취약점**을 밝히며 10-Q 제출을 12/9로 미뤘고 시간외에서 2.7% 더 빠졌다. 11월 비농업 고용이 6천명 감소(예상 +8.6만명)하자 10년물은 5.01%로 6bp 넘게 내렸고 달러인덱스는 104.86(-0.22%)."},
+      {"label": "시사점", "body": "고용 감소에도 CME 기준 12/9 FOMC 25bp 인상 확률은 87.5%로 인상 전망이 유지됐다. AI 수익성(오픈AI)과 회계 신뢰(엔비디아) 이슈가 겹친 만큼 9일 10-Q 제출과 브로드컴 실적이 반도체 심리의 분수령이다."}
+    ],
+    "index_date": "12/4",
+    "indices": [
+      {"name": "S&P500", "change_pct": -1.47},
+      {"name": "나스닥", "change_pct": -2.37},
+      {"name": "다우", "change_pct": -0.77},
+      {"name": "반도체(SOX)", "change_pct": -6.40}
+    ],
+    "rates_fx": [
+      {"name": "美 10년물", "value": "5.01%", "change": "-6bp 이상"},
+      {"name": "달러인덱스", "value": "104.86", "change": "-0.22%"},
+      {"name": "원/달러(12/7)", "value": "1,314.4원", "change": "-8.3원"},
+      {"name": "WTI(1월물)", "value": "$83.15", "change": "-1.43%"},
+      {"name": "브렌트(2월물)", "value": "$91.63", "change": "-1.41%"},
+      {"name": "금", "value": "$3,794.59", "change": "+1.64%"}
+    ],
+    "source": "자료: AP·Xinhua(지수·유가 정산가), 24/7 Wall St.(SOX), 파이낸셜뉴스(종목), PrimeXBT(10년물 5.008%, 재무부 고시 미확인), Kitco(달러인덱스), MetalCharts(금), 서울외환시장 15:30.",
+    "watch": [
+      {"head": "엔비디아", "text": "-7.81%\n10-Q 지연, 시간외 -2.7% 추가"},
+      {"head": "AMD", "text": "-8.01%\n반도체 동반 급락"},
+      {"head": "오라클", "text": "-9.44%\nAI 클라우드주 약세"},
+      {"head": "코어위브", "text": "-12.23%\n네비우스 -11.49%"}
+    ]
+  },
+  "korea": {
+    "headline": "반도체 약세·외국인 매도에 0.34% 하락, 보안주는 상한가",
+    "sub": "12/7 코스피 · 코스닥 · 투자자별 수급 · 주요 종목",
+    "date": "12/7",
+    "indices": [
+      {"name": "코스피", "close": 5223.94, "change_pct": -0.34, "driver": "1.90% 상승 출발 뒤 엔비디아 쇼크·외국인 매도에 장중 5,128.12까지 밀려"},
+      {"name": "코스닥", "close": 707.27, "change_pct": -0.58, "driver": "장중 699.57까지 하락, 주성엔지니어링 -5.89%·심텍 -5.87%"}
+    ],
+    "flows": {
+      "unit": "억원, KRX 잠정",
+      "markets": [
+        {"market": "코스피", "individual": -17, "foreign": -5863, "institution": -3037},
+        {"market": "코스닥", "individual": 2277, "foreign": -860, "institution": -1430}
+      ]
+    },
+    "movers": [
+      {"name": "지니언스", "change_pct": 29.96, "reason": "LG엔솔 해킹에 보안주 상한가"},
+      {"name": "고려아연", "change_pct": 12.18, "reason": "금속주 강세, 게르마늄 가격 기대"},
+      {"name": "삼성에스디에스", "change_pct": 10.08, "reason": "양자내성암호 전환 수혜 기대"},
+      {"name": "SK스퀘어", "change_pct": -3.28, "reason": "하이닉스 지주사 동반 약세"},
+      {"name": "LG에너지솔루션", "change_pct": -2.74, "reason": "사이버 공격에 글로벌 생산 중단"},
+      {"name": "삼성전자", "change_pct": -1.75, "reason": "18.55만원, 엔비디아 쇼크 여파"}
+    ],
+    "analysis": [
+      {"label": "해석", "body": "대신증권은 외국인 매도를 받아줄 국내 주체가 없었다며 오픈AI 매출 둔화와 **엔비디아 분기보고서 지연**이 반도체 심리를 눌렀다고 봤다. 반면 LG엔솔 해킹에 보안주가, 주주환원 기대에 SK(+5.05%)·GS·HD현대 등 지주사가 강세였다."},
+      {"label": "체크", "body": "업종별로는 금속(+4.16%)·운송·창고(+3.75%)가 오르고 전기·전자(-1.52%)가 내렸다. 상승 626·하락 243종목으로 지수보다 체감은 나았다. 원/달러는 **1,314.4원**으로 2024년 9월 말 이후 약 2년 3개월 만의 최저."}
+    ],
+    "source": "자료: 한국거래소(국제뉴스·블록미디어·경제타임스 인용, 수급 잠정), 업종은 이투데이·파이낸셜뉴스. 두 매체는 코스피 외국인 -7,757억·개인 +1,427억원(집계 기준 상이)."
+  },
+  "news": {
+    "headline": "엔비디아 공시 지연·美 고용 감소·LG엔솔 해킹이 시장을 흔들었다",
+    "sub": "반도체 · 美 고용 · 美 증시 · 산업 · 보안 · 환율",
+    "items": [
+      {"category": "반도체", "title": "엔비디아, 내부통제 취약점에 10-Q 제출 연기",
+       "summary": "3분기 10-Q를 기한 내 내지 못하고 12/9 제출 예정이라고 밝혔다. 젠슨 황 CEO 관련 이사회 조사와 연관된 취약점으로, 주가는 7.8% 급락 뒤 시간외에서 2.7% 더 내렸다.",
+       "source": "StockAnalysis", "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses"},
+      {"category": "美 고용", "title": "美 11월 일자리 6천명 감소, 실업률 4.0%",
+       "summary": "예상(+8.6만명)과 달리 감소했고 9·10월 수치도 합계 7.8만명 하향 수정됐다. 시간당 임금은 전월 대비 0.2% 올라 예상(0.3%)을 밑돌았다.",
+       "source": "StockAnalysis", "url": "https://stockanalysis.com/news/us-jobs-report-november-2026/"},
+      {"category": "美 증시", "title": "SOX 1만선 돌파 하루 만에 6.4% 급락",
+       "summary": "오픈AI 매출 정체 보도와 엔비디아 공시 지연이 겹쳐 AMD -8.01%, 브로드컴 -7.82%. 반도체 ETF SOXX도 6.59% 내렸다.",
+       "source": "24/7 Wall St.", "url": "https://247wallst.com/investing/2026/12/05/chip-stocks-plunge-as-the-sox-falls-6-4-a-day-after-topping-10000/"},
+      {"category": "산업", "title": "LG에너지솔루션, 사이버 공격에 글로벌 생산 중단",
+       "summary": "6일 새벽 랜섬웨어로 추정되는 공격을 받아 전 세계 공장 가동을 멈췄다. 공장별 안전 점검 뒤 순차 재가동할 계획이며 일정은 미정이다.",
+       "source": "머니투데이", "url": "https://www.mt.co.kr/en/industry/2026/12/07/2026120710123680631"},
+      {"category": "증시", "title": "보안주 급등…지니언스·아톤 상한가",
+       "summary": "LG엔솔 해킹 소식에 보안 투자 확대 기대가 커지며 지니언스(+29.96%)·아톤(+29.89%)이 상한가, 라온시큐어 +19.38%, 안랩 +15.81%.",
+       "source": "경제타임스", "url": "https://www.ket.kr/news/article.html?no=42603"},
+      {"category": "보안", "title": "NSA, 오픈AI·앤트로픽에 암호 연구 중단 요청",
+       "summary": "두 회사가 일부 암호체계에 영향을 줄 수 있는 발견을 비공개 보고하자 연구를 소규모 팀으로 제한하라고 요청했다는 보도. RSA-2048은 영향이 없다는 전언.",
+       "source": "GNcrypto", "url": "https://www.gncrypto.news/news/nsa-asked-openai-anthropic-pause-cryptography-research/"},
+      {"category": "환율", "title": "원·달러 1,314.4원, 약 2년 3개월 만의 최저",
+       "summary": "장중 1,313.0원까지 내려 연저점을 다시 썼다. 美 금리인상 전망에도 반도체 등 수출기업의 달러 매도가 원화 강세를 이끌었다.",
+       "source": "글로벌이코노믹", "url": "https://www.g-enews.com/article/Economy/2026/12/202612071504263245bb91c46fcd_1"}
+    ],
+    "analysis": [
+      {"label": "AI 신뢰", "body": "오픈AI 매출 정체에 이어 **엔비디아 내부통제 이슈**까지 불거지며 AI 투자 사이클에 대한 의구심이 수익성에서 지배구조로 번졌다. 9일 10-Q 내용이 확인될 때까지 반도체 변동성이 클 수 있다."},
+      {"label": "금리·달러", "body": "美 고용 감소에도 FOMC 25bp 인상 확률은 87.5%(CME)로 유지됐다. 10년물·달러가 내리고 원화는 수출 달러 매도로 연저점을 경신했다."},
+      {"label": "보안", "body": "LG엔솔 해킹과 NSA의 AI 암호 이슈가 맞물려 보안·양자내성암호 테마가 강세다. 반면 피해 기업 LG엔솔은 장중 한때 5.5%까지 밀렸다."}
+    ]
+  },
+  "dart": {
+    "headline": "에스티아이 965억 삼성 장비 수주, 아가방 924만주 소각",
+    "sub": "12/7 접수 공시 중 투자 판단에 의미 있는 공시",
+    "date": "12/7",
+    "filings": [
+      {"time": "12/7", "company": "에스티아이", "title": "단일판매ㆍ공급계약체결",
+       "point": "삼성전자 반도체 장비 964.9억원(매출 29.4%), ~2027.4.5",
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900249"},
+      {"time": "12/7", "company": "LG씨엔에스", "title": "단일판매ㆍ공급계약체결",
+       "point": "엘지경영개발원 대상 2,349억원(매출 3.8%)",
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800394"},
+      {"time": "12/7", "company": "코오롱글로벌", "title": "단일판매ㆍ공급계약체결",
+       "point": "삼성전자 P5 사외 연결전력구 공사 1,110억원(매출 4.13%)",
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800379"},
+      {"time": "12/7", "company": "스튜디오드래곤", "title": "단일판매ㆍ공급계약체결",
+       "point": "넷플릭스 '하렘의 남자들' 제작·공급, 금액 원문 확인 필요",
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900435"},
+      {"time": "12/7", "company": "인스웨이브", "title": "단일판매ㆍ공급계약체결",
+       "point": "코스콤 대상 39억원(매출 10%)",
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900421"},
+      {"time": "12/7", "company": "아가방컴퍼니", "title": "주식소각결정",
+       "point": "보통주 924만4,078주(장부가 413억원), 12/14 소각 예정",
+       "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=404037"},
+      {"time": "12/7", "company": "시공테크", "title": "주식소각결정",
+       "point": "자사주 47만3,882주(24.5억원), 12/17 소각 예정",
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900299"},
+      {"time": "12/7", "company": "오리엔트바이오", "title": "주식소각결정",
+       "point": "기취득 자사주 6,425주 소각",
+       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800359"}
+    ],
+    "analysis": [
+      {"label": "수주", "body": "에스티아이는 연매출의 29.4%인 **964.9억원 규모 삼성전자 반도체 장비** 계약을, 코오롱글로벌은 삼성전자 P5 연결전력구 공사(1,110억원)를 따냈다. LG씨엔에스는 2,349억원, 스튜디오드래곤은 넷플릭스 오리지널 공급 계약을 공시했다."},
+      {"label": "자본·환원", "body": "아가방컴퍼니는 보통주 924만여주(장부가 413억원)를 12/14 소각하기로 했고 시공테크(24.5억원)·오리엔트바이오도 자사주 소각을 결정했다."}
+    ],
+    "source": "자료: DART 공시(dart.fss.or.kr). 목록·본문을 직접 열 수 없어 공시를 인용한 보도(스페셜타임스·치킨스탁·파이낸스투데이·디지털투데이)로 금액 확인. 접수 시각 미확인."
+  },
+  "outlook": {
+    "headline": "9일 엔비디아 10-Q·FOMC, 10일 브로드컴·CPI가 연속 시험대",
+    "sub": "향후 일정 · 체크포인트 · 결론",
+    "timeline": [
+      {"date": "12/08(화)", "event": "한국 10월\n국제수지 잠정"},
+      {"date": "12/09(수)", "event": "엔비디아 10-Q\n제출 예정일"},
+      {"date": "12/10(목)", "event": "FOMC 결과\n04:00"},
+      {"date": "12/10(목)", "event": "브로드컴 실적\n(美 12/9 장 마감 후)"},
+      {"date": "12/10(목)", "event": "선물·옵션 만기\n美 CPI 22:30"}
+    ],
+    "events": [
+      {"when": "12/08(화) 08:00", "country": "한국", "event": "10월 국제수지 잠정", "note": "한국은행 발표"},
+      {"when": "12/09(수) 08:00", "country": "한국", "event": "3분기 국민소득 잠정", "note": "한국은행 발표"},
+      {"when": "12/09(수)", "country": "미국", "event": "엔비디아 3분기 10-Q 제출", "note": "NT 10-Q 5일 유예 기한(美 현지)"},
+      {"when": "12/10(목) 04:00", "country": "미국", "event": "FOMC 결과·점도표(12/8~9)", "note": "25bp 인상 87.5%·50bp 12.5%(CME)"},
+      {"when": "12/10(목) 07:00", "country": "미국", "event": "브로드컴 4분기 실적·컨퍼런스콜", "note": "美 12/9 장 마감 후 발표, 콜 17:00 ET"},
+      {"when": "12/10(목)", "country": "한국", "event": "선물·옵션 동시만기", "note": "12/11 코스피200 정기변경 적용"},
+      {"when": "12/10(목) 22:30", "country": "미국", "event": "11월 소비자물가(CPI)", "note": "FOMC 직후 물가 경로 확인(BLS)"},
+      {"when": "12/15(화) 22:30", "country": "미국", "event": "11월 생산자물가(PPI)", "note": "BLS 발표"}
+    ],
+    "checkpoints": [
+      {"head": "엔비디아 10-Q", "text": "9일 제출 여부와\n취약점·이사회 조사 내용"},
+      {"head": "FOMC", "text": "25bp 인상 뒤\n고용 감소 반영한 점도표"},
+      {"head": "외국인 수급", "text": "이틀 연속 매도,\n원화 강세 속 복귀 여부"},
+      {"head": "LG엔솔 재가동", "text": "공장별 재가동 일정과\n고객사 공급 차질 여부"}
+    ],
+    "bottom_line": "코스피는 엔비디아의 10-Q 제출 지연과 美 반도체지수 6.40% 급락 여파로 1.90% 상승 출발분을 지키지 못하고 0.34% 내린 5,223.94로 마감했다. 반도체가 흔들리는 사이 보안·금속·지주사로 순환매가 돌며 상승 종목이 더 많았던 점은 위안이다. 9일 엔비디아 10-Q, 10일 새벽 FOMC(인상 확률 87.5%)와 브로드컴 실적·CPI가 이어지는 만큼 **이벤트별 변동성**을 전제로 대응할 구간이다.",
+    "source": "자료: BLS 12월 일정(CPI·PPI), Broadcom IR(실적일), StockAnalysis(엔비디아 NT 10-Q), PrimeXBT(CME FedWatch), 비건뉴스(국내 통계 일정). 시각은 KST."
+  },
+  "sources": [
+    {"title": "롤러코스터 탄 코스피, 외국인 매도 딛고 강보합권 마감 (국제뉴스)", "url": "https://www.gukjenews.com/news/articleView.html?idxno=3774644"},
+    {"title": "[마감시황] 코스피, 장중 등락 끝 0.34% 하락…5200선은 지켜 (블록미디어)", "url": "https://www.blockmedia.co.kr/archives/1175635"},
+    {"title": "코스피, 수급주체 모두 '팔자'…0.31% 내린 5200선 마감 (글로벌이코노믹)", "url": "https://www.g-enews.com/article/Economy/2026/12/202612071544593686923c501012_1"},
+    {"title": "반도체 주춤하자 보안주 급등…코스피 5220선 후퇴 (경제타임스)", "url": "https://www.ket.kr/news/article.html?no=42603"},
+    {"title": "코스피, 급등락 끝 0.34% 하락…반도체 약세 속 지주사 강세 [fn마감시황] (파이낸셜뉴스)", "url": "https://fnnews.com/news/202612071559243831"},
+    {"title": "외인·기관 '팔자'에 상승분 반납한 코스피, 5223 하락 마감 (이투데이)", "url": "https://www.etoday.co.kr/news/view/2657839"},
+    {"title": "코스피, 반등 출발에도 0.34%↓...보안·철강주로 순환매 [마감시황] (매일일보)", "url": "https://www.m-i.kr/news/articleView.html?idxno=2028025"},
+    {"title": "원·달러 환율 8.3원 내린 1314.4원 (파이낸셜뉴스)", "url": "https://www.fnnews.com/news/202612071538006403"},
+    {"title": "美 금리인상 전망에도 원화 강세…환율, 장중 1313원 연저점 경신 (글로벌이코노믹)", "url": "https://www.g-enews.com/article/Economy/2026/12/202612071504263245bb91c46fcd_1"},
+    {"title": "How major US stock indexes fared Friday 12/4/2026 (AP via La Nación)", "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-1242026-nid04122026/"},
+    {"title": "U.S. stocks close lower (Xinhua via The Star)", "url": "https://www.thestar.com.my/news/world/2026/12/05/us-stocks-close-lower"},
+    {"title": "[뉴욕증시] 엔비디아·AI 매도세에 일제히 하락 (파이낸셜뉴스)", "url": "https://www.fnnews.com/news/202612050631036478"},
+    {"title": "Chip Stocks Plunge as the SOX Falls 6.4% a Day After Topping 10,000 (24/7 Wall St.)", "url": "https://247wallst.com/investing/2026/12/05/chip-stocks-plunge-as-the-sox-falls-6-4-a-day-after-topping-10000/"},
+    {"title": "Stock Market Today, December 4, 2026: Nvidia Delays Its Quarterly Report (Stock Titan)", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-4-2026"},
+    {"title": "Nvidia delays its 10-Q and reports material weaknesses in its financial controls (StockAnalysis)", "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses"},
+    {"title": "US economy unexpectedly loses 6,000 jobs in November as unemployment rate falls to 4.0% (StockAnalysis)", "url": "https://stockanalysis.com/news/us-jobs-report-november-2026/"},
+    {"title": "Treasury yields fall as November payrolls unexpectedly decline ahead of Fed meeting (PrimeXBT)", "url": "https://primexbt.com/news/treasury-yields-fall-as-november-payrolls-unexpectedly-decline-ahead-of-fed-meet/"},
+    {"title": "Dollar drops after jobs report but still up for the week (Kitco/Reuters)", "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/dollar-drops-after-jobs-report-still-week"},
+    {"title": "Crude futures settle lower (Xinhua via The Star)", "url": "https://www.thestar.com.my/news/world/2026/12/05/crude-futures-settle-lower"},
+    {"title": "Metals market report for Friday, December 4, 2026 (MetalCharts)", "url": "https://metalcharts.org/market-report/2026-12-04"},
+    {"title": "LG Energy Solution halts global operations after cyberattack, gradually resumes production (MoneyToday)", "url": "https://www.mt.co.kr/en/industry/2026/12/07/2026120710123680631"},
+    {"title": "LG Energy Solution halts global battery production after cyberattack, shares fall 5.5% (investingLive)", "url": "https://investinglive.com/stocks/lg-energy-solution-halts-global-battery-production-after-cyberattack-shares-fall-5-5/"},
+    {"title": "NSA Asked OpenAI and Anthropic to Pause Cryptography Research (GNcrypto)", "url": "https://www.gncrypto.news/news/nsa-asked-openai-anthropic-pause-cryptography-research/"},
+    {"title": "[공시] 에스티아이 단일판매ㆍ공급계약체결 (스페셜타임스)", "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=494976"},
+    {"title": "[공시] 코오롱글로벌 단일판매ㆍ공급계약체결 (스페셜타임스)", "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=495102"},
+    {"title": "LG씨엔에스 단일판매ㆍ공급계약체결 (치킨스탁)", "url": "https://www.chickstockfi.com/disclosures/20261207800394"},
+    {"title": "스튜디오드래곤 단일판매ㆍ공급계약체결 (치킨스탁)", "url": "https://www.chickstockfi.com/disclosures/20261207900435"},
+    {"title": "인스웨이브 단일판매ㆍ공급계약체결 (치킨스탁)", "url": "https://www.chickstockfi.com/disclosures/20261207900421"},
+    {"title": "아가방컴퍼니, 보통주 9,244,078주 소각 결정 (파이낸스투데이)", "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=404037"},
+    {"title": "시공테크, 24억5155만원 규모 자기주식 소각 결정 (디지털투데이)", "url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=721020"},
+    {"title": "오리엔트바이오 주식소각결정 (치킨스탁)", "url": "https://www.chickstockfi.com/disclosures/20261207800359"},
+    {"title": "DART 오늘의 공시 2026.12.07", "url": "https://dart.fss.or.kr/dsac001/mainAll.do?selectDate=2026.12.07"},
+    {"title": "BLS Release Calendar, December 2026", "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"},
+    {"title": "Broadcom Inc. to Announce Fourth Quarter and Fiscal Year 2026 Financial Results on December 9, 2026 (Finviz)", "url": "https://finviz.com/news/418980/broadcom-inc-to-announce-fourth-quarter-and-fiscal-year-2026-financial-results-on-wednesday-december-9-2026"},
+    {"title": "12월 경제지표 발표 잇따라…2일 물가·9일 국민소득 (비건뉴스)", "url": "https://www.vegannews.co.kr/news/article.html?no=414119"}
+  ]
+}
