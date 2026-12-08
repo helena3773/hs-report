@@ -16,6 +16,7 @@ Claude가 예약 작업으로 자료를 조사해 데이터를 만들고, 이 �
 
 | 날짜 | 리포트 | 한 줄 요약 |
 |---|---|---|
+| 2026-12-08 | [HTML 보기](https://helena3773.github.io/hs-report/reports/2026/12/2026-12-08_HS_Daily.html) · [PPTX](reports/2026/12/2026-12-08_HS_Daily.pptx) | 코스피는 엔비디아(-5.72%)·테슬라(-10.36%) 급락 여파로 2.11% 하락 출발했지만 SK하이닉스 자사주 매입에 따른 기타법인 매수와 기관 순매수로 반… |
 | 2026-12-07 | [HTML 보기](https://helena3773.github.io/hs-report/reports/2026/12/2026-12-07_HS_Daily.html) · [PPTX](reports/2026/12/2026-12-07_HS_Daily.pptx) | 코스피는 엔비디아의 분기보고서(10-Q) 제출 지연과 필라델피아 반도체지수 6.40% 급락 여파로 1.90% 상승 출발분을 반납하고 0.34% 내린 5,223.… |
 | 2026-12-04 | [HTML 보기](https://helena3773.github.io/hs-report/reports/2026/12/2026-12-04_HS_Daily.html) · [PPTX](reports/2026/12/2026-12-04_HS_Daily.pptx) | 코스피는 WSJ의 오픈AI 매출 정체 보도로 AI 투자 수익성 우려가 번지자 외국인이 6거래일 만에 매도로 돌아서며 5.01% 급락한 5,241.55로 마감했다… |
 | 2026-12-03 | [HTML 보기](https://helena3773.github.io/hs-report/reports/2026/12/2026-12-03_HS_Daily.html) · [PPTX](reports/2026/12/2026-12-03_HS_Daily.pptx) | 코스피는 美 전력망 인허가 개혁법(BAAJA) 하원 통과 이틀째 전력기기주가 급등하고 기관이 외국인 매수에 가세하면서 3.17% 오른 5,518.27로 마감해 … |
