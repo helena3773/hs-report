@@ -1,0 +1,742 @@
+{
+  "date": "2026-12-09",
+  "cutoff_kst": "2026-12-09 16:16",
+  "generated_at_kst": "2026-12-09 16:35",
+  "cover": {
+    "keyword": "FOMC CAUTION",
+    "sub": "FOMC × M&A × ROTATION",
+    "tagline": "FOMC 앞 반도체 매도에 하락\n자동차·바이오로 순환매",
+    "lead": "코스피는 10일 새벽 FOMC와 브로드컴 실적을 앞두고 외국인(-9,209억원)·기관(-3,722억원)이 반도체를 팔면서 1.27% 내린 5,260.88로 마감했다. 삼성전자 -2.46%, SK하이닉스 -3.23%. 반면 전기차 세액공제 기대에 현대모비스가 9.13%, 삼성바이오로직스가 4.84% 올라 순환매가 이어졌다.",
+    "messages": [
+      {
+        "tag": "Semis",
+        "title": "반도체 매도에 1.27% 하락",
+        "body": "외국인 9,209억원·기관 3,722억원 순매도가 반도체에 몰렸다. **전기·전자 업종 -2.54%**, 삼성전자 -2.46%, SK하이닉스 -3.23%, SK스퀘어 -4.29%. 엔비디아는 美 증시에서 5거래일 연속 내렸다."
+      },
+      {
+        "tag": "Rotation",
+        "title": "자동차·제약·조선으로 순환매",
+        "body": "전기차가 국내생산세액공제 대상에 포함되자 **현대모비스 +9.13%**. 제약 업종이 2.84% 올랐고 삼성바이오로직스 +4.84%, LNG선 10척(3조2,222억원)을 수주한 한화오션 +1.58%."
+      },
+      {
+        "tag": "M&A",
+        "title": "삼성전자, 모덱서스 19조 인수",
+        "body": "삼성전자가 美 데이터센터 냉각기업 모덱서스 지분 100%를 145억달러(약 19조원)에 사기로 했다. **사상 최대 M&A**로 삼성공조가 장중 상한가를 쳤지만 삼성전자 주가는 2.46% 내렸다."
+      }
+    ],
+    "chain": [
+      {
+        "head": "美 반도체 약세",
+        "text": "SOX -0.65%\n엔비디아 5일 연속 하락"
+      },
+      {
+        "head": "외국인·기관 매도",
+        "text": "외국인 -9,209억\n기관 -3,722억"
+      },
+      {
+        "head": "코스피 1.27% 하락",
+        "text": "5,260.88 마감\n자동차·제약은 강세"
+      }
+    ],
+    "asset_moves": [
+      {
+        "name": "코스피",
+        "change_pct": -1.27
+      },
+      {
+        "name": "코스닥",
+        "change_pct": -0.67
+      },
+      {
+        "name": "S&P500",
+        "change_pct": 0.48
+      },
+      {
+        "name": "나스닥",
+        "change_pct": 0.84
+      },
+      {
+        "name": "美 반도체(SOX)",
+        "change_pct": -0.65
+      },
+      {
+        "name": "WTI",
+        "change_pct": 0.86
+      },
+      {
+        "name": "금",
+        "change_pct": -0.64
+      }
+    ],
+    "korea_snapshot": [
+      {
+        "name": "코스피",
+        "value": "5,260.88"
+      },
+      {
+        "name": "코스닥",
+        "value": "724.63"
+      },
+      {
+        "name": "원/달러",
+        "value": "1,319.9원"
+      },
+      {
+        "name": "외국인(코스피)",
+        "value": "-9,209억"
+      }
+    ],
+    "global_snapshot": [
+      {
+        "name": "S&P500 (12/8)",
+        "value": "+0.48%"
+      },
+      {
+        "name": "나스닥 (12/8)",
+        "value": "+0.84%"
+      },
+      {
+        "name": "美 10년물",
+        "value": "5.03%"
+      },
+      {
+        "name": "WTI",
+        "value": "$82.29"
+      }
+    ]
+  },
+  "kpis": [
+    {
+      "label": "코스피",
+      "value": "5,260.88",
+      "note": "-1.27%, 장중 저점 5,227.81"
+    },
+    {
+      "label": "코스닥",
+      "value": "724.63",
+      "note": "-0.67%, 로봇주는 강세"
+    },
+    {
+      "label": "원/달러 (15:30)",
+      "value": "1,319.9원",
+      "note": "-0.3원, FOMC 앞 박스권"
+    },
+    {
+      "label": "외국인 순매수 (코스피)",
+      "value": "-9,209억",
+      "note": "반도체 중심 매도"
+    },
+    {
+      "label": "기관 순매수 (코스피)",
+      "value": "-3,722억",
+      "note": "개인은 +3,440억 순매수"
+    },
+    {
+      "label": "美 반도체 SOX (12/8)",
+      "value": "-0.65%",
+      "note": "8,933.82, 엔비디아 -0.72%"
+    }
+  ],
+  "summary": {
+    "headline": "FOMC 앞 반도체 매도에 코스피 1.27% 하락, 자동차·제약은 강세",
+    "keywords": [
+      {
+        "keyword": "FOMC 대기",
+        "fact": "10일 04:00 결과 발표, CME 기준 25bp 인상 확률 94.9%",
+        "implication": "반도체 차익실현·관망"
+      },
+      {
+        "keyword": "엔비디아 5일 하락",
+        "fact": "10-Q 제출 지연 불확실성 속 -0.72%, SOX -0.65%",
+        "implication": "AI 반도체 투심 위축"
+      },
+      {
+        "keyword": "모덱서스 인수",
+        "fact": "삼성전자, 美 데이터센터 냉각기업을 145억달러(약 19조원)에 인수",
+        "implication": "냉각·공조 테마 부각"
+      },
+      {
+        "keyword": "전기차 세액공제",
+        "fact": "국내생산세액공제 대상에 전기차 포함, 현대모비스 +9.13%",
+        "implication": "자동차로 순환매"
+      },
+      {
+        "keyword": "한화오션 수주",
+        "fact": "미주 선주 LNG선 10척 3조2,222억원, 창사 최대 상선 계약",
+        "implication": "조선 수주 모멘텀"
+      },
+      {
+        "keyword": "JP모건 하향",
+        "fact": "2027년 코스피 기본 전망 12,500→7,200으로 낮춤",
+        "implication": "외국계 눈높이 하향"
+      }
+    ]
+  },
+  "global": {
+    "headline": "소프트웨어 반등에 나스닥 0.84% 상승, 반도체는 0.65% 하락",
+    "sub": "12/8 美 증시 · 반도체 · 금리 · 달러 · 원자재",
+    "analysis": [
+      {
+        "label": "발생 사실",
+        "body": "12/8 S&P500은 0.48% 오른 7,257.08, 나스닥은 0.84% 오른 24,026.10, 다우는 0.63% 오른 50,738.80으로 3거래일 만에 반등했다. 반면 필라델피아 반도체지수는 0.65% 내린 8,933.82. 마이크로소프트 +3.99%, 크라우드스트라이크 +4.79%."
+      },
+      {
+        "label": "시장 영향",
+        "body": "엔비디아는 10-Q 제출 지연에 따른 공시·내부통제 불확실성으로 **5거래일 연속 하락**(-0.72%)했다. 번스타인은 마이크론 투자의견을 낮추고 목표가를 1,300→760달러로 42% 내렸다(-1.93%). AMD -2.27%."
+      },
+      {
+        "label": "시사점",
+        "body": "10년물은 약 2bp 오른 5.026%, 달러인덱스는 104.70 보합으로 FOMC를 기다렸다. CME 기준 25bp 인상 확률은 94.9%. 시장은 인상 자체보다 점도표와 워시 의장 회견에서 추가 인상 신호가 나올지에 주목한다."
+      }
+    ],
+    "index_date": "12/8",
+    "indices": [
+      {
+        "name": "S&P500",
+        "change_pct": 0.48
+      },
+      {
+        "name": "나스닥",
+        "change_pct": 0.84
+      },
+      {
+        "name": "다우",
+        "change_pct": 0.63
+      },
+      {
+        "name": "반도체(SOX)",
+        "change_pct": -0.65
+      }
+    ],
+    "rates_fx": [
+      {
+        "name": "美 10년물",
+        "value": "5.03%",
+        "change": "+2.2bp"
+      },
+      {
+        "name": "달러인덱스",
+        "value": "104.70",
+        "change": "보합"
+      },
+      {
+        "name": "원/달러(12/9)",
+        "value": "1,319.9원",
+        "change": "-0.3원"
+      },
+      {
+        "name": "WTI(1월물)",
+        "value": "$82.29",
+        "change": "+0.86%"
+      },
+      {
+        "name": "브렌트(2월물)",
+        "value": "$90.75",
+        "change": "+0.96%"
+      },
+      {
+        "name": "금(현물)",
+        "value": "$3,756",
+        "change": "-0.64%"
+      }
+    ],
+    "source": "자료: AP(지수), 비즈중앙·KMJ(SOX·종목), 서울경제TV(유가·CME), BigGo·FinScans(10년물 5.026%·DXY), Kitco(금 현물), 서울외환시장 15:30. 10년물 재무부 고시 미확인.",
+    "watch": [
+      {
+        "head": "마이크로소프트",
+        "text": "+3.99%\n소프트웨어·AI 응용주 반등 주도"
+      },
+      {
+        "head": "세일포인트",
+        "text": "+11.12%\nAI 에이전트 보안 수요 부각"
+      },
+      {
+        "head": "엔비디아",
+        "text": "-0.72%\n10-Q 지연 속 5일 연속 하락"
+      },
+      {
+        "head": "마이크론",
+        "text": "-1.93%\n번스타인 목표가 42% 하향"
+      }
+    ]
+  },
+  "korea": {
+    "headline": "외국인·기관 반도체 매도에 1.27% 하락, 5,260선 마감",
+    "sub": "12/9 코스피 · 코스닥 · 투자자별 수급 · 주요 종목",
+    "date": "12/9",
+    "indices": [
+      {
+        "name": "코스피",
+        "close": 5260.88,
+        "change_pct": -1.27,
+        "driver": "5,241.31로 1.63% 하락 출발, 장중 5,309.76까지 회복했으나 반도체 매도에 밀림"
+      },
+      {
+        "name": "코스닥",
+        "close": 724.63,
+        "change_pct": -0.67,
+        "driver": "바이오·소부장 약세 속 레인보우로보틱스(+1.93%) 등 로봇주 강세"
+      }
+    ],
+    "flows": {
+      "unit": "억원, KRX 잠정",
+      "markets": [
+        {
+          "market": "코스피",
+          "individual": 3440,
+          "foreign": -9209,
+          "institution": -3722
+        },
+        {
+          "market": "코스닥",
+          "individual": 649,
+          "foreign": -1244,
+          "institution": 761
+        }
+      ]
+    },
+    "movers": [
+      {
+        "name": "현대모비스",
+        "change_pct": 9.13,
+        "reason": "전기차 국내생산세액공제 기대"
+      },
+      {
+        "name": "삼성바이오로직스",
+        "change_pct": 4.84,
+        "reason": "제약 업종 +2.84% 강세"
+      },
+      {
+        "name": "한화오션",
+        "change_pct": 1.58,
+        "reason": "LNG선 10척 3조2,222억원 수주"
+      },
+      {
+        "name": "삼성전자",
+        "change_pct": -2.46,
+        "reason": "18.24만원, 모덱서스 인수에도 약세"
+      },
+      {
+        "name": "SK하이닉스",
+        "change_pct": -3.23,
+        "reason": "122.9만원, 美 반도체 약세"
+      },
+      {
+        "name": "SK스퀘어",
+        "change_pct": -4.29,
+        "reason": "하이닉스 약세 동반"
+      }
+    ],
+    "analysis": [
+      {
+        "label": "해석",
+        "body": "대신증권 이경민 연구원은 AI 관련 악재와 12월 FOMC 경계심리로 투자심리가 위축됐지만 **비반도체 업종으로 순환매**가 이어졌다고 봤다. 신한투자증권은 FOMC·브로드컴 실적을 앞둔 경계감이 반도체에 집중됐다고 설명했다."
+      },
+      {
+        "label": "체크",
+        "body": "업종은 제약(+2.84%)·운송·창고(+2.20%)·종이·목재(+1.89%)가 강했고 전기·전자(-2.54%)·의료·정밀(-1.87%)이 약했다. 프로그램은 코스피 6,636억원 순매도. 10일 선물·옵션 동시만기도 겹친다."
+      }
+    ],
+    "source": "자료: 한국거래소(위키트리·글로벌이코노믹 인용, 수급 잠정), 서플(업종), 남도일보(현대모비스), 스페셜타임스(한화오션). 수급은 매체별 집계 시점에 따라 상이."
+  },
+  "news": {
+    "headline": "삼성 19조 M&A·한화오션 3.2조 수주에도 FOMC 경계가 우세",
+    "sub": "M&A · 조선 · 자동차 · 전망 · 美 증시 · 반도체 · 환율",
+    "items": [
+      {
+        "category": "M&A",
+        "title": "삼성전자, 美 모덱서스 19조원에 인수…사상 최대",
+        "summary": "AI 데이터센터 냉각·공조 기업 모덱서스 지분 100%를 145억달러에 인수한다. 2017년 하만(80억달러)을 넘는 최대 거래로 삼성공조가 장중 상한가를 기록했다.",
+        "source": "파이낸셜뉴스",
+        "url": "https://www.fnnews.com/news/202612090812305294"
+      },
+      {
+        "category": "조선",
+        "title": "한화오션, LNG선 10척 3.2조원 수주…창사 최대",
+        "summary": "미주 선주와 상선 단일 계약 기준 최대인 3조2,222억원 계약을 맺었다. 2031년 상반기까지 인도하며 올해 누적 수주는 57척(기), 약 110억달러.",
+        "source": "이투데이",
+        "url": "https://www.etoday.co.kr/news/view/2658655"
+      },
+      {
+        "category": "자동차",
+        "title": "전기차 세액공제 기대에 현대모비스 9.13% 급등",
+        "summary": "조특법 개정안의 국내생산세액공제 대상에 전기차가 포함되며 현대차그룹 수익성 개선 기대가 커졌다. 현대모비스는 외국인 순매수 1위로 37만6,500원에 마감.",
+        "source": "남도일보",
+        "url": "https://www.namdonews.com/news/articleView.html?idxno=931793"
+      },
+      {
+        "category": "전망",
+        "title": "JP모건, 2027년 코스피 전망 12,500→7,200 하향",
+        "summary": "높은 변동성과 개인 투자심리 약화로 자금 유입이 둔화될 수 있다고 봤다. 강세 시나리오는 15,000→9,000, 약세는 8,000→5,000으로 낮췄다.",
+        "source": "이투데이",
+        "url": "https://www.etoday.co.kr/news/view/2658634"
+      },
+      {
+        "category": "美 증시",
+        "title": "소프트웨어 반등에 나스닥 0.84%↑, 엔비디아 5일째 하락",
+        "summary": "마이크로소프트(+3.99%)·크라우드스트라이크(+4.79%) 등 소프트웨어가 지수를 끌어올렸다. 테슬라는 BNP파리바의 투자의견 하향에 0.93% 내렸다.",
+        "source": "비즈중앙",
+        "url": "https://www.bizjoongang.co.kr/news/articleView.html?idxno=55741"
+      },
+      {
+        "category": "반도체",
+        "title": "번스타인, 마이크론 목표가 1,300→760달러 하향",
+        "summary": "투자의견을 '시장수익률'로 낮추며 범용 D램 비중이 높은 사업구조가 약점이 될 수 있다고 봤다. 마이크론은 1.9%대 하락했다.",
+        "source": "KMJ",
+        "url": "https://www.kmjournal.net/news/articleView.html?idxno=14536"
+      },
+      {
+        "category": "환율",
+        "title": "원·달러 0.3원 내린 1,319.9원, FOMC 앞 박스권",
+        "summary": "FOMC 경계심리와 수출업체 네고 물량이 맞물려 1,320원 안팎에서 방향성 없이 움직였다. 시가는 1,320.5원이었다.",
+        "source": "뉴스1",
+        "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553771004"
+      }
+    ],
+    "analysis": [
+      {
+        "label": "반도체",
+        "body": "엔비디아 회계 불확실성과 마이크론 목표가 하향이 겹치며 국내 반도체 대형주가 FOMC 전 차익실현 대상이 됐다. **외국인·기관 1.3조원 매도**가 지수를 눌렀다."
+      },
+      {
+        "label": "순환매",
+        "body": "전기차 세액공제(자동차), 삼성 모덱서스 인수(냉각·공조), 한화오션 수주(조선), 제약 강세로 업종별 차별화가 뚜렷했다. 지수는 내렸지만 비반도체 매수는 살아 있다."
+      },
+      {
+        "label": "전망치",
+        "body": "JP모건(7,200)·한국씨티(7,500) 등 외국계가 내년 코스피 눈높이를 잇달아 낮췄다. 수급 부담과 변동성이 이유로, 외국인 매도 흐름과 함께 확인할 부분이다."
+      }
+    ]
+  },
+  "dart": {
+    "headline": "한화오션 3.2조 LNG선 수주, 삼성전자 美법인 19조 증자",
+    "sub": "12/9 접수 공시 중 투자 판단에 의미 있는 공시",
+    "date": "12/9",
+    "filings": [
+      {
+        "time": "12/9",
+        "company": "한화오션",
+        "title": "단일판매ㆍ공급계약체결",
+        "point": "미주 선주 LNGC 10척 3조2,222억원(매출 25.2%), ~2031.5.30",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800092"
+      },
+      {
+        "time": "12/9",
+        "company": "삼성전자",
+        "title": "유상증자결정(종속회사의주요경영사항)",
+        "point": "美 법인 SEA 약 19조199억원 주주배정, 모덱서스 인수대금 재원",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800011"
+      },
+      {
+        "time": "12/9",
+        "company": "한진중공업홀딩스",
+        "title": "단일판매ㆍ공급계약체결(자회사)",
+        "point": "대륜이엔에스, 연료전지용 도시가스 877.0억원(매출 11.2%), 240개월",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800298"
+      },
+      {
+        "time": "12/9",
+        "company": "유신",
+        "title": "단일판매ㆍ공급계약체결",
+        "point": "베트남 북남 고속철도 타당성조사·기본설계 579.7억원(매출 15.04%)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900293"
+      },
+      {
+        "time": "12/9",
+        "company": "대신정보통신",
+        "title": "단일판매ㆍ공급계약체결",
+        "point": "건보공단 인프라 교체·정보시스템 고도화 369.5억원(매출 14.23%)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900129"
+      },
+      {
+        "time": "12/9",
+        "company": "까뮤이앤씨",
+        "title": "단일판매ㆍ공급계약체결",
+        "point": "울산 자동차 일반산단 조성공사 200.4억원(매출 6.7%), 지분 54%",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800144"
+      },
+      {
+        "time": "12/9",
+        "company": "미래컴퍼니",
+        "title": "단일판매ㆍ공급계약체결",
+        "point": "삼성전자에 반도체 제조장비 64.1억원(매출 15.67%), ~2027.7.1",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900132"
+      },
+      {
+        "time": "12/9",
+        "company": "알체라",
+        "title": "단일판매ㆍ공급계약체결(자율공시)",
+        "point": "현대모비스 딥러닝 학습 데이터 8.98억원(매출 6.07%)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900223"
+      },
+      {
+        "time": "12/9",
+        "company": "동남합성",
+        "title": "주요사항보고서(자기주식취득결정)",
+        "point": "자사주 8,000주 취득 결정, 금액·기간 원문 확인 필요",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000147"
+      }
+    ],
+    "analysis": [
+      {
+        "label": "수주",
+        "body": "한화오션이 **LNG선 10척 3조2,222억원(매출 25.2%)**을 공시했다. 유신(베트남 고속철도 설계)·대신정보통신(건보공단 시스템)·한진중공업홀딩스 자회사(도시가스) 등 매출 10%를 넘는 계약이 잇따랐다."
+      },
+      {
+        "label": "자본",
+        "body": "삼성전자는 美 법인 SEA에 약 19조원을 출자해 모덱서스 인수대금을 마련한다. 미래컴퍼니는 삼성전자향 반도체 장비, 동남합성은 자사주 8,000주 취득을 공시했다."
+      }
+    ],
+    "source": "자료: DART 공시(dart.fss.or.kr). 목록·본문을 직접 열 수 없어 공시를 인용한 보도(스페셜타임스·톱스타뉴스·치킨스탁)로 금액 확인. 접수 시각 미확인."
+  },
+  "outlook": {
+    "headline": "10일 FOMC·브로드컴·CPI·만기가 하루에 몰린 '슈퍼 목요일'",
+    "sub": "향후 일정 · 체크포인트 · 결론",
+    "timeline": [
+      {
+        "date": "12/10(목)",
+        "event": "FOMC 결과 04:00\n워시 의장 회견 04:30"
+      },
+      {
+        "date": "12/10(목)",
+        "event": "브로드컴 실적\n선물·옵션 동시만기"
+      },
+      {
+        "date": "12/10(목)",
+        "event": "美 11월 CPI 22:30"
+      },
+      {
+        "date": "12/11(금)",
+        "event": "젠슨 황 하원 정보위\n비공개 청문회"
+      },
+      {
+        "date": "12/18(금)",
+        "event": "마이크론 실적\n일본은행 결정"
+      }
+    ],
+    "events": [
+      {
+        "when": "12/10(목) 04:00",
+        "country": "미국",
+        "event": "FOMC 결과·점도표(12/8~9)",
+        "note": "25bp 인상 94.9%·50bp 5.1%(CME)"
+      },
+      {
+        "when": "12/10(목)",
+        "country": "미국",
+        "event": "브로드컴 실적 발표",
+        "note": "美 12/9 장 마감 후, AI 반도체 심리"
+      },
+      {
+        "when": "12/10(목)",
+        "country": "한국",
+        "event": "선물·옵션 동시만기",
+        "note": "12/11 코스피200 정기변경 적용"
+      },
+      {
+        "when": "12/10(목)",
+        "country": "한국",
+        "event": "삼성전자·구글 AI 안경 출시",
+        "note": "한국·미국 동시, XR 관련주 주목"
+      },
+      {
+        "when": "12/10(목) 22:30",
+        "country": "미국",
+        "event": "11월 소비자물가(CPI)",
+        "note": "FOMC 직후 물가 경로 확인"
+      },
+      {
+        "when": "12/11(금) 새벽",
+        "country": "미국",
+        "event": "젠슨 황, 하원 정보위 비공개 청문회",
+        "note": "엔비디아 대만 출하·10-Q 이슈"
+      },
+      {
+        "when": "12/15(화) 22:30",
+        "country": "미국",
+        "event": "11월 생산자물가(PPI)",
+        "note": "BLS 발표"
+      },
+      {
+        "when": "12/16(수) 22:30",
+        "country": "미국",
+        "event": "11월 소매판매",
+        "note": "Census 발표, 소비 경기 확인"
+      }
+    ],
+    "checkpoints": [
+      {
+        "head": "FOMC",
+        "text": "25bp 인상 뒤 점도표와\n워시 의장 추가 인상 신호"
+      },
+      {
+        "head": "브로드컴",
+        "text": "AI 매출 가이던스로\n반도체 심리 회복 여부"
+      },
+      {
+        "head": "외국인 수급",
+        "text": "반도체 매도 지속 여부와\n동시만기 프로그램 물량"
+      },
+      {
+        "head": "순환매",
+        "text": "자동차·제약·조선 강세가\n이어질지 여부"
+      }
+    ],
+    "bottom_line": "코스피는 FOMC와 브로드컴 실적을 하루 앞두고 외국인·기관이 반도체를 1.3조원 가까이 팔면서 1.27% 내린 5,260.88로 마감했다. 다만 전기차 세액공제·삼성 모덱서스 인수·한화오션 수주로 자동차·냉각·조선에 매수가 몰려 순환매는 살아 있다. 10일 새벽 FOMC, 브로드컴 실적, 선물·옵션 만기, 밤 CPI가 한꺼번에 몰린 만큼 **결과 확인 뒤 대응**이 바람직한 구간이다.",
+    "source": "자료: 연준·BLS·Census 일정(varianzz 정리), 강원도민일보(만기·FOMC), 서플(청문회), 뉴스핌(AI 안경), 서울경제TV(CME), Micron IR. 시각은 KST."
+  },
+  "sources": [
+    {
+      "title": "코스피 5260.88 마감…시총 상위 모두 하락할 때 홀로 상승한 '이 주식' (위키트리)",
+      "url": "https://www.wikitree.co.kr/articles/1181789"
+    },
+    {
+      "title": "코스피, 외인·기관 1.2조 '팔자'에 하락…1% 내린 5260선 마감 (글로벌이코노믹)",
+      "url": "https://www.g-enews.com/article/Economy/2026/12/202612091544592812923c501012_1"
+    },
+    {
+      "title": "코스피, 약세 마감...FOMC 대기 (한국경제TV)",
+      "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612090151"
+    },
+    {
+      "title": "'슈퍼 목요일' 앞둔 코스피, 1.27% 내린 5260.88…외인·기관 '팔자' (강원도민일보)",
+      "url": "https://www.kado.net/news/articleView.html?idxno=2090279"
+    },
+    {
+      "title": "외인·기관 '팔자'에 다시 5300선 아래로⋯코스피 1.3% 하락 마감 (서플)",
+      "url": "https://supple.kr/news/cmxfsg5kt1ubsgvpdu7ybsfzt"
+    },
+    {
+      "title": "달러·원 환율, FOMC 경계감 속 0.3원 내린 1319.9원 (뉴스1 via 스포탈코리아)",
+      "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553771004"
+    },
+    {
+      "title": "How major US stock indexes fared Tuesday 12/8/2026 (AP via myMotherLode)",
+      "url": "https://mymotherlode.com/news/national/11374894/how-major-us-stock-indexes-fared-tuesday-12-8-2026.html"
+    },
+    {
+      "title": "뉴욕증시, 나스닥 24,000선 회복…엔비디아는 닷새째 하락 (비즈중앙)",
+      "url": "https://www.bizjoongang.co.kr/news/articleView.html?idxno=55741"
+    },
+    {
+      "title": "나스닥 0.84%↑, 반도체 빠진 채 MS·팔란티어 견인 (KMJ)",
+      "url": "https://www.kmjournal.net/news/articleView.html?idxno=14536"
+    },
+    {
+      "title": "뉴욕증시, 3거래일 만에 반등…보안·기술주 강세에 나스닥 0.84%↑ (서울경제TV)",
+      "url": "https://www.sentv.co.kr/article/view/sentv202612090016"
+    },
+    {
+      "title": "[뉴욕마감]연준 금리 결정 앞두고 기술주 반등…나스닥 0.84% 상승 (뉴스1)",
+      "url": "https://www.news1.kr/world/usa-canada/6380435"
+    },
+    {
+      "title": "10-Year Treasury Yield Breaks Above 5% as Fed Rate Hike Appears All but Certain (BigGo Finance)",
+      "url": "https://finance.biggo.com/news/5356db4e-838d-4766-a5cb-f884617c4240"
+    },
+    {
+      "title": "US Dollar Holds Steady at 104.70 Ahead of Fed Decision (FinScans)",
+      "url": "https://finscans.com/news/2026/12/08/us-dollar-holds-steady-at-10470-ahead-of-fed-decision-on"
+    },
+    {
+      "title": "Gold, silver retreat ahead of Fed decision as Wall Street rebounds (Kitco)",
+      "url": "https://www.kitco.com/news/article/2026-12-08/gold-silver-retreat-ahead-fed-decision-wall-street-rebounds-kitco-pm-report"
+    },
+    {
+      "title": "Federal Reserve H.15 Selected Interest Rates",
+      "url": "https://www.federalreserve.gov/releases/h15/"
+    },
+    {
+      "title": "삼성전자, 美 모덱서스 19조원에 품는다…글로벌 공조사업 승부수 (파이낸셜뉴스)",
+      "url": "https://www.fnnews.com/news/202612090812305294"
+    },
+    {
+      "title": "[투데이's 특징주] 냉각·공조주, 삼성전자 모덱서스 인수 소식에 장 초반 '강세' (투데이코리아)",
+      "url": "https://www.todaykorea.co.kr/news/articleView.html?idxno=409929"
+    },
+    {
+      "title": "한화오션, 창사 이래 최대 상선 계약…LNG 운반선 10척 3.2조 수주 (이투데이)",
+      "url": "https://www.etoday.co.kr/news/view/2658655"
+    },
+    {
+      "title": "한화오션, LNG운반선 10척 3조2천222억원 수주…주가 1.58% 상승 마감 (스페셜타임스)",
+      "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=496217"
+    },
+    {
+      "title": "[특징주]현대모비스, 외국인·기관 순매수 1위에 9.13% 오름세…전기차 세액공제 훈풍 (남도일보)",
+      "url": "https://www.namdonews.com/news/articleView.html?idxno=931793"
+    },
+    {
+      "title": "[특징주] 전기차 세액공제·신차 기대감에 현대차그룹주 강세 (브릿지경제)",
+      "url": "https://www.viva100.com/article/20261209500294"
+    },
+    {
+      "title": "JP모건, 코스피 전망 12500서 7200으로 하향 (이투데이)",
+      "url": "https://www.etoday.co.kr/news/view/2658634"
+    },
+    {
+      "title": "[특징주] 삼성전자 AI 안경 출시 앞두고 XR株 강세…자이언트스텝 상한가 (뉴스핌)",
+      "url": "https://www.newspim.com/news/view/20261209000327"
+    },
+    {
+      "title": "[공시] 한화오션 단일판매ㆍ공급계약체결 (스페셜타임스)",
+      "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=495980"
+    },
+    {
+      "title": "[공시] 삼성전자 유상증자결정(종속회사의주요경영사항) (스페셜타임스)",
+      "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=495904"
+    },
+    {
+      "title": "[공시] 한진중공업홀딩스 단일판매ㆍ공급계약체결 (자회사의 주요경영사항) (스페셜타임스)",
+      "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=496141"
+    },
+    {
+      "title": "유신, 매출 15.04% 규모 베트남 북남 고속철도 타당성조사·기본설계 수주 (톱스타뉴스)",
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16297297"
+    },
+    {
+      "title": "[공시] 유신 단일판매ㆍ공급계약체결 (스페셜타임스)",
+      "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=496143"
+    },
+    {
+      "title": "[공시] 대신정보통신 단일판매ㆍ공급계약체결 (스페셜타임스)",
+      "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=496063"
+    },
+    {
+      "title": "[공시] 까뮤이앤씨 단일판매ㆍ공급계약체결 (스페셜타임스)",
+      "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=496028"
+    },
+    {
+      "title": "[공시] 미래컴퍼니 단일판매ㆍ공급계약체결 (스페셜타임스)",
+      "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=496030"
+    },
+    {
+      "title": "[공시] 알체라 단일판매ㆍ공급계약체결(자율공시) (스페셜타임스)",
+      "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=496129"
+    },
+    {
+      "title": "동남합성 주요사항보고서(자기주식취득결정) (치킨스탁)",
+      "url": "https://www.chickstockfi.com/disclosures/20261209000147"
+    },
+    {
+      "title": "DART 오늘의 공시 2026.12.09",
+      "url": "https://dart.fss.or.kr/dsac001/mainAll.do?selectDate=2026.12.09"
+    },
+    {
+      "title": "[주간증시전망] 추세 전환 분수령…FOMC·CPI '슈퍼 목요일' 촉각 (글로벌이코노믹)",
+      "url": "https://www.g-enews.com/article/Securities/2026/12/202612041530535827923c501012_1"
+    },
+    {
+      "title": "12월 미국 주요 경제지표 발표 일정 (한국 시간) (varianzz)",
+      "url": "https://varianzz.com/insights/us-economic-calendar-2026-12"
+    },
+    {
+      "title": "Micron Technology to Report Fiscal First Quarter Results on December 17, 2026 (Micron IR)",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026"
+    },
+    {
+      "title": "Bank of Japan Rate Decision December 2026 preview (Admirals)",
+      "url": "https://admiralmarkets.com/analytics/traders-blog/boj-rate-decision-december-2026-preview"
+    }
+  ]
+}
