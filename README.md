@@ -16,6 +16,7 @@ Claude가 예약 작업으로 자료를 조사해 데이터를 만들고, 이 �
 
 | 날짜 | 리포트 | 한 줄 요약 |
 |---|---|---|
+| 2026-12-10 | [HTML 보기](https://helena3773.github.io/hs-report/reports/2026/12/2026-12-10_HS_Daily.html) · [PPTX](reports/2026/12/2026-12-10_HS_Daily.pptx) | 코스피는 간밤 필라델피아 반도체지수가 3.29% 오르고 엔비디아 10-Q 제출·브로드컴 호실적이 확인되면서 1.71% 오른 5,351.09로 마감했다. 다만 3… |
 | 2026-12-09 | [HTML 보기](https://helena3773.github.io/hs-report/reports/2026/12/2026-12-09_HS_Daily.html) · [PPTX](reports/2026/12/2026-12-09_HS_Daily.pptx) | 코스피는 10일 새벽 FOMC와 브로드컴 실적을 앞두고 외국인(-9,209억원)·기관(-3,722억원)이 반도체를 팔면서 1.27% 내린 5,260.88로 마감… |
 | 2026-12-08 | [HTML 보기](https://helena3773.github.io/hs-report/reports/2026/12/2026-12-08_HS_Daily.html) · [PPTX](reports/2026/12/2026-12-08_HS_Daily.pptx) | 코스피는 엔비디아(-5.72%)·테슬라(-10.36%) 급락 여파로 2.11% 하락 출발했지만 SK하이닉스 자사주 매입에 따른 기타법인 매수와 기관 순매수로 반… |
 | 2026-12-07 | [HTML 보기](https://helena3773.github.io/hs-report/reports/2026/12/2026-12-07_HS_Daily.html) · [PPTX](reports/2026/12/2026-12-07_HS_Daily.pptx) | 코스피는 엔비디아의 분기보고서(10-Q) 제출 지연과 필라델피아 반도체지수 6.40% 급락 여파로 1.90% 상승 출발분을 반납하고 0.34% 내린 5,223.… |
