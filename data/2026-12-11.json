@@ -1,0 +1,667 @@
+{
+  "date": "2026-12-11",
+  "cutoff_kst": "2026-12-11 16:16",
+  "generated_at_kst": "2026-12-11 16:30",
+  "cover": {
+    "keyword": "FUNDING SHOCK",
+    "sub": "AI × CPI × FLOWS",
+    "tagline": "AI 자금조달 우려에 5.36% 급락\n외국인 2.7조 순매도",
+    "lead": "코스피는 엔비디아가 투자한 엔스케일의 美 데이터센터 공사 중단으로 AI 자금조달 우려가 번지자 5.36% 내린 5,064.32로 마감했다. 개장 7분 만에 매도 사이드카가 발동됐고 외국인은 2조6,918억원을 팔아 6거래일 연속 순매도했다. 12월 1~10일 수출이 역대 최대였지만 반도체 대형주 급락을 막지 못했다.",
+    "messages": [
+      {
+        "tag": "AI",
+        "title": "AI 자금줄 경고등",
+        "body": "엔스케일이 자금조달 미완으로 웨스트버지니아 데이터센터 공사를 멈추자 **필라델피아 반도체지수가 4.69% 급락**했다. 엔비디아 -5.46%, 코어위브 -6.41%로 AI 인프라 전반이 흔들렸다."
+      },
+      {
+        "tag": "Flows",
+        "title": "외국인 2.7조 매도",
+        "body": "코스피 외국인은 **2조6,918억원 순매도**로 11월 6일 이후 처음 2조원을 넘겼다. 개인이 2조3,549억원을 샀지만 SK하이닉스 -8.12%, 삼성전자 -5.89% 등 시총 상위 10개가 모두 내렸다."
+      },
+      {
+        "tag": "Macro",
+        "title": "물가 부담 속 강달러",
+        "body": "美 11월 CPI는 전년비 3.7%, 근원 2.9%로 근원이 5개월 만에 가장 높았다. 달러인덱스가 1.07% 오르며 **원/달러는 6.5원 오른 1,327.7원**에 마감했다."
+      }
+    ],
+    "chain": [
+      {
+        "head": "AI 자금조달 우려",
+        "text": "엔스케일 공사 중단\nSOX -4.69%"
+      },
+      {
+        "head": "개장 직후 급락",
+        "text": "5,139.76 출발\n9시7분 매도 사이드카"
+      },
+      {
+        "head": "외국인 대량 매도",
+        "text": "외국인 -2조6,918억\n5,064.32로 마감"
+      }
+    ],
+    "asset_moves": [
+      {
+        "name": "코스피",
+        "change_pct": -5.36
+      },
+      {
+        "name": "코스닥",
+        "change_pct": -3.53
+      },
+      {
+        "name": "S&P500",
+        "change_pct": -2.91
+      },
+      {
+        "name": "나스닥",
+        "change_pct": -3.03
+      },
+      {
+        "name": "美 반도체(SOX)",
+        "change_pct": -4.69
+      },
+      {
+        "name": "WTI",
+        "change_pct": -0.12
+      },
+      {
+        "name": "금",
+        "change_pct": -2.54
+      }
+    ],
+    "korea_snapshot": [
+      {
+        "name": "코스피",
+        "value": "5,064.32"
+      },
+      {
+        "name": "코스닥",
+        "value": "707.88"
+      },
+      {
+        "name": "원/달러",
+        "value": "1,327.7원"
+      },
+      {
+        "name": "외국인(코스피)",
+        "value": "-2조6,918억"
+      }
+    ],
+    "global_snapshot": [
+      {
+        "name": "S&P500 (12/10)",
+        "value": "-2.91%"
+      },
+      {
+        "name": "나스닥 (12/10)",
+        "value": "-3.03%"
+      },
+      {
+        "name": "美 10년물",
+        "value": "4.92%"
+      },
+      {
+        "name": "달러인덱스",
+        "value": "105.71"
+      }
+    ]
+  },
+  "kpis": [
+    {
+      "label": "코스피",
+      "value": "5,064.32",
+      "note": "-5.36%, 매도 사이드카 발동"
+    },
+    {
+      "label": "코스닥",
+      "value": "707.88",
+      "note": "-3.53%, 전 업종 하락"
+    },
+    {
+      "label": "원/달러 (15:30)",
+      "value": "1,327.7원",
+      "note": "+6.5원, 강달러·위험회피"
+    },
+    {
+      "label": "외국인 순매수 (코스피)",
+      "value": "-2조6,918억",
+      "note": "6거래일 연속 순매도"
+    },
+    {
+      "label": "기관 순매수 (코스피)",
+      "value": "-5,392억",
+      "note": "개인은 +2조3,549억 순매수"
+    },
+    {
+      "label": "美 반도체 SOX (12/10)",
+      "value": "-4.69%",
+      "note": "8,794.95, 엔비디아 -5.46%"
+    }
+  ],
+  "summary": {
+    "headline": "AI 자금조달 우려에 코스피 5.36% 급락, 5,064선 마감",
+    "keywords": [
+      {
+        "keyword": "엔스케일 쇼크",
+        "fact": "엔비디아 투자사, 자금조달 미완으로 WV 데이터센터 공사 중단",
+        "implication": "AI 자금조달 우려"
+      },
+      {
+        "keyword": "美 증시 급락",
+        "fact": "다우 -3.13%, 나스닥 -3.03%, SOX -4.69%",
+        "implication": "위험회피 확산"
+      },
+      {
+        "keyword": "美 11월 CPI",
+        "fact": "전년비 3.7%, 근원 2.9%로 근원 5개월 만에 최고",
+        "implication": "추가 인상 우려 지속"
+      },
+      {
+        "keyword": "외국인 매도",
+        "fact": "코스피 2조6,918억원 순매도, 6거래일 연속",
+        "implication": "수급 공백 확대"
+      },
+      {
+        "keyword": "수출 역대 최대",
+        "fact": "12월 1~10일 377억달러(+83.4%), 반도체 181억달러",
+        "implication": "펀더멘털은 견조"
+      },
+      {
+        "keyword": "강달러",
+        "fact": "달러인덱스 +1.07%, 원/달러 1,327.7원(+6.5원)",
+        "implication": "외국인 환차손 부담"
+      }
+    ]
+  },
+  "global": {
+    "headline": "AI 자금조달 우려에 美 3대 지수 3% 안팎 급락",
+    "sub": "12/10 美 증시 · 반도체 · 금리 · 달러 · 원자재",
+    "analysis": [
+      {
+        "label": "발생 사실",
+        "body": "12/10 다우는 3.13% 내린 49,148.59, S&P500은 2.91% 내린 7,046.57, 나스닥은 3.03% 내린 23,334.34로 마감했다. 필라델피아 반도체지수는 4.69% 떨어진 8,794.95였다."
+      },
+      {
+        "label": "시장 영향",
+        "body": "엔비디아가 투자한 엔스케일이 자금조달 미완으로 **웨스트버지니아 데이터센터 공사를 중단**했다. 엔비디아 -5.46%, AMD -6.94%, 인텔 -7.42%에 데이터센터 장비 공급사 캐터필러도 -7.77% 급락했다."
+      },
+      {
+        "label": "시사점",
+        "body": "11월 CPI는 예상에 부합했지만 근원 전년비가 2.9%로 높아져 트레이더들은 1월 25bp 인상 가능성을 약 80%로 반영했다. 국채는 안전자산 수요로 10년물이 4.92%로 내렸고 달러는 1.07% 올랐다."
+      }
+    ],
+    "index_date": "12/10",
+    "indices": [
+      {
+        "name": "S&P500",
+        "change_pct": -2.91
+      },
+      {
+        "name": "나스닥",
+        "change_pct": -3.03
+      },
+      {
+        "name": "다우",
+        "change_pct": -3.13
+      },
+      {
+        "name": "반도체(SOX)",
+        "change_pct": -4.69
+      }
+    ],
+    "rates_fx": [
+      {
+        "name": "美 10년물",
+        "value": "4.92%",
+        "change": "-1.8bp"
+      },
+      {
+        "name": "달러인덱스",
+        "value": "105.71",
+        "change": "+1.07%"
+      },
+      {
+        "name": "원/달러(12/11)",
+        "value": "1,327.7원",
+        "change": "+6.5원"
+      },
+      {
+        "name": "WTI",
+        "value": "$81.91",
+        "change": "-0.12%"
+      },
+      {
+        "name": "브렌트",
+        "value": "$90.18",
+        "change": "+0.54%"
+      },
+      {
+        "name": "금(COMEX)",
+        "value": "$3,705.4",
+        "change": "-2.54%"
+      }
+    ],
+    "source": "자료: AP·뉴스핌(지수), TechFlow(SOX·종목·유가·금), Reuters via LSE(10년물 4.919%·DXY·브렌트), 뉴스핌(1월 인상 확률), 서울외환시장 15:30. 10년물은 매체별 변동폭 상이, 재무부 고시 미확인.",
+    "watch": [
+      {
+        "head": "엔비디아",
+        "text": "-5.46%\n엔스케일 공사 중단, 연중 저점 근접"
+      },
+      {
+        "head": "캐터필러",
+        "text": "-7.77%\n데이터센터 장비 공급사"
+      },
+      {
+        "head": "코어위브",
+        "text": "-6.41%\n네오클라우드 동반 급락"
+      },
+      {
+        "head": "브로드컴",
+        "text": "+1.99%\nAI 반도체 매출 전망 상향"
+      }
+    ]
+  },
+  "korea": {
+    "headline": "개장 7분 만에 사이드카, 코스피 5,064선 마감",
+    "sub": "12/11 코스피 · 코스닥 · 투자자별 수급 · 주요 종목",
+    "date": "12/11",
+    "indices": [
+      {
+        "name": "코스피",
+        "close": 5064.32,
+        "change_pct": -5.36,
+        "driver": "5,139.76(-3.95%) 출발, 장중 5,192.66까지 회복 뒤 저점 부근 마감"
+      },
+      {
+        "name": "코스닥",
+        "close": 707.88,
+        "change_pct": -3.53,
+        "driver": "709.22로 출발, 반도체 장비주 급락 속 로봇주만 강세"
+      }
+    ],
+    "flows": {
+      "unit": "억원, KRX 잠정",
+      "markets": [
+        {
+          "market": "코스피",
+          "individual": 23549,
+          "foreign": -26918,
+          "institution": -5392
+        },
+        {
+          "market": "코스닥",
+          "individual": 3897,
+          "foreign": -2419,
+          "institution": -1305
+        }
+      ]
+    },
+    "movers": [
+      {
+        "name": "주성엔지니어링",
+        "change_pct": -9.33,
+        "reason": "코스닥 반도체 장비주 급락"
+      },
+      {
+        "name": "SK스퀘어",
+        "change_pct": -8.6,
+        "reason": "시총 상위 10개 모두 하락"
+      },
+      {
+        "name": "삼성전기",
+        "change_pct": -8.21,
+        "reason": "시총 상위 IT 동반 약세"
+      },
+      {
+        "name": "SK하이닉스",
+        "change_pct": -8.12,
+        "reason": "116.5만원, 美 반도체 급락"
+      },
+      {
+        "name": "삼성전자",
+        "change_pct": -5.89,
+        "reason": "17.59만원, 시총 상위 전부 하락"
+      },
+      {
+        "name": "로보티즈",
+        "change_pct": 2.66,
+        "reason": "급락장 속 로봇주 강세"
+      }
+    ],
+    "analysis": [
+      {
+        "label": "해석",
+        "body": "대신증권 이경민 연구원은 **견조한 수출 펀더멘털에도 AI 인프라 투자 우려가 호재를 상쇄**했고 외국인 순매도가 하방 압력을 키웠다고 봤다. 신한투자증권 강진혁 연구원은 인플레이션 부담과 AI 자본 제약 우려로 반도체 중심 리스크가 커졌다고 진단했다."
+      },
+      {
+        "label": "체크",
+        "body": "코스피는 모든 업종이 내렸고 전기·전자(-6.64%), 금융(-5.59%), 보험(-5.49%) 낙폭이 컸다. 외국인 2조원대 순매도는 11월 6일 이후 처음이다. 코스닥도 전 업종 하락 속 레인보우로보틱스(+0.18%)·로보티즈만 올랐다."
+      }
+    ],
+    "source": "자료: 한국거래소(글로벌이코노믹·데일리안·아시아경제 인용, 수급 잠정), 뉴스핌(사이드카). 코스피 외국인 순매도는 매체별 2조6,909억~2조6,924억원으로 상이."
+  },
+  "news": {
+    "headline": "AI 자금줄 경고등에 아시아 증시 동반 급락, 수출은 역대 최대",
+    "sub": "AI 인프라 · 물가 · 증시 · 수출 · 美 정치 · 아시아",
+    "items": [
+      {
+        "category": "AI",
+        "title": "엔스케일, 美 데이터센터 공사 중단…AI株 급락",
+        "summary": "엔비디아가 투자한 엔스케일이 자금조달을 추진하는 동안 웨스트버지니아 데이터센터 공사를 멈췄다. 다우 -3.13%, 나스닥 -3.03%로 마감했다.",
+        "source": "뉴스핌",
+        "url": "https://www.newspim.com/news/view/20261211000027"
+      },
+      {
+        "category": "물가",
+        "title": "美 11월 CPI 3.7%…근원 2.9%로 5개월 최고",
+        "summary": "헤드라인은 휘발유 하락으로 전월비 -0.1%, 근원은 +0.2%였다. 예상에 부합했지만 연준 목표 2%를 크게 웃돌아 추가 긴축 우려를 덜지 못했다.",
+        "source": "TechFlow",
+        "url": "https://www.techflowpost.com/ko-KR/article/36113/us-stocks-dec-11-dow-plunges-1586-nvidia-down-5-46-ai-data-center-funding-fears"
+      },
+      {
+        "category": "증시",
+        "title": "코스피 개장 7분 만에 매도 사이드카",
+        "summary": "오전 9시 7분 6초 유가증권시장에 매도 사이드카가 발동돼 프로그램 매도호가 효력이 5분간 정지됐다. 코스피는 3.95% 내린 5,139.76에 출발했다.",
+        "source": "뉴스핌",
+        "url": "https://www.newspim.com/news/view/20261211000161"
+      },
+      {
+        "category": "수출",
+        "title": "12월 1~10일 수출 377억달러 역대 최대",
+        "summary": "관세청 잠정치로 수출은 83.4% 늘었고 반도체가 181억달러로 243.8% 급증해 비중 48.1%를 차지했다. 무역수지는 111억달러 흑자.",
+        "source": "조세금융신문",
+        "url": "https://www.tfmedia.co.kr/news/article.html?no=209663"
+      },
+      {
+        "category": "美 정치",
+        "title": "美 상원, 11일 임시예산안 표결 예정",
+        "summary": "하원이 통과시킨 2027년 3월 19일까지의 임시예산안을 상원이 금요일 표결한다. 현행 예산은 현지 12일 0시(한국 12일 14시)에 끝난다.",
+        "source": "미주중앙일보",
+        "url": "https://www.koreadaily.com/article/20261210212436268"
+      },
+      {
+        "category": "아시아",
+        "title": "닛케이 장중 3%대 급락, 소프트뱅크 7%↓",
+        "summary": "닛케이225는 장중 3.25% 내린 57,867.43까지 밀렸다. 소프트뱅크그룹은 장 초반 7.55%, 키옥시아는 7.29% 떨어졌다.",
+        "source": "TradingKey",
+        "url": "https://www.tradingkey.com/kr/analysis/stocks/more/262344864-japan-south-korea-stocks-kospi-nikkei-softbank-sk-hynix-samsung-kioxia-tradingkey"
+      }
+    ],
+    "analysis": [
+      {
+        "label": "AI",
+        "body": "엔스케일 사례는 AI 수요가 아니라 **인프라 자금조달**이 병목이 될 수 있음을 보여줬다. 다음 주 순환금융의 중심으로 꼽히는 오라클 실적이 같은 우려를 키울지 덜어줄지가 관건이다."
+      },
+      {
+        "label": "금리",
+        "body": "CPI가 예상에 부합했는데도 1월 인상 확률이 약 80%로 반영됐다. 美 PPI·소매판매와 BOJ 결정까지 긴축 이벤트가 이어져 고밸류 성장주의 부담이 크다."
+      },
+      {
+        "label": "펀더멘털",
+        "body": "12월 초순 반도체 수출이 243.8% 늘어난 만큼 실적 기반은 흔들리지 않았다. 지수 급락이 수급·심리 요인이라면 외국인 매도 진정이 반등의 조건이다."
+      }
+    ]
+  },
+  "dart": {
+    "headline": "S-Oil 28조 아람코 공급계약, 디아이티 SK하이닉스 수주",
+    "sub": "12/11 접수 공시 중 투자 판단에 의미 있는 공시",
+    "date": "12/11",
+    "filings": [
+      {
+        "time": "12/11",
+        "company": "S-Oil",
+        "title": "단일판매ㆍ공급계약체결",
+        "point": "아람코트레이딩싱가포르 정유제품 28조4,650억원(매출 83.1%), 2027~2031",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800354"
+      },
+      {
+        "time": "12/11",
+        "company": "디아이티",
+        "title": "단일판매ㆍ공급계약체결",
+        "point": "SK하이닉스 반도체 장비 478.8억원(매출 44.37%), ~2028.1.26",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211900295"
+      },
+      {
+        "time": "12/11",
+        "company": "DL",
+        "title": "타법인주식및출자증권처분결정(자회사)",
+        "point": "DL케미칼, DL에프엔씨 지분 100% 1,000억원 매각(자기자본 5.41%)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800479"
+      },
+      {
+        "time": "12/11",
+        "company": "계룡건설산업",
+        "title": "단일판매ㆍ공급계약체결",
+        "point": "한성아파트 소규모재건축 755.0억원(매출 2.61%), 착공 후 33개월",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211800557"
+      },
+      {
+        "time": "12/11",
+        "company": "태성",
+        "title": "단일판매ㆍ공급계약체결",
+        "point": "심텍 PCB용 도금장비 45.9억원(매출 12.13%), ~2027.9.3",
+        "url": "https://www.cbci.co.kr/news/articleView.html?idxno=635517"
+      }
+    ],
+    "analysis": [
+      {
+        "label": "수주",
+        "body": "**S-Oil은 최대주주 관계사 아람코트레이딩과 5년간 28조4,650억원** 규모 정유제품 공급계약을 맺었다(예상 물량·환율 기준, 변동 가능). 디아이티는 SK하이닉스 용인 반도체 장비를 매출의 44.37% 규모로 수주했다."
+      },
+      {
+        "label": "자본",
+        "body": "DL케미칼은 사업 포트폴리오 재편과 투자재원 확보를 위해 DL에프엔씨 지분 전량을 케이케미칼밸류업에 약 1,000억원에 판다. 처분 예정일은 12월 31일이며 기업결합 승인 등 선행조건이 있다."
+      }
+    ],
+    "source": "자료: DART 공시(dart.fss.or.kr). 목록·본문을 직접 열 수 없어 공시를 인용한 보도(스페셜타임스·CBC뉴스)로 금액 확인. 접수 시각 미확인, 태성은 기사 링크."
+  },
+  "outlook": {
+    "headline": "셧다운 시한 뒤 오라클·PPI·BOJ로 이어지는 긴축 주간",
+    "sub": "향후 일정 · 체크포인트 · 결론",
+    "timeline": [
+      {
+        "date": "12/12(토)",
+        "event": "美 셧다운 시한 14:00\n상원 임시예산 표결"
+      },
+      {
+        "date": "12/15(화)",
+        "event": "오라클 실적(현지 14일)\n美 11월 PPI"
+      },
+      {
+        "date": "12/16(수)",
+        "event": "美 11월 소매판매"
+      },
+      {
+        "date": "12/18(금)",
+        "event": "마이크론 실적 06:30\n일본은행 결정"
+      },
+      {
+        "date": "12/19(토)",
+        "event": "美 쿼드러플 위칭\nS&P500 정기변경"
+      }
+    ],
+    "events": [
+      {
+        "when": "12/12(토) 14:00",
+        "country": "미국",
+        "event": "연방정부 예산 시한(현지 12일 0시)",
+        "note": "상원, 11일(현지) 하원 임시예산안 표결"
+      },
+      {
+        "when": "12/14(월) 현지",
+        "country": "미국",
+        "event": "오라클 실적 발표",
+        "note": "AI 순환금융 우려 시험대"
+      },
+      {
+        "when": "12/15(화)",
+        "country": "미국",
+        "event": "11월 생산자물가(PPI)",
+        "note": "BLS 발표"
+      },
+      {
+        "when": "12/16(수)",
+        "country": "미국",
+        "event": "11월 소매판매",
+        "note": "소비 경기 확인"
+      },
+      {
+        "when": "12/17(목)",
+        "country": "유럽",
+        "event": "ECB 통화정책회의",
+        "note": "유럽 금리 경로"
+      },
+      {
+        "when": "12/18(금) 06:30",
+        "country": "미국",
+        "event": "마이크론 실적 발표",
+        "note": "현지 12/17 장 마감 후"
+      },
+      {
+        "when": "12/18(금)",
+        "country": "일본",
+        "event": "일본은행 금융정책결정회의 결과",
+        "note": "17~18일 회의, 25bp 인상 경계"
+      },
+      {
+        "when": "12/23(수) 22:30",
+        "country": "미국",
+        "event": "11월 PCE 물가·3분기 GDP 확정치",
+        "note": "연준 선호 물가지표"
+      }
+    ],
+    "checkpoints": [
+      {
+        "head": "외국인 수급",
+        "text": "6거래일 연속 순매도가\n멈출지 여부"
+      },
+      {
+        "head": "AI 자금조달",
+        "text": "엔스케일 후속 자금 확보와\n오라클 실적 반응"
+      },
+      {
+        "head": "긴축 이벤트",
+        "text": "美 PPI·소매판매와\nBOJ 인상 여부"
+      },
+      {
+        "head": "셧다운",
+        "text": "美 상원 임시예산 처리와\n지표 발표 지연 가능성"
+      }
+    ],
+    "bottom_line": "AI 인프라 자금조달 우려와 美 긴축 장기화 부담이 겹치며 코스피가 5.36% 급락해 5,064.32로 마감했다. 외국인이 2조6,918억원을 팔며 6거래일 연속 매도했지만, 12월 초순 반도체 수출이 243.8% 늘어 실적 기반은 견조하다. 다음 주 오라클 실적과 PPI·BOJ가 이어지는 만큼 **외국인 매도 진정과 AI 자금조달 우려 완화를 확인한 뒤** 비중을 조절하는 편이 안전하다.",
+    "source": "자료: 아시아경제(오라클·BOJ 일정), 글로벌이코노믹(신한 BOJ 전망), imagegrapher(美·유럽 일정), 미주중앙일보·Bay Area Brief(셧다운), Micron IR. 시각은 KST, 일정은 변경될 수 있음."
+  },
+  "sources": [
+    {
+      "title": "코스피, 5%대 떨어진 5000선 마감…외국인 2.7조 순매도 (아시아경제)",
+      "url": "https://view.asiae.co.kr/article/2026121116050456854"
+    },
+    {
+      "title": "코스피, 외인·기관 3조 '팔자'…5% 이상 내린 5000선 마감 (글로벌이코노믹)",
+      "url": "https://www.g-enews.com/article/Economy/2026/12/202612111549458761923c501012_1"
+    },
+    {
+      "title": "5% 급락 코스피…'팔자' 외인·'사자' 개미, 다음주 누가 웃나 (데일리안)",
+      "url": "https://www.dailian.co.kr/news/view/1726406/5-%EA%B8%89%EB%9D%BD-%EC%BD%94%EC%8A%A4%ED%94%BC%ED%8C%94%EC%9E%90-%EC%99%B8%EC%9D%B8%EC%82%AC%EC%9E%90-%EA%B0%9C%EB%AF%B8-%EB%8B%A4-2026"
+    },
+    {
+      "title": "美 AI 투자 차질에 긴축 우려…코스피, 5100선 아래로 (MTN)",
+      "url": "https://news.mtn.co.kr/article/2026121115522360181"
+    },
+    {
+      "title": "[마감시황] 코스피, 외인 2.7조 매도에 5.36% 급락 (아주경제)",
+      "url": "https://www.ajunews.com/view/20261211153840200"
+    },
+    {
+      "title": "[개장시황] AI 공포 재점화…코스피 개장 7분만에 '매도 사이드카' (뉴스핌)",
+      "url": "https://www.newspim.com/news/view/20261211000161"
+    },
+    {
+      "title": "CPI 발표도 못 잠재운 美긴축 우려·AI 업계 자금난…코스피에 직격탄 (아시아경제)",
+      "url": "https://view.asiae.co.kr/article/2026121109553755011"
+    },
+    {
+      "title": "[외환] 원·달러 환율 1327.7원 마감···6.5원↑ (서울파이낸스)",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=645591"
+    },
+    {
+      "title": "[외환] 美 증시 충격에 원화 약세…1333.9원으로 반등 (자본시장뉴스)",
+      "url": "https://www.jabon.co.kr/news/articleView.html?idxno=9955"
+    },
+    {
+      "title": "How major US stock indexes fared Thursday 12/10/2026 (AP via Yahoo Finance)",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214633896.html"
+    },
+    {
+      "title": "[종합] 뉴욕증시, AI 자금조달·고금리 우려에 급락…나스닥 3.03%↓ (뉴스핌)",
+      "url": "https://www.newspim.com/news/view/20261211000027"
+    },
+    {
+      "title": "뉴욕증시, AIㆍ인플레이션ㆍ긴축 삼중고에 급락 (이투데이)",
+      "url": "https://www.etoday.co.kr/news/view/2659625"
+    },
+    {
+      "title": "미국 증시 동향(12월 11일): 다우 1586포인트 폭락, 엔비디아 5.46% 하락 (TechFlow)",
+      "url": "https://www.techflowpost.com/ko-KR/article/36113/us-stocks-dec-11-dow-plunges-1586-nvidia-down-5-46-ai-data-center-funding-fears"
+    },
+    {
+      "title": "GLOBAL MARKETS-Stocks sell off with AI shares, bonds get safe-haven bid (Reuters via LSE)",
+      "url": "https://www.lse.co.uk/news/global-markets-stocks-sell-off-with-ai-shares-bonds-get-safe-haven-bid-4g1r20e52wta42u.html"
+    },
+    {
+      "title": "Financial & Forex Market Recap: Dec. 10, 2026 (Babypips)",
+      "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-10"
+    },
+    {
+      "title": "12월 초 수출 377억 달러·전년 比 83.4%↑…'반도체가 절반' (조세금융신문)",
+      "url": "https://www.tfmedia.co.kr/news/article.html?no=209663"
+    },
+    {
+      "title": "12월 초순 수출 377억 달러 '역대 최대' … 반도체 243.8%↑ (뉴데일리)",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/11/2026121150068.html"
+    },
+    {
+      "title": "의회, 셧다운 방지용 임시예산 처리 선회 (미주중앙일보)",
+      "url": "https://www.koreadaily.com/article/20261210212436268"
+    },
+    {
+      "title": "Senate Will Vote Friday on House Stopgap to Avoid Shutdown (Bay Area Brief)",
+      "url": "https://thebayareabrief.com/articles/senate-drops-omnibus-will-vote-house-stopgap-friday-shutdown-deadline-thune-march-19"
+    },
+    {
+      "title": "코스피 4% 넘게 급락하며 매도 사이드카 발동 속 한·일 증시 급락 (TradingKey)",
+      "url": "https://www.tradingkey.com/kr/analysis/stocks/more/262344864-japan-south-korea-stocks-kospi-nikkei-softbank-sk-hynix-samsung-kioxia-tradingkey"
+    },
+    {
+      "title": "[공시] S-Oil 단일판매ㆍ공급계약체결 (스페셜타임스)",
+      "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=497186"
+    },
+    {
+      "title": "[공시] 디아이티 단일판매ㆍ공급계약체결 (스페셜타임스)",
+      "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=497174"
+    },
+    {
+      "title": "[공시] DL 타법인주식및출자증권처분결정 (자회사의 주요경영사항) (스페셜타임스)",
+      "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=497235"
+    },
+    {
+      "title": "[공시] 계룡건설산업 단일판매ㆍ공급계약체결 (스페셜타임스)",
+      "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=497262"
+    },
+    {
+      "title": "[속보] 태성, 심텍과 45억9200만원 규모 공급계약 (CBC뉴스)",
+      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=635517"
+    },
+    {
+      "title": "DART 오늘의 공시 2026.12.11",
+      "url": "https://dart.fss.or.kr/dsac001/mainAll.do?selectDate=2026.12.11"
+    },
+    {
+      "title": "증시 일정 12월 총정리 (imagegrapher)",
+      "url": "https://imagegrapher.com/posts/december-2026-stock-market-calendar/"
+    },
+    {
+      "title": "Micron Technology to Report Fiscal First Quarter Results on December 17, 2026 (Micron IR)",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026"
+    }
+  ]
+}
