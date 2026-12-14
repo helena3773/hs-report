@@ -1,0 +1,689 @@
+{
+  "date": "2026-12-14",
+  "cutoff_kst": "2026-12-14 16:16",
+  "generated_at_kst": "2026-12-14 16:40",
+  "cover": {
+    "keyword": "RELIEF RALLY",
+    "sub": "OIL × CHIPS × FLOWS",
+    "tagline": "유가 급락·반도체 반등에 1.32% 상승\n외국인 7일째 순매도",
+    "lead": "코스피는 네타냐후 이스라엘 총리 퇴진으로 국제유가가 6% 급락하고 간밤 필라델피아 반도체지수가 4.24% 반등하자 1.32% 오른 5,131.24로 마감했다. 코스닥은 바이오·2차전지 강세로 3.71% 뛰었다. 다만 외국인이 코스피에서 9,616억원을 팔아 7거래일 연속 순매도했고, SK하이닉스 자사주 매입이 이르면 15일 끝날 전망이어서 반등 탄력은 제한됐다.",
+    "messages": [
+      {
+        "tag": "Oil",
+        "title": "네타냐후 퇴진에 유가 6%↓",
+        "body": "네타냐후 총리 퇴진과 美 하원의 대이란 군사행동 제한 결의로 확전 우려가 줄며 **브렌트유가 6.00% 내린 84.77달러**로 8월 초 이후 최저를 기록했다. 美 10년물도 4.88%로 4.8bp 내렸다."
+      },
+      {
+        "tag": "Chips",
+        "title": "반도체 반등, 코스닥 3.7%↑",
+        "body": "브로드컴 +8.72%, 마이크론 +6.62%로 **SOX가 4.24% 반등**했다. 코스피에선 SK하이닉스가 2.23% 올랐고, 코스닥은 알테오젠 +8.42% 등 바이오·2차전지 강세로 3.71% 상승했다."
+      },
+      {
+        "tag": "Flows",
+        "title": "외국인 7거래일 순매도",
+        "body": "코스피 외국인은 9,616억원을 팔아 7거래일 연속 순매도했다. 기타법인이 9,382억원을 사들여 받쳤지만 **SK하이닉스 자사주 매입이 이르면 15일 종료**될 전망이다."
+      }
+    ],
+    "chain": [
+      {
+        "head": "유가·금리 하락",
+        "text": "브렌트 -6.00%\n美 10년물 4.88%"
+      },
+      {
+        "head": "반도체 반등",
+        "text": "SOX +4.24%\n브로드컴 +8.72%"
+      },
+      {
+        "head": "외국인 매도 지속",
+        "text": "외국인 -9,616억\n5,131.24로 마감"
+      }
+    ],
+    "asset_moves": [
+      {
+        "name": "코스피",
+        "change_pct": 1.32
+      },
+      {
+        "name": "코스닥",
+        "change_pct": 3.71
+      },
+      {
+        "name": "S&P500",
+        "change_pct": 0.28
+      },
+      {
+        "name": "나스닥",
+        "change_pct": 1.09
+      },
+      {
+        "name": "美 반도체(SOX)",
+        "change_pct": 4.24
+      },
+      {
+        "name": "WTI",
+        "change_pct": -5.75
+      },
+      {
+        "name": "금",
+        "change_pct": 1.31
+      }
+    ],
+    "korea_snapshot": [
+      {
+        "name": "코스피",
+        "value": "5,131.24"
+      },
+      {
+        "name": "코스닥",
+        "value": "734.17"
+      },
+      {
+        "name": "원/달러",
+        "value": "1,322.3원"
+      },
+      {
+        "name": "외국인(코스피)",
+        "value": "-9,616억"
+      }
+    ],
+    "global_snapshot": [
+      {
+        "name": "S&P500 (12/11)",
+        "value": "+0.28%"
+      },
+      {
+        "name": "나스닥 (12/11)",
+        "value": "+1.09%"
+      },
+      {
+        "name": "美 10년물",
+        "value": "4.88%"
+      },
+      {
+        "name": "달러인덱스",
+        "value": "105.49"
+      }
+    ]
+  },
+  "kpis": [
+    {
+      "label": "코스피",
+      "value": "5,131.24",
+      "note": "+1.32%, 장중 5,192.72"
+    },
+    {
+      "label": "코스닥",
+      "value": "734.17",
+      "note": "+3.71%, 바이오·2차전지 강세"
+    },
+    {
+      "label": "원/달러 (15:30)",
+      "value": "1,322.3원",
+      "note": "-5.4원, 유가 하락·네고 물량"
+    },
+    {
+      "label": "외국인 순매수 (코스피)",
+      "value": "-9,616억",
+      "note": "7거래일 연속 순매도"
+    },
+    {
+      "label": "기관 순매수 (코스피)",
+      "value": "+4,182억",
+      "note": "기타법인 +9,382억 순매수"
+    },
+    {
+      "label": "美 반도체 SOX (12/11)",
+      "value": "+4.24%",
+      "note": "브로드컴 +8.72%, 마이크론 +6.62%"
+    }
+  ],
+  "summary": {
+    "headline": "유가 급락·반도체 반등에 코스피 1.32%↑, 코스닥 3.71%↑",
+    "keywords": [
+      {
+        "keyword": "네타냐후 퇴진",
+        "fact": "이스라엘 총리 교체, 美 하원 대이란 군사행동 제한 결의",
+        "implication": "중동 위험 프리미엄 축소"
+      },
+      {
+        "keyword": "유가 급락",
+        "fact": "브렌트 84.77달러(-6.00%), WTI 77.20달러(-5.75%)",
+        "implication": "물가 부담 완화"
+      },
+      {
+        "keyword": "반도체 반등",
+        "fact": "SOX +4.24%, 브로드컴 +8.72%, 마이크론 +6.62%",
+        "implication": "저가 매수 유입"
+      },
+      {
+        "keyword": "외국인 매도",
+        "fact": "코스피 9,616억원 순매도, 7거래일 연속",
+        "implication": "반등 탄력 제한"
+      },
+      {
+        "keyword": "자사주 매입 종료",
+        "fact": "SK하이닉스 자사주 매입, 이르면 15일 종료 전망",
+        "implication": "수급 공백 우려"
+      },
+      {
+        "keyword": "美 셧다운 회피",
+        "fact": "상원 임시예산안 82대 14 가결, 내년 3월 19일까지",
+        "implication": "정치 불확실성 완화"
+      }
+    ]
+  },
+  "global": {
+    "headline": "유가 6% 급락 속 반도체 반등, 나스닥 1.09%↑",
+    "sub": "12/11 美 증시 · 반도체 · 금리 · 달러 · 원자재",
+    "analysis": [
+      {
+        "label": "발생 사실",
+        "body": "12/11 다우는 0.31% 내린 48,993.88, S&P500은 0.28% 오른 7,066.17, 나스닥은 1.09% 오른 23,587.96으로 마감했다. 필라델피아 반도체지수는 4.24% 올랐지만 주간으로는 S&P500 -3.2%, 나스닥 -2.5%였다."
+      },
+      {
+        "label": "시장 영향",
+        "body": "네타냐후 이스라엘 총리 퇴진과 美 하원의 대이란 군사행동 제한 결의로 **브렌트유가 6.00% 급락**했다. 유나이티드항공 +10.81% 등 항공주가 뛰었고 엑손모빌(-5.26%)·셰브런(-5.53%)은 내렸다."
+      },
+      {
+        "label": "시사점",
+        "body": "쿡·월러 연준 이사가 2027년 추가 인상을 시사해 1월 25bp 이상 인상 확률은 80.4%로 높아졌다(CME). 그래도 유가 하락에 10년물은 4.88%로 4.8bp 내렸고 달러인덱스는 0.19% 떨어졌다."
+      }
+    ],
+    "index_date": "12/11",
+    "indices": [
+      {
+        "name": "S&P500",
+        "change_pct": 0.28
+      },
+      {
+        "name": "나스닥",
+        "change_pct": 1.09
+      },
+      {
+        "name": "다우",
+        "change_pct": -0.31
+      },
+      {
+        "name": "반도체(SOX)",
+        "change_pct": 4.24
+      }
+    ],
+    "rates_fx": [
+      {
+        "name": "美 10년물",
+        "value": "4.88%",
+        "change": "-4.8bp"
+      },
+      {
+        "name": "달러인덱스",
+        "value": "105.49",
+        "change": "-0.19%"
+      },
+      {
+        "name": "원/달러(12/14)",
+        "value": "1,322.3원",
+        "change": "-5.4원"
+      },
+      {
+        "name": "WTI",
+        "value": "$77.20",
+        "change": "-5.75%"
+      },
+      {
+        "name": "브렌트",
+        "value": "$84.77",
+        "change": "-6.00%"
+      },
+      {
+        "name": "금(현물)",
+        "value": "$3,729.5",
+        "change": "+1.31%"
+      }
+    ],
+    "source": "자료: AP·GV Wire(Reuters, 지수·10년물 4.881%·DXY·유가·금 현물·CME 확률), 프리진경제·한국경제(SOX·종목), 서울외환시장 15:30. 10년물 재무부 고시 미확인.",
+    "watch": [
+      {
+        "head": "브로드컴",
+        "text": "+8.72%\n반도체 반등 주도"
+      },
+      {
+        "head": "마이크론",
+        "text": "+6.62%\n17일(현지) 실적 발표 앞둬"
+      },
+      {
+        "head": "코어위브",
+        "text": "-7.24%\nAI 데이터센터 자금조달 우려 지속"
+      },
+      {
+        "head": "유나이티드항공",
+        "text": "+10.81%\n유가 4개월 최저에 항공주 급등"
+      }
+    ]
+  },
+  "korea": {
+    "headline": "외국인 7일째 매도에도 코스피 1.32%, 코스닥 3.71% 반등",
+    "sub": "12/14 코스피 · 코스닥 · 투자자별 수급 · 주요 종목",
+    "date": "12/14",
+    "indices": [
+      {
+        "name": "코스피",
+        "close": 5131.24,
+        "change_pct": 1.32,
+        "driver": "5,163.16(+1.95%) 출발, 장중 5,192.72 뒤 외국인 매도에 상승폭 축소"
+      },
+      {
+        "name": "코스닥",
+        "close": 734.17,
+        "change_pct": 3.71,
+        "driver": "722.30(+2.04%) 출발, 바이오·2차전지 강세로 상승폭 확대"
+      }
+    ],
+    "flows": {
+      "unit": "억원, KRX 잠정",
+      "markets": [
+        {
+          "market": "코스피",
+          "individual": -3922,
+          "foreign": -9616,
+          "institution": 4182
+        },
+        {
+          "market": "코스닥",
+          "individual": -2224,
+          "foreign": 1436,
+          "institution": 848
+        }
+      ]
+    },
+    "movers": [
+      {
+        "name": "에이비엘바이오",
+        "change_pct": 22.52,
+        "reason": "코스닥 바이오 강세"
+      },
+      {
+        "name": "알테오젠",
+        "change_pct": 8.42,
+        "reason": "바이오 대형주 반발 매수"
+      },
+      {
+        "name": "롯데케미칼",
+        "change_pct": 7.72,
+        "reason": "화학 업종 강세 주도"
+      },
+      {
+        "name": "삼성SDI",
+        "change_pct": 6.84,
+        "reason": "2차전지 강세"
+      },
+      {
+        "name": "삼성바이오로직스",
+        "change_pct": 5.04,
+        "reason": "코스피 바이오 대형주 반등"
+      },
+      {
+        "name": "삼성전자",
+        "change_pct": -0.23,
+        "reason": "17.55만원, 오후 하락 전환"
+      }
+    ],
+    "analysis": [
+      {
+        "label": "해석",
+        "body": "대신증권 이경민 연구원은 금요일 급락 뒤 반발 매수가 들어왔지만 **외국인 순매도 지속과 오라클 실적 경계감이 반등을 제한**했다고 봤다. 신한투자증권 강진혁 연구원은 바이오 대형주에 반발 매수가 몰려 코스닥이 코스피를 웃돌았다고 진단했다."
+      },
+      {
+        "label": "체크",
+        "body": "오락·문화(+5.66%), 전기·가스(+4.98%), 제약(+4.59%)이 강했고 보험(-1.90%)은 내렸다. SK하이닉스는 2.23% 오른 119.1만원이었다. 코스피 기타법인 9,382억원 순매수는 자사주 매입으로 추정된다(아이뉴스24)."
+      }
+    ],
+    "source": "자료: 한국거래소(아이뉴스24·이투데이·아시아경제 인용, 수급 잠정), 뉴스핌. 코스피 외국인 순매도는 매체별 9,616억~1조720억원으로 상이."
+  },
+  "news": {
+    "headline": "네타냐후 퇴진에 유가 급락, 자사주 매입 종료는 부담",
+    "sub": "중동·유가 · 반도체 · 美 정치 · 수급 · 통상 · 금리",
+    "items": [
+      {
+        "category": "중동",
+        "title": "네타냐후 퇴진에 국제유가 6%↓…4개월 최저",
+        "summary": "19년 집권한 네타냐후 총리가 물러나고 가디 아이젠코트가 뒤를 이었다. 美 하원의 대이란 군사행동 제한 결의까지 겹쳐 브렌트는 84.77달러로 내렸다.",
+        "source": "글로벌경제신문",
+        "url": "https://www.getnews.co.kr/news/articleView.html?idxno=890479"
+      },
+      {
+        "category": "반도체",
+        "title": "브로드컴 8.72%↑…필라델피아 반도체 4.24% 반등",
+        "summary": "전날 AI 투자 우려로 급락한 반도체주에 매수세가 돌아왔다. 마이크론 +6.62%, ASML +5.30%였지만 코어위브는 -7.24%로 네오클라우드 약세가 이어졌다.",
+        "source": "프리진경제",
+        "url": "https://www.freezine.co.kr/news/articleView.html?idxno=18952"
+      },
+      {
+        "category": "美 정치",
+        "title": "美 상원 임시예산안 82대 14 가결…셧다운 모면",
+        "summary": "연방정부 예산을 내년 3월 19일까지 현 수준으로 연장하는 임시예산안이 상원을 통과해 트럼프 대통령 서명만 남았다.",
+        "source": "뉴스1",
+        "url": "https://www.news1.kr/world/usa-canada/6384767"
+      },
+      {
+        "category": "수급",
+        "title": "SK하이닉스 자사주 매입 '내일 끝'…코스피 변동성 우려",
+        "summary": "11일까지 1,405만주, 17조3,665억원어치를 사들였다. 외국인은 SK하이닉스를 7거래일 연속 순매도해 매입 종료 뒤 수급 공백이 생길 수 있다.",
+        "source": "뉴스1",
+        "url": "https://www.news1.kr/finance/general-stock/6385960"
+      },
+      {
+        "category": "통상",
+        "title": "트럼프 \"美中 무역휴전 연장\"…G20서 시진핑 회담",
+        "summary": "트럼프 대통령은 1월 10일 끝나는 무역휴전을 연장하겠다고 밝혔다. 플로리다 G20 정상회의(현지 14~15일)에서 시진핑 주석과 올해 네 번째로 만난다.",
+        "source": "Korea Times",
+        "url": "https://koreatimes.co.kr/world/20261211/trump-says-us-china-will-extend-trade-truce-ahead-of-xi-meeting"
+      },
+      {
+        "category": "금리",
+        "title": "연준 이사 매파 발언…1월 인상 확률 80.4%",
+        "summary": "쿡·월러 이사가 2027년 추가 인상을 언급하자 CME FedWatch의 1월 25bp 이상 인상 확률이 75.8%에서 80.4%로 높아졌다.",
+        "source": "GV Wire",
+        "url": "https://gvwire.com/2026/12/11/us-stocks-end-mostly-higher-and-bonds-gain-as-oil-drops/"
+      }
+    ],
+    "analysis": [
+      {
+        "label": "유가",
+        "body": "유가 급락은 **물가·금리 부담을 덜어주는 재료**다. 항공·화학주가 반응했고 원/달러도 5.4원 내렸다. 다만 연준 인상 확률은 오히려 높아져 금리 하락이 이어질지는 PPI·소매판매로 확인해야 한다."
+      },
+      {
+        "label": "수급",
+        "body": "외국인 매도가 7거래일째 이어지는 가운데 SK하이닉스 자사주 매입이 끝나면 기타법인 매수가 빠진다. 오라클·마이크론 실적이 외국인 복귀의 계기가 될지가 관건이다."
+      },
+      {
+        "label": "통상",
+        "body": "G20 계기 美中 정상회담에서 무역휴전 연장이 확정되면 반도체 수출 불확실성을 덜 수 있다. 반대로 수출통제 논의가 불거지면 반도체주 변동성이 커질 수 있다."
+      }
+    ]
+  },
+  "dart": {
+    "headline": "LIG D&A 2,524억 무전기 수주, 기가비스 매출 103% 계약",
+    "sub": "12/14 접수 공시 중 투자 판단에 의미 있는 공시",
+    "date": "12/14",
+    "filings": [
+      {
+        "time": "12/14",
+        "company": "LIG D&A",
+        "title": "단일판매ㆍ공급계약체결",
+        "point": "방사청 TICN 차기 무전기 2차 양산 2,524.4억원(매출 5.86%), ~2028.12.29",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800065"
+      },
+      {
+        "time": "12/14",
+        "company": "HJ중공업",
+        "title": "단일판매ㆍ공급계약체결",
+        "point": "방사청 검독수리 Batch-II 후속함 2척 1,707.9억원(매출 8.54%), ~2030.12.30",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16300556"
+      },
+      {
+        "time": "12/14",
+        "company": "기가비스",
+        "title": "단일판매ㆍ공급계약체결",
+        "point": "中 반도체 기판 제조사 검사장비 540.1억원(매출 103.00%), ~2029.10.15",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900166"
+      },
+      {
+        "time": "12/14",
+        "company": "우원개발",
+        "title": "단일판매ㆍ공급계약체결",
+        "point": "SK에코플랜트 인덕원 통합역사 공사 535.5억원(매출 14.22%), ~2033.12.31",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900099"
+      },
+      {
+        "time": "12/14",
+        "company": "두산퓨얼셀",
+        "title": "단일판매ㆍ공급계약체결",
+        "point": "계열사 하이엑시엄 PAFC 연료전지 CSA 428억원(매출 9.41%), ~2027.12.31",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800107"
+      },
+      {
+        "time": "12/14",
+        "company": "다보링크",
+        "title": "단일판매ㆍ공급계약체결",
+        "point": "LG유플러스 와이파이 공유기 125.9억원(매출 19.91%), ~2027.12.31",
+        "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=406652"
+      },
+      {
+        "time": "12/14",
+        "company": "이노테크",
+        "title": "타법인주식및출자증권취득결정",
+        "point": "아우라프리시젼 1.15만주 79.99억원(자기자본 12.32%), 지분 100% 확보",
+        "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=406645"
+      }
+    ],
+    "analysis": [
+      {
+        "label": "방산",
+        "body": "**LIG디펜스앤에어로스페이스와 HJ중공업이 방위사업청에서 합계 4,200억원대**를 수주했다. LIG D&A는 TICN 차기 무전기(TMMR) 2차 후속양산, HJ중공업은 검독수리 Batch-II 후속함 2척 건조다."
+      },
+      {
+        "label": "수주",
+        "body": "기가비스는 중국 반도체 기판 제조사에서 최근 매출(524.3억원)보다 큰 540.1억원 규모 검사장비를 수주했다(4,056만달러, 원화 환산). 우원개발도 매출의 14.22%인 인덕원 통합역사 공사를 따냈다."
+      }
+    ],
+    "source": "자료: DART 공시(dart.fss.or.kr). 목록·본문을 직접 열 수 없어 공시 인용 보도(스페셜타임스·톱스타뉴스·파이낸스투데이)로 금액 확인. 접수 시각 미확인, 일부는 기사 링크."
+  },
+  "outlook": {
+    "headline": "오라클·G20 美中회담·PPI 뒤 마이크론·BOJ로 이어지는 주간",
+    "sub": "향후 일정 · 체크포인트 · 결론",
+    "timeline": [
+      {
+        "date": "12/15(화)",
+        "event": "오라클 실적·G20 美中회담\n美 PPI 22:30"
+      },
+      {
+        "date": "12/16(수)",
+        "event": "韓 11월 고용동향\n美 11월 소매판매 22:30"
+      },
+      {
+        "date": "12/17(목)",
+        "event": "ECB·영란은행\n통화정책 결정"
+      },
+      {
+        "date": "12/18(금)",
+        "event": "마이크론 실적 06:30\n일본은행 결정"
+      },
+      {
+        "date": "12/19(토)",
+        "event": "美 쿼드러플 위칭\n(현지 18일)"
+      }
+    ],
+    "events": [
+      {
+        "when": "12/15(화) 오전",
+        "country": "미국",
+        "event": "오라클 실적 발표(현지 14일 장 마감 후)",
+        "note": "AI 인프라 투자 우려 시험대"
+      },
+      {
+        "when": "12/15(화)",
+        "country": "한국",
+        "event": "한은 물가안정목표 점검·금통위 의사록",
+        "note": "신현송 총재 설명회, 추가 긴축 신호 주목"
+      },
+      {
+        "when": "12/15~16",
+        "country": "미국",
+        "event": "G20 정상회의·美中 정상회담",
+        "note": "현지 14~15일, 무역휴전 연장 여부"
+      },
+      {
+        "when": "12/15(화) 22:30",
+        "country": "미국",
+        "event": "11월 생산자물가(PPI)",
+        "note": "예상 전월비 -0.2%, 근원 +0.2%"
+      },
+      {
+        "when": "12/16(수)",
+        "country": "한국",
+        "event": "11월 고용동향",
+        "note": "국가데이터처 발표"
+      },
+      {
+        "when": "12/16(수) 22:30",
+        "country": "미국",
+        "event": "11월 소매판매",
+        "note": "예상 전월비 0.0%"
+      },
+      {
+        "when": "12/17(목)",
+        "country": "유럽",
+        "event": "ECB·영란은행 통화정책 결정",
+        "note": "ECB 25bp 인상(예금금리 2.5%) 예상"
+      },
+      {
+        "when": "12/18(금)",
+        "country": "일본",
+        "event": "일본은행 금융정책결정회의 결과",
+        "note": "1.5%로 인상 예상, 우에다 총재 회견"
+      }
+    ],
+    "checkpoints": [
+      {
+        "head": "외국인 수급",
+        "text": "7거래일 연속 순매도가\n멈출지 여부"
+      },
+      {
+        "head": "자사주 공백",
+        "text": "SK하이닉스 자사주 매입 종료 뒤\n기타법인 매수 공백"
+      },
+      {
+        "head": "AI 실적",
+        "text": "오라클·마이크론 실적과\nAI 투자 우려 완화 여부"
+      },
+      {
+        "head": "美中 회담",
+        "text": "G20 계기 무역휴전 연장과\n반도체 수출통제 논의"
+      }
+    ],
+    "bottom_line": "네타냐후 퇴진에 따른 유가 급락과 美 반도체 반등으로 코스피는 1.32% 오른 5,131.24, 코스닥은 3.71% 오른 734.17로 마감했다. 하지만 외국인이 7거래일 연속 순매도했고 시장을 받치던 SK하이닉스 자사주 매입도 이르면 15일 끝난다. 이번 주 오라클·마이크론 실적과 PPI·BOJ가 이어지는 만큼 **외국인 매도 진정과 자사주 공백 이후 수급을 확인한 뒤** 비중을 늘리는 편이 안전하다.",
+    "source": "자료: 서울경제·뉴스1·SBS Biz(국내·해외 일정), FXEmpire(美 지표 예상치), 디지털타임스·헤럴드경제(실적·자사주), Korea Times(G20). 시각은 KST, 일정은 변경될 수 있음."
+  },
+  "sources": [
+    {
+      "title": "코스피, 외국인 순매도 속 1%대 상승 마감 (아시아경제)",
+      "url": "https://view.asiae.co.kr/article/2026121416013968474"
+    },
+    {
+      "title": "외인 매도에 반등 탄력 떨어진 코스피 1% 상승 마감 (아이뉴스24)",
+      "url": "https://m.inews24.com/v/2037166"
+    },
+    {
+      "title": "코스피, 외국인 9600억 매도에도 1%대 반등…코스닥 3.71% 급등 (이투데이)",
+      "url": "https://www.etoday.co.kr/news/view/2660637"
+    },
+    {
+      "title": "[마감시황] '검은 금요일' 딛고 반등한 증시…외국인은 1조 넘게 팔았다 (뉴스핌)",
+      "url": "https://www.newspim.com/news/view/20261214001063"
+    },
+    {
+      "title": "환율, 미국 기술주 반등·연말 달러 매도에 하락…1,322.3원 (SBS)",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892279"
+    },
+    {
+      "title": "How major US stock indexes fared Friday 12/11/2026 (AP via La Nación)",
+      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"
+    },
+    {
+      "title": "US Stocks End Mostly Higher and Bonds Gain as Oil Drops (Reuters via GV Wire)",
+      "url": "https://gvwire.com/2026/12/11/us-stocks-end-mostly-higher-and-bonds-gain-as-oil-drops/"
+    },
+    {
+      "title": "[모닝 경제 브리핑] 뉴욕증시, 브로드컴 8.72% 급등에 반도체 반등 (프리진경제)",
+      "url": "https://www.freezine.co.kr/news/articleView.html?idxno=18952"
+    },
+    {
+      "title": "기술주 반발 매수 속 혼조 마감…나스닥 1.1%↑ [뉴욕증시 브리핑] (한국경제)",
+      "url": "https://www.hankyung.com/article/2026121255377"
+    },
+    {
+      "title": "[뉴욕마감] 나스닥 1.09%↑…저가 매수세 유입에 기술주 반등 (뉴스1)",
+      "url": "https://www.news1.kr/world/usa-canada/6384612"
+    },
+    {
+      "title": "Gold and silver rebound as crude oil, U.S. dollar and Treasury yields retreat (Kitco)",
+      "url": "https://www.kitco.com/news/article/2026-12-11/gold-and-silver-rebound-crude-oil-us-dollar-and-treasury-yields-retreat"
+    },
+    {
+      "title": "국제유가, '전쟁광' 네타냐후 퇴진에 6%↓... 4개월 만에 최저 (글로벌경제신문)",
+      "url": "https://www.getnews.co.kr/news/articleView.html?idxno=890479"
+    },
+    {
+      "title": "네타냐후 퇴진에 국제 유가 '급락'…8월 초 이후 최저 (SBS)",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889839"
+    },
+    {
+      "title": "美상원, 셧다운 막는 임시예산안 가결…트럼프 서명만 남아(종합) (뉴스1)",
+      "url": "https://www.news1.kr/world/usa-canada/6384767"
+    },
+    {
+      "title": "SK하닉 자사주 매입 '내일 끝'…버팀목 빠진 코스피 '변동성' 속으로 (뉴스1)",
+      "url": "https://www.news1.kr/finance/general-stock/6385960"
+    },
+    {
+      "title": "오라클·마이크론 실적, SK하닉 자사주 매입 종료…코스피 '운명의 한 주' (헤럴드경제)",
+      "url": "https://biz.heraldcorp.com/article/10968592"
+    },
+    {
+      "title": "급락 코스피 반등 모색…SK하닉 자사주 종료·빅테크 실적 변수 (디지털타임스)",
+      "url": "https://www.dt.co.kr/article/12100400"
+    },
+    {
+      "title": "Trump says US, China will extend trade truce ahead of Xi meeting (Korea Times)",
+      "url": "https://koreatimes.co.kr/world/20261211/trump-says-us-china-will-extend-trade-truce-ahead-of-xi-meeting"
+    },
+    {
+      "title": "The Week Ahead: Oracle, Micron Earnings and Retail Sales Test Stocks (FXEmpire)",
+      "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-oracle-micron-earnings-and-retail-sales-test-stocks-1651899"
+    },
+    {
+      "title": "G20, 美·中 정상회담…오라클 실적·미국 PPI·소매판매 [주간경제일정] (SBS Biz via 서플)",
+      "url": "https://supple.kr/news/cmxmg5fvmypswvrxhlvuzp5wn"
+    },
+    {
+      "title": "한은 물가 점검에 추가 긴축 촉각…日·유럽 금리 결정도 주목 (서울경제)",
+      "url": "https://m.sedaily.com/article/20125980"
+    },
+    {
+      "title": "[이번주 경제] 11월 고용·수출입물가 공개…소비자물가지수도 개편 (뉴스1)",
+      "url": "https://www.news1.kr/economy/trend/6384903"
+    },
+    {
+      "title": "[공시] LIG디펜스앤에어로스페이스 단일판매ㆍ공급계약체결 (스페셜타임스)",
+      "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=497931"
+    },
+    {
+      "title": "HJ중공업, 방위사업청과 검독수리 Batch-II 후속함 건조 공사 수주 (톱스타뉴스)",
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16300556"
+    },
+    {
+      "title": "[공시] 기가비스 단일판매ㆍ공급계약체결 (스페셜타임스)",
+      "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=498041"
+    },
+    {
+      "title": "[공시] 우원개발 단일판매ㆍ공급계약체결 (스페셜타임스)",
+      "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=497974"
+    },
+    {
+      "title": "[공시] 두산퓨얼셀 단일판매ㆍ공급계약체결 (스페셜타임스)",
+      "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=497969"
+    },
+    {
+      "title": "다보링크, LG유플러스와 125억 원 공급계약…최근 매출액 대비 19.91% (파이낸스투데이)",
+      "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=406652"
+    },
+    {
+      "title": "이노테크, 아우라프리시젼 주식 11,500주 79억 원에 취득…지분 100% 확보 (파이낸스투데이)",
+      "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=406645"
+    },
+    {
+      "title": "DART 오늘의 공시 2026.12.14",
+      "url": "https://dart.fss.or.kr/dsac001/mainAll.do?selectDate=2026.12.14"
+    }
+  ]
+}
