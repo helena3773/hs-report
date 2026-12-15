@@ -1,0 +1,690 @@
+{
+  "date": "2026-12-15",
+  "cutoff_kst": "2026-12-15 16:16",
+  "generated_at_kst": "2026-12-15 16:25",
+  "cover": {
+    "keyword": "RISK OFF",
+    "sub": "FLOWS × BANKS × FX",
+    "tagline": "외국인 2.8조 매도에 2.36%↓\n은행주 급락·환율 22원↑",
+    "lead": "코스피는 외국인이 2조8,029억원을 순매도하면서 2.36% 내린 5,010.04로 마감했다. 장중 4,899.99까지 밀려 12거래일 만에 5,000선을 내줬다가 막판 회복했다. 美 장단기 금리차 축소로 경기침체 우려가 커지며 4대 금융지주가 7% 넘게 떨어졌고, 원/달러는 22.1원 오른 1,344.4원이었다. 코스닥은 로봇·AI주 강세로 0.86% 올랐다.",
+    "messages": [
+      {
+        "tag": "Flows",
+        "title": "외국인 8일째 순매도",
+        "body": "외국인이 코스피에서 2조8,029억원을 팔아 8거래일 연속 순매도했다. 시장을 받치던 **SK하이닉스 자사주 매입이 15일 종료**되면서 수급 공백 우려가 커졌다. 개인은 1조6,905억원을 사들였다."
+      },
+      {
+        "tag": "Banks",
+        "title": "은행주 7%대 급락",
+        "body": "美 10년물·2년물 금리차가 0.1%p대로 좁혀져 경기침체 신호로 읽히자 **하나금융(-7.77%)·신한지주(-7.40%)·KB금융(-7.14%)**이 급락했다. 코스피 금융업종은 4.14% 내렸다."
+      },
+      {
+        "tag": "AI · FX",
+        "title": "AI 불안 속 환율 22원↑",
+        "body": "엔비디아가 19개월 최저로 밀리며 SOX가 3.07% 내렸다. 오라클은 호실적에도 수주잔고가 줄고 잉여현금흐름이 -244억달러였다. **원/달러는 22.1원 오른 1,344.4원**으로 마감했다."
+      }
+    ],
+    "chain": [
+      {
+        "head": "AI·경기 우려",
+        "text": "SOX -3.07%\n美 금리차 0.1%p대"
+      },
+      {
+        "head": "외국인 대량 매도",
+        "text": "외국인 -2조8,029억\n은행주 -7%대"
+      },
+      {
+        "head": "5,000선 턱걸이",
+        "text": "코스피 5,010.04\n원/달러 1,344.4원"
+      }
+    ],
+    "asset_moves": [
+      {
+        "name": "코스피",
+        "change_pct": -2.36
+      },
+      {
+        "name": "코스닥",
+        "change_pct": 0.86
+      },
+      {
+        "name": "S&P500",
+        "change_pct": -1.15
+      },
+      {
+        "name": "나스닥",
+        "change_pct": -1.18
+      },
+      {
+        "name": "美 반도체(SOX)",
+        "change_pct": -3.07
+      },
+      {
+        "name": "WTI",
+        "change_pct": 0.41
+      },
+      {
+        "name": "금",
+        "change_pct": -1.63
+      }
+    ],
+    "korea_snapshot": [
+      {
+        "name": "코스피",
+        "value": "5,010.04"
+      },
+      {
+        "name": "코스닥",
+        "value": "740.52"
+      },
+      {
+        "name": "원/달러",
+        "value": "1,344.4원"
+      },
+      {
+        "name": "외국인(코스피)",
+        "value": "-2조8,029억"
+      }
+    ],
+    "global_snapshot": [
+      {
+        "name": "S&P500 (12/14)",
+        "value": "-1.15%"
+      },
+      {
+        "name": "나스닥 (12/14)",
+        "value": "-1.18%"
+      },
+      {
+        "name": "美 10년물",
+        "value": "4.86%"
+      },
+      {
+        "name": "달러인덱스",
+        "value": "105.9"
+      }
+    ]
+  },
+  "kpis": [
+    {
+      "label": "코스피",
+      "value": "5,010.04",
+      "note": "-2.36%, 장중 4,899.99"
+    },
+    {
+      "label": "코스닥",
+      "value": "740.52",
+      "note": "+0.86%, 로봇·AI주 강세"
+    },
+    {
+      "label": "원/달러 (15:30)",
+      "value": "1,344.4원",
+      "note": "+22.1원, 달러 강세"
+    },
+    {
+      "label": "외국인 순매수 (코스피)",
+      "value": "-2조8,029억",
+      "note": "8거래일 연속 순매도"
+    },
+    {
+      "label": "기관 순매수 (코스피)",
+      "value": "+3,015억",
+      "note": "개인 +1조6,905억 순매수"
+    },
+    {
+      "label": "美 반도체 SOX (12/14)",
+      "value": "-3.07%",
+      "note": "엔비디아 19개월 최저"
+    }
+  ],
+  "summary": {
+    "headline": "외국인 2.8조 매도·은행주 급락에 코스피 5,010선",
+    "keywords": [
+      {
+        "keyword": "외국인 매도",
+        "fact": "코스피 2조8,029억원 순매도, 8거래일 연속",
+        "implication": "수급 부담 지속"
+      },
+      {
+        "keyword": "은행주 급락",
+        "fact": "美 장단기 금리차 0.1%p대, 4대 금융지주 7%대 하락",
+        "implication": "경기침체 우려 반영"
+      },
+      {
+        "keyword": "자사주 매입 종료",
+        "fact": "SK하이닉스 자사주 매입 15일 종료, 하루 8천~9천억원",
+        "implication": "매수 주체 공백"
+      },
+      {
+        "keyword": "오라클 실적",
+        "fact": "매출 221억달러(+38%), 수주잔고 6,640억→6,380억달러",
+        "implication": "AI 투자 평가 엇갈림"
+      },
+      {
+        "keyword": "원화 약세",
+        "fact": "원/달러 1,344.4원(+22.1원), 달러인덱스 105.9",
+        "implication": "외국인 매도 압력"
+      },
+      {
+        "keyword": "엔비디아 압박",
+        "fact": "美 상원의원 4명, 대중 수출허가 취소 요구",
+        "implication": "반도체 변동성 확대"
+      }
+    ]
+  },
+  "global": {
+    "headline": "AI·은행주 동반 약세, S&P500 1.15%↓ 7,000선 반납",
+    "sub": "12/14 美 증시 · 반도체 · 금리 · 달러 · 원자재",
+    "analysis": [
+      {
+        "label": "발생 사실",
+        "body": "12/14 다우는 1.01% 내린 48,499.55, S&P500은 1.15% 내린 6,984.58, 나스닥은 1.18% 내린 23,308.75로 마감했다. 나스닥은 장중 1.4%가량 올랐다가 하락 반전했고, 필라델피아 반도체지수는 3.07% 내렸다."
+      },
+      {
+        "label": "시장 영향",
+        "body": "美 상원의원 4명이 엔비디아의 대중 수출허가 취소를 요구하면서 **엔비디아가 3.07% 내려 19개월 최저**를 기록했다. 은행주도 고금리에 따른 경기 둔화 우려로 JP모건이 3% 가까이 내렸다."
+      },
+      {
+        "label": "시사점",
+        "body": "오라클은 장 마감 후 매출 221억달러(+38%), 조정 EPS 2.04달러로 예상을 웃돌아 시간외 최대 6% 올랐지만 상승분 대부분을 반납했다. 10년물은 4.86%로 내렸고 달러인덱스는 105.9로 연중 최고였다."
+      }
+    ],
+    "index_date": "12/14",
+    "indices": [
+      {
+        "name": "S&P500",
+        "change_pct": -1.15
+      },
+      {
+        "name": "나스닥",
+        "change_pct": -1.18
+      },
+      {
+        "name": "다우",
+        "change_pct": -1.01
+      },
+      {
+        "name": "반도체(SOX)",
+        "change_pct": -3.07
+      }
+    ],
+    "rates_fx": [
+      {
+        "name": "美 10년물",
+        "value": "4.86%",
+        "change": "-2.4bp"
+      },
+      {
+        "name": "달러인덱스",
+        "value": "105.9",
+        "change": "+0.4%"
+      },
+      {
+        "name": "원/달러(12/15)",
+        "value": "1,344.4원",
+        "change": "+22.1원"
+      },
+      {
+        "name": "WTI",
+        "value": "$77.52",
+        "change": "+0.41%"
+      },
+      {
+        "name": "브렌트",
+        "value": "$84.78",
+        "change": "+0.01%"
+      },
+      {
+        "name": "금(선물)",
+        "value": "$3,682.5",
+        "change": "-1.63%"
+      }
+    ],
+    "source": "자료: MTN·서울경제(지수·SOX·종목·유가), AP·Vista Partners(10년물 4.859%·금 선물), SBS Biz(DXY), 한국경제(오라클). 10년물 재무부 고시 미확인.",
+    "watch": [
+      {
+        "head": "엔비디아",
+        "text": "-3.07%\n대중 수출허가 취소 요구, 19개월 최저"
+      },
+      {
+        "head": "오라클",
+        "text": "시간외 최대 +6%\n호실적에도 수주잔고 감소"
+      },
+      {
+        "head": "JP모건",
+        "text": "약 -3%\n경기 둔화 우려에 은행주 약세"
+      },
+      {
+        "head": "테슬라",
+        "text": "+3.84%\n中 FSD 기능 확대 보도"
+      }
+    ]
+  },
+  "korea": {
+    "headline": "외국인 2.8조 매도에 코스피 2.36%↓, 코스닥은 0.86%↑",
+    "sub": "12/15 코스피 · 코스닥 · 투자자별 수급 · 주요 종목",
+    "date": "12/15",
+    "indices": [
+      {
+        "name": "코스피",
+        "close": 5010.04,
+        "change_pct": -2.36,
+        "driver": "5,105.12 출발, 장중 4,899.99(-4.51%)까지 밀린 뒤 막판 5,000선 회복"
+      },
+      {
+        "name": "코스닥",
+        "close": 740.52,
+        "change_pct": 0.86,
+        "driver": "장중 715.98까지 밀린 뒤 로봇·AI주 강세로 고점 부근 마감"
+      }
+    ],
+    "flows": {
+      "unit": "억원, KRX 잠정",
+      "markets": [
+        {
+          "market": "코스피",
+          "individual": 16905,
+          "foreign": -28029,
+          "institution": 3015
+        },
+        {
+          "market": "코스닥",
+          "individual": 412,
+          "foreign": -1482,
+          "institution": 1114
+        }
+      ]
+    },
+    "movers": [
+      {
+        "name": "하나금융지주",
+        "change_pct": -7.77,
+        "reason": "장단기 금리차 축소, 은행주 급락"
+      },
+      {
+        "name": "삼성바이오로직스",
+        "change_pct": -6.25,
+        "reason": "제약·바이오 차익실현"
+      },
+      {
+        "name": "SK하이닉스",
+        "change_pct": -3.02,
+        "reason": "115.5만원, 자사주 매입 종료"
+      },
+      {
+        "name": "삼성전자",
+        "change_pct": -2.17,
+        "reason": "17.17만원, 장중 17만원 하회"
+      },
+      {
+        "name": "삼성SDS",
+        "change_pct": 3.06,
+        "reason": "'모두의 AI' 출시 속 AI주 강세"
+      },
+      {
+        "name": "레인보우로보틱스",
+        "change_pct": 7.98,
+        "reason": "코스닥 로봇주 강세 주도"
+      }
+    ],
+    "analysis": [
+      {
+        "label": "해석",
+        "body": "유안타증권 이재원 연구원은 **업종 간 순환매가 아니라 시장 전반에서 자금이 빠지는 흐름**으로 봤다. 신한투자증권 강진혁 연구원은 매수 주체 공백으로 외국인 수급에 따른 단기 변동성에 유의해야 한다고 진단했다."
+      },
+      {
+        "label": "체크",
+        "body": "의료정밀(+5.48%)만 강했고 제약(-5.09%)·보험(-4.27%)·금융(-4.14%)·증권(-4.09%)이 약했다. 키움증권 한지영 연구원은 美 상장 한국 ETF(EWY) 분배금 관련 매도 가능성을 들며 16일 이후 매도 압력이 완화될 수 있다고 봤다."
+      }
+    ],
+    "source": "자료: 한국거래소(아시아경제·천지일보·블록미디어 인용, 수급 잠정), 스트레이트뉴스, 매일일보, 한국면세뉴스. 코스피 외국인 순매도는 매체별 2조8,029억~2조8,243억원."
+  },
+  "news": {
+    "headline": "은행주 급락·자사주 종료에 수급 공백, AI 불안도 지속",
+    "sub": "금융 · 수급 · AI · 반도체 · 통화정책 · 통상",
+    "items": [
+      {
+        "category": "금융",
+        "title": "장단기 금리차 축소에 은행주 급락…하나금융 장중 9%↓",
+        "summary": "美 10년물·2년물 금리차가 0.1%p대로 좁혀지자 경기침체 신호로 해석돼 4대 금융지주가 장중 8~9% 떨어졌다. 메리츠증권은 대표적 경기침체 신호가 가동 직전이라고 했다.",
+        "source": "서울경제",
+        "url": "https://m.sedaily.com/article/20126897"
+      },
+      {
+        "category": "수급",
+        "title": "SK하이닉스 자사주 매입 15일 종료…버팀목 사라져",
+        "summary": "전날까지 계획 물량의 99.2%를 사들였고 하루 8,000억~9,000억원씩 매수해 왔다. 이달 기타법인 순매수 9.2조원 중 약 95%가 SK하이닉스였다.",
+        "source": "헤럴드경제",
+        "url": "https://biz.heraldcorp.com/article/10969818"
+      },
+      {
+        "category": "AI",
+        "title": "오라클, 호실적에도 수주잔고 감소…FCF -244억달러",
+        "summary": "클라우드 인프라 매출이 146% 늘었지만 수주잔고(RPO)는 6,640억달러에서 6,380억달러로 줄었다. 美 상무부의 중국 기업 AI칩 이용 제한으로 일부 계약이 취소됐다.",
+        "source": "한국경제",
+        "url": "https://www.hankyung.com/article/202612150106i"
+      },
+      {
+        "category": "반도체",
+        "title": "美 상원의원, 엔비디아 대중 수출허가 취소 요구",
+        "summary": "초당파 상원의원 4명이 러트닉 상무장관에게 中·동남아 수출허가 취소를 요구했다. 엔비디아 시총은 2조9,668억달러로 3조달러 아래로 내려갔다.",
+        "source": "서울경제",
+        "url": "https://m.sedaily.com/article/20126647"
+      },
+      {
+        "category": "통화정책",
+        "title": "한은 \"물가 안정 확신 들 때까지 대응\"…추가 인상 열어둬",
+        "summary": "한은은 물가목표 2%를 유지했다. 신현송 총재는 물가가 당분간 목표를 웃돌 것이라며 추가 인상 가능성을 열어뒀다. 기준금리는 올해 세 차례 올라 3.25%다.",
+        "source": "파이낸셜뉴스",
+        "url": "https://www.fnnews.com/news/202612151432221052"
+      },
+      {
+        "category": "통상",
+        "title": "G20 개막…트럼프·시진핑 15일(현지) 회담",
+        "summary": "1월 10일 끝나는 무역휴전 연장이 핵심 의제다. 美 관리들은 中에 희토류 추가 수출통제를 다시 유예하도록 설득 중이다(뉴욕타임스).",
+        "source": "아시아투데이",
+        "url": "https://asiatoday.co.kr/kn/view.php?key=20261215010005891"
+      }
+    ],
+    "analysis": [
+      {
+        "label": "금리",
+        "body": "한미 모두 금리를 올렸는데도 은행주가 급락한 것은 **긴축이 성장 둔화로 이어질 수 있다는 우려**가 앞섰기 때문이다. 오늘 밤 美 PPI와 16일 소매판매가 연준 추가 인상 기대를 키울지가 관건이다."
+      },
+      {
+        "label": "수급",
+        "body": "자사주 매입 종료로 하루 8,000억원대 매수 주체가 사라졌다. 증시 대기자금과 신용융자도 6월보다 약 35% 줄어 개인 매수 여력이 제한적이어서 외국인 복귀 여부가 지수 방향을 가를 전망이다."
+      },
+      {
+        "label": "AI",
+        "body": "오라클 실적은 AI 인프라 수요가 견조함을 보여줬지만 수주잔고 감소와 대규모 현금 유출도 확인됐다. 18일 새벽 마이크론 실적이 메모리 업황에 대한 신뢰를 되살릴지 주목된다."
+      }
+    ]
+  },
+  "dart": {
+    "headline": "삼성E&A 2.57조·삼성重 5,976억, 삼성전자 P5 공사 수주",
+    "sub": "12/15 접수 공시 중 투자 판단에 의미 있는 공시",
+    "date": "12/15",
+    "filings": [
+      {
+        "time": "09:08",
+        "company": "삼성E&A",
+        "title": "단일판매ㆍ공급계약체결",
+        "point": "삼성전자 평택 P5 FAB Ph1 마감공사 2조5,719억원(매출 28.49%), ~2027.07",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800049"
+      },
+      {
+        "time": "09:50",
+        "company": "삼성중공업",
+        "title": "단일판매ㆍ공급계약체결",
+        "point": "삼성전자 평택 P5 FAB1 Ph1 마감공사 5,976억원(매출 5.6%), ~2027.07",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800135"
+      },
+      {
+        "time": "11:03",
+        "company": "한화시스템",
+        "title": "단일판매ㆍ공급계약체결",
+        "point": "조달청(항우연) 다목적실용위성 8호 본체 개발 1,292억원(매출 3.53%), ~2032.12",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800298"
+      },
+      {
+        "time": "09:22",
+        "company": "한신공영",
+        "title": "단일판매ㆍ공급계약체결",
+        "point": "LH 인천계양 A22BL 등 아파트 1공구 1,051억원(매출 9.1%), ~2029.12",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215800050"
+      },
+      {
+        "time": "09:41",
+        "company": "HK이노엔",
+        "title": "투자판단관련주요경영사항",
+        "point": "日 후지파마에 케이캡 공동개발·기술수출, 총액 비공개(매출 5% 이상)",
+        "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215900089"
+      },
+      {
+        "time": "12/15",
+        "company": "피스피스스튜디오",
+        "title": "주식소각결정",
+        "point": "자기주식 509,160주 소각, 발행주식 1,233만→1,182만주, 12.22 예정",
+        "url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=722694"
+      }
+    ],
+    "analysis": [
+      {
+        "label": "반도체 투자",
+        "body": "**삼성E&A와 삼성중공업이 삼성전자 평택 P5 마감공사로 합계 3조원대**를 공시했다. 6월 최초 계약을 14일 변경하면서 금액이 공시 기준을 넘었고, 대금은 공사 진행에 따라 받는다."
+      },
+      {
+        "label": "수주",
+        "body": "HK이노엔은 케이캡을 일본 후지파마에 기술수출했다. 금액은 비공개지만 지난해 매출(1조631억원)의 5% 이상이다. 한화시스템은 다목적실용위성 8호 본체 개발을 따내 우주 사업 수주를 늘렸다."
+      }
+    ],
+    "source": "자료: DART 공시(dart.fss.or.kr). 본문 직접 열람 불가로 공시 인용 보도(스페셜타임스·디지털투데이·아주경제)로 금액 확인. 시각은 DART 목록 접수 기준, 14시 이후 목록 일부 미확인."
+  },
+  "outlook": {
+    "headline": "오늘 밤 PPI부터 美中 회담·마이크론·BOJ까지 변수 집중",
+    "sub": "향후 일정 · 체크포인트 · 결론",
+    "timeline": [
+      {
+        "date": "12/15(화)",
+        "event": "美 11월 PPI 22:30\n뉴욕 연은 제조업지수"
+      },
+      {
+        "date": "12/16(수)",
+        "event": "美中 정상회담(현지 15일)\n美 소매판매 22:30"
+      },
+      {
+        "date": "12/17(목)",
+        "event": "BOE 21:00·ECB 22:15\n금리 결정"
+      },
+      {
+        "date": "12/18(금)",
+        "event": "마이크론 실적 06:00~\n일본은행 금리 결정"
+      },
+      {
+        "date": "12/23(수)",
+        "event": "美 11월 PCE 22:30"
+      }
+    ],
+    "events": [
+      {
+        "when": "12/15(화) 22:30",
+        "country": "미국",
+        "event": "11월 생산자물가(PPI)",
+        "note": "예상 전년비 +5.8%(파이낸셜뉴스)"
+      },
+      {
+        "when": "12/16(수) 오전",
+        "country": "미국·중국",
+        "event": "트럼프·시진핑 회담(현지 15일)",
+        "note": "무역휴전 연장·희토류 통제 유예 여부"
+      },
+      {
+        "when": "12/16(수)",
+        "country": "한국",
+        "event": "11월 고용동향",
+        "note": "국가데이터처 발표"
+      },
+      {
+        "when": "12/16(수) 22:30",
+        "country": "미국",
+        "event": "11월 소매판매",
+        "note": "소비 둔화 여부, 연준 인상 기대 변수"
+      },
+      {
+        "when": "12/17(목) 21:00~",
+        "country": "유럽",
+        "event": "BOE(21:00)·ECB(22:15) 금리 결정",
+        "note": "모두 25bp 인상 예상"
+      },
+      {
+        "when": "12/18(금) 06:00~",
+        "country": "미국",
+        "event": "마이크론 실적 발표",
+        "note": "메모리 업황·AI 수요 확인"
+      },
+      {
+        "when": "12/18(금) 정오 전후",
+        "country": "일본",
+        "event": "일본은행 금리 결정",
+        "note": "25bp 인상 예상, 15:30 우에다 회견"
+      },
+      {
+        "when": "12/23(수) 22:30",
+        "country": "미국",
+        "event": "11월 개인소비지출(PCE)",
+        "note": "연준 선호 물가지표"
+      }
+    ],
+    "checkpoints": [
+      {
+        "head": "외국인 수급",
+        "text": "8거래일 연속 순매도가\n자사주 종료 뒤 멈출지"
+      },
+      {
+        "head": "은행주",
+        "text": "美 장단기 금리차 축소와\n금융주 반등 여부"
+      },
+      {
+        "head": "美 물가",
+        "text": "PPI·소매판매가 연준\n추가 인상 기대를 키울지"
+      },
+      {
+        "head": "AI 실적",
+        "text": "마이크론 실적과\n엔비디아 수출 규제 리스크"
+      }
+    ],
+    "bottom_line": "외국인이 2조8,029억원을 팔고 장단기 금리차 축소에 은행주가 급락하면서 코스피는 2.36% 내린 5,010.04로 5,000선을 겨우 지켰다. SK하이닉스 자사주 매입이 끝나 매수 주체가 줄었고 원/달러도 1,344.4원으로 뛰었다. 이번 주 美 PPI·소매판매, 美中 회담, 마이크론 실적이 이어지는 만큼 **외국인 매도 진정과 환율 안정을 확인할 때까지** 보수적으로 대응하는 편이 안전하다.",
+    "source": "자료: 이코노미블록·파이낸셜뉴스(주간 일정·PPI 예상), 아시아투데이(G20), FinanceCalendar(PCE), 뉴스1(고용동향). 시각은 KST, 일정은 변경될 수 있음."
+  },
+  "sources": [
+    {
+      "title": "코스피, 외인 2.8조 매도세에 5010선 마감…코스닥은 반등 (아시아경제)",
+      "url": "https://view.asiae.co.kr/article/2026121515433880620"
+    },
+    {
+      "title": "[마감시황] 코스피, 외인 2.8조 순매도에 2%대 하락…5000선 턱걸이 (블록미디어)",
+      "url": "https://www.blockmedia.co.kr/archives/1179239"
+    },
+    {
+      "title": "코스피 '5천피' 간신히 사수… 외국인 2.8조 순매도 (천지일보)",
+      "url": "https://www.newscj.com/news/articleView.html?idxno=3457714"
+    },
+    {
+      "title": "코스피, AI 불안에 경기 둔화 우려까지…5000선 턱걸이 마감 (스트레이트뉴스)",
+      "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=317722"
+    },
+    {
+      "title": "외국인 2.8조 매도에 휘청...코스피, 5000선 겨우 지켰다 (매일일보)",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2031354"
+    },
+    {
+      "title": "\"장중 4900선도 무너졌다\"...코스피·원화 동반 약세에 AI株는 역주행 (한국면세뉴스)",
+      "url": "https://kdfnews.com/news/articleView.html?idxno=192295"
+    },
+    {
+      "title": "원·달러 환율, 22.1원 오른 1344.4원(오후 3시30분) (아시아경제)",
+      "url": "https://view.asiae.co.kr/article/2026121515444987833"
+    },
+    {
+      "title": "[외환] 원·달러 환율 1344.4원 마감···22.1원↑ (서울파이낸스)",
+      "url": "https://www.seoulfn.com/news/articleView.html?idxno=645880"
+    },
+    {
+      "title": "\"역사적 경기침체 시그널\"…장단기 금리차 축소에 은행주 8% 급락 (서울경제)",
+      "url": "https://m.sedaily.com/article/20126897"
+    },
+    {
+      "title": "[MD포커스] 美 금리 올렸는데 은행주 급락 무슨 일? (마이데일리)",
+      "url": "https://www.mydaily.co.kr/page/view/2026121513565127975"
+    },
+    {
+      "title": "[특징주] 경기 침체 우려 확산에…금융株 동반 '급락' (뉴스웍스)",
+      "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=906786"
+    },
+    {
+      "title": "증시 버팀목 사라진다…코스피 수급 비상 (헤럴드경제)",
+      "url": "https://biz.heraldcorp.com/article/10969818"
+    },
+    {
+      "title": "AI 투자 불안에 반도체·은행주 동반 약세…나스닥 1.18%↓[뉴욕마감] (MTN)",
+      "url": "https://news.mtn.co.kr/article/2026121506321220780"
+    },
+    {
+      "title": "반도체지수 3% 급락...'의회 압박' 엔비디아 시총 2조 달러대 (서울경제)",
+      "url": "https://m.sedaily.com/article/20126647"
+    },
+    {
+      "title": "Stocks Reverse Hard as Tech and Banks Drag: Daily Market Summary, Dec 14, 2026 (Vista Partners)",
+      "url": "https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/"
+    },
+    {
+      "title": "THE CLOSING BELL: US stocks sink after an early gain quickly evaporates (AP via WPTF)",
+      "url": "https://www.wptf.com/2026/12/14/the-closing-bell-us-stocks-sink-after-an-early-gain-quickly-evaporates/"
+    },
+    {
+      "title": "Stock Market Today, Dec. 14: S&P 500 Sinks 1% as Oracle Earnings Raise the Stakes (Motley Fool)",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-s-and-p-500-sinks-1-as-oracle-earnings-raise-the-stakes-for-micron-and-the-ai-trade/"
+    },
+    {
+      "title": "달러 가치 21개월 만에 최고…8주째 상승세 (SBS Biz)",
+      "url": "https://biz.sbs.co.kr/article/20000352889"
+    },
+    {
+      "title": "오라클, 텍사스 데이터센터 속도전에 호실적…수주잔고 감소 (한국경제)",
+      "url": "https://www.hankyung.com/article/202612150106i"
+    },
+    {
+      "title": "한은, 물가목표 2% 유지…신현송 \"물가 안정 확신 들 때까지 대응\" (파이낸셜뉴스)",
+      "url": "https://www.fnnews.com/news/202612151432221052"
+    },
+    {
+      "title": "트럼프·시진핑, G20서 관세 신경전…무역휴전 연장 협상 (아시아투데이)",
+      "url": "https://asiatoday.co.kr/kn/view.php?key=20261215010005891"
+    },
+    {
+      "title": "주간경제일정, 영국·유럽·일본 금리 결정…미국 PPI·오라클·마이크론 실적 (이코노미블록)",
+      "url": "https://economybloc.com/article/130586/"
+    },
+    {
+      "title": "5000도 위태로운 코스피…이번주 운명은 여기에 달렸다 [주간 증시 전망] (파이낸셜뉴스)",
+      "url": "https://www.fnnews.com/news/202612130949166417"
+    },
+    {
+      "title": "US Personal Income and Outlays (PCE), December 2026 (FinanceCalendar)",
+      "url": "https://www.financecalendar.com/event/us-personal-income-and-outlays-pce-december-2026/"
+    },
+    {
+      "title": "[이번주 경제] 11월 고용·수출입물가 공개…소비자물가지수도 개편 (뉴스1)",
+      "url": "https://www.news1.kr/economy/trend/6384903"
+    },
+    {
+      "title": "[공시] 삼성E&A 단일판매ㆍ공급계약체결 (스페셜타임스)",
+      "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=498400"
+    },
+    {
+      "title": "[공시] 삼성중공업 단일판매ㆍ공급계약체결 (스페셜타임스)",
+      "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=498434"
+    },
+    {
+      "title": "[공시] 한신공영 단일판매ㆍ공급계약체결 (스페셜타임스)",
+      "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=498399"
+    },
+    {
+      "title": "한화시스템, 1292억원 규모 다목적실용위성 8호 본체 개발 계약 체결 (디지털투데이)",
+      "url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=722603"
+    },
+    {
+      "title": "HK이노엔 '케이캡', 日 시장 진출…최소 약 532억원 규모 기술수출 (아주경제)",
+      "url": "https://www.ajunews.com/view/20261215111251608"
+    },
+    {
+      "title": "피스피스스튜디오, 자기주식 소각 결정 (디지털투데이)",
+      "url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=722694"
+    },
+    {
+      "title": "DART 오늘의 공시 2026.12.15",
+      "url": "https://dart.fss.or.kr/dsac001/mainAll.do?selectDate=2026.12.15"
+    }
+  ]
+}

@@ -16,6 +16,7 @@ Claude가 예약 작업으로 자료를 조사해 데이터를 만들고, 이 �
 
 | 날짜 | 리포트 | 한 줄 요약 |
 |---|---|---|
+| 2026-12-15 | [HTML 보기](https://helena3773.github.io/hs-report/reports/2026/12/2026-12-15_HS_Daily.html) · [PPTX](reports/2026/12/2026-12-15_HS_Daily.pptx) | 코스피는 외국인이 2조8,029억원을 순매도하면서 2.36% 내린 5,010.04로 마감했다. 장중 4,899.99까지 밀려 12거래일 만에 5,000선을 내줬… |
 | 2026-12-14 | [HTML 보기](https://helena3773.github.io/hs-report/reports/2026/12/2026-12-14_HS_Daily.html) · [PPTX](reports/2026/12/2026-12-14_HS_Daily.pptx) | 코스피는 네타냐후 이스라엘 총리 퇴진으로 국제유가가 6% 급락하고 간밤 필라델피아 반도체지수가 4.24% 반등하자 1.32% 오른 5,131.24로 마감했다. … |
 | 2026-12-11 | [HTML 보기](https://helena3773.github.io/hs-report/reports/2026/12/2026-12-11_HS_Daily.html) · [PPTX](reports/2026/12/2026-12-11_HS_Daily.pptx) | 코스피는 엔비디아가 투자한 엔스케일의 美 데이터센터 공사 중단으로 AI 자금조달 우려가 번지자 5.36% 내린 5,064.32로 마감했다. 개장 7분 만에 매도… |
 | 2026-12-10 | [HTML 보기](https://helena3773.github.io/hs-report/reports/2026/12/2026-12-10_HS_Daily.html) · [PPTX](reports/2026/12/2026-12-10_HS_Daily.pptx) | 코스피는 간밤 필라델피아 반도체지수가 3.29% 오르고 엔비디아 10-Q 제출·브로드컴 호실적이 확인되면서 1.71% 오른 5,351.09로 마감했다. 다만 3… |
